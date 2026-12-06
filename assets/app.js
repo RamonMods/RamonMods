@@ -865,7 +865,7 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
   function episodioHTML(seasonId, ep, opts = {}) {
     const numero = opts.filme ? "FILME" : opts.especial ? `SP${opts.numeroEspecial ?? ep.n}` : String(ep.n).padStart(2, "0");
     return `<div class="ep-row ${ep.watched ? "is-watched" : ""}" data-ep-row="${escapar(seasonId)}:${ep.n}">
-<label class="ep-check-wrap"><input class="ep-check" type="checkbox" ${ep.watched ? "checked" : ""} data-season="${escapar(seasonId)}" data-ep="${ep.n}" aria-label="Marcar ${escapar(ep.title)} como assistido"></label>
+<label class="ep-check-wrap"><input class="ep-check" type="checkbox" ${ep.watched ? "checked" : ""} data-season="${escapar(seasonId)}" data-ep="${ep.n}" aria-label="Marcar ${escapar(ep.title)} como assistido"><span class="ep-tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5"/></svg></span></label>
 <span class="ep-num ${opts.especial ? "ep-special" : ""}">${numero}</span>
 <span class="ep-title">${escapar(ep.title)}</span>
 <span class="ep-date">${formatarData(ep.aired)}</span>
