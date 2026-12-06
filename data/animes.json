@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T21:06:45.822Z",
+  "updatedAt": "2026-12-06T21:38:34.827Z",
   "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_episodes · https://www.tvmaze.com/shows/78665/dexter-resurrection",
   "animes": [
     {
@@ -78,178 +78,203 @@
           "episodes": [
             {
               "n": 1,
-              "title": "To You, in 2000 Years: The Fall of Shiganshina, Part 1",
+              "title": "Para Você, em 2000 Anos: A Queda de Shiganshina, Parte 1",
               "aired": "2013-04-07",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "To You, in 2000 Years: The Fall of Shiganshina, Part 1"
             },
             {
               "n": 2,
-              "title": "That Day: The Fall of Shiganshina, Part 2",
+              "title": "Aquele Dia: A Queda de Shiganshina, Parte 2",
               "aired": "2013-04-14",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "That Day: The Fall of Shiganshina, Part 2"
             },
             {
               "n": 3,
-              "title": "A Dim Light Amid Despair: Humanity's Comeback, Part 1",
+              "title": "Uma Luz Fraca em Meio ao Desespero: A Reação da Humanidade, Parte 1",
               "aired": "2013-04-21",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "A Dim Light Amid Despair: Humanity's Comeback, Part 1"
             },
             {
               "n": 4,
-              "title": "The Night of the Closing Ceremony: Humanity's Comeback, Part 2",
+              "title": "A Noite da Cerimônia de Encerramento: A Reação da Humanidade, Parte 2",
               "aired": "2013-04-28",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The Night of the Closing Ceremony: Humanity's Comeback, Part 2"
             },
             {
               "n": 5,
-              "title": "First Battle: The Struggle for Trost, Part 1",
+              "title": "Primeira Batalha: A Luta por Trost, Parte 1",
               "aired": "2013-05-05",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "First Battle: The Struggle for Trost, Part 1"
             },
             {
               "n": 6,
-              "title": "The World the Girl Saw: The Struggle for Trost, Part 2",
+              "title": "O Mundo que a Garota Viu: A Luta por Trost, Parte 2",
               "aired": "2013-05-12",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The World the Girl Saw: The Struggle for Trost, Part 2"
             },
             {
               "n": 7,
-              "title": "Small Blade: The Struggle for Trost, Part 3",
+              "title": "Lâmina Pequena: A Luta por Trost, Parte 3",
               "aired": "2013-05-19",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Small Blade: The Struggle for Trost, Part 3"
             },
             {
               "n": 8,
-              "title": "I Can Hear His Heartbeat: The Struggle for Trost, Part 4",
+              "title": "Consigo Ouvir Seu Coração Bater: A Luta por Trost, Parte 4",
               "aired": "2013-05-26",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "I Can Hear His Heartbeat: The Struggle for Trost, Part 4"
             },
             {
               "n": 9,
-              "title": "Whereabouts of His Left Arm: The Struggle for Trost, Part 5",
+              "title": "O Paradeiro do Seu Braço Esquerdo: A Luta por Trost, Parte 5",
               "aired": "2013-06-02",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Whereabouts of His Left Arm: The Struggle for Trost, Part 5"
             },
             {
               "n": 10,
-              "title": "Response: The Struggle for Trost, Part 6",
+              "title": "Resposta: A Luta por Trost, Parte 6",
               "aired": "2013-06-09",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Response: The Struggle for Trost, Part 6"
             },
             {
               "n": 11,
-              "title": "Idol: The Struggle for Trost, Part 7",
+              "title": "Ídolo: A Luta por Trost, Parte 7",
               "aired": "2013-06-16",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Idol: The Struggle for Trost, Part 7"
             },
             {
               "n": 12,
-              "title": "Wound: The Struggle for Trost, Part 8",
+              "title": "Ferida: A Luta por Trost, Parte 8",
               "aired": "2013-06-23",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Wound: The Struggle for Trost, Part 8"
             },
             {
               "n": 13,
-              "title": "Primal Desire: The Struggle for Trost, Part 9",
+              "title": "Desejo Primordial: A Luta por Trost, Parte 9",
               "aired": "2013-06-30",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Primal Desire: The Struggle for Trost, Part 9"
             },
             {
               "n": 14,
-              "title": "Can't Look into His Eyes Yet: Eve of the Counterattack, Part 1",
+              "title": "Ainda Não Consigo Olhar nos Olhos Dele: Véspera do Contra-Ataque, Parte 1",
               "aired": "2013-07-14",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Can't Look into His Eyes Yet: Eve of the Counterattack, Part 1"
             },
             {
               "n": 15,
-              "title": "Special Operations Squad: Eve of the Counterattack, Part 2",
+              "title": "Esquadrão de Operações Especiais: Véspera do Contra-Ataque, Parte 2",
               "aired": "2013-07-21",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Special Operations Squad: Eve of the Counterattack, Part 2"
             },
             {
               "n": 16,
-              "title": "What Needs to Be Done Now: Eve of the Counterattack, Part 3",
+              "title": "O Que Precisa Ser Feito Agora: Véspera do Contra-Ataque, Parte 3",
               "aired": "2013-07-28",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "What Needs to Be Done Now: Eve of the Counterattack, Part 3"
             },
             {
               "n": 17,
-              "title": "Female Titan: The 57th Exterior Scouting Mission, Part 1",
+              "title": "Titã Feminino: A 57ª Missão de Reconhecimento Exterior, Parte 1",
               "aired": "2013-08-04",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Female Titan: The 57th Exterior Scouting Mission, Part 1"
             },
             {
               "n": 18,
-              "title": "Forest of Giant Trees: The 57th Exterior Scouting Mission, Part 2",
+              "title": "Floresta das Árvores Gigantes: A 57ª Missão de Reconhecimento Exterior, Parte 2",
               "aired": "2013-08-11",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Forest of Giant Trees: The 57th Exterior Scouting Mission, Part 2"
             },
             {
               "n": 19,
-              "title": "Bite: The 57th Exterior Scouting Mission, Part 3",
+              "title": "Mordida: A 57ª Missão de Reconhecimento Exterior, Parte 3",
               "aired": "2013-08-18",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Bite: The 57th Exterior Scouting Mission, Part 3"
             },
             {
               "n": 20,
-              "title": "Erwin Smith: The 57th Exterior Scouting Mission, Part 4",
+              "title": "Erwin Smith: A 57ª Missão de Reconhecimento Exterior, Parte 4",
               "aired": "2013-08-25",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Erwin Smith: The 57th Exterior Scouting Mission, Part 4"
             },
             {
               "n": 21,
-              "title": "Crushing Blow: The 57th Exterior Scouting Mission, Part 5",
+              "title": "Golpe Esmagador: A 57ª Missão de Reconhecimento Exterior, Parte 5",
               "aired": "2013-09-01",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Crushing Blow: The 57th Exterior Scouting Mission, Part 5"
             },
             {
               "n": 22,
-              "title": "The Defeated: The 57th Exterior Scouting Mission, Part 6",
+              "title": "Os Derrotados: A 57ª Missão de Reconhecimento Exterior, Parte 6",
               "aired": "2013-09-08",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The Defeated: The 57th Exterior Scouting Mission, Part 6"
             },
             {
               "n": 23,
-              "title": "Smile: Assault on Stohess, Part 1",
+              "title": "Sorriso: O Ataque a Stohess, Parte 1",
               "aired": "2013-09-15",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Smile: Assault on Stohess, Part 1"
             },
             {
               "n": 24,
-              "title": "Mercy: Assault on Stohess, Part 2",
+              "title": "Misericórdia: O Ataque a Stohess, Parte 2",
               "aired": "2013-09-22",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Mercy: Assault on Stohess, Part 2"
             },
             {
               "n": 25,
-              "title": "Wall: Assault on Stohess, Part 3",
+              "title": "Muralha: O Ataque a Stohess, Parte 3",
               "aired": "2013-09-29",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Wall: Assault on Stohess, Part 3"
             }
           ]
         },
@@ -259,87 +284,99 @@
           "episodes": [
             {
               "n": 26,
-              "title": "Beast Titan",
+              "title": "Titã Bestial",
               "aired": "2017-04-01",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Beast Titan"
             },
             {
               "n": 27,
-              "title": "I'm Home",
+              "title": "Estou em Casa",
               "aired": "2017-04-08",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "I'm Home"
             },
             {
               "n": 28,
-              "title": "Southwestward",
+              "title": "Rumo ao Sudoeste",
               "aired": "2017-04-15",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Southwestward"
             },
             {
               "n": 29,
-              "title": "Soldier",
+              "title": "Soldado",
               "aired": "2017-04-22",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Soldier"
             },
             {
               "n": 30,
               "title": "Historia",
               "aired": "2017-04-29",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Historia"
             },
             {
               "n": 31,
-              "title": "Warrior",
+              "title": "Guerreiro",
               "aired": "2017-05-06",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Warrior"
             },
             {
               "n": 32,
-              "title": "Close Combat",
+              "title": "Combate Corpo a Corpo",
               "aired": "2017-05-13",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Close Combat"
             },
             {
               "n": 33,
-              "title": "The Hunters",
+              "title": "Os Caçadores",
               "aired": "2017-05-20",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The Hunters"
             },
             {
               "n": 34,
-              "title": "Opening",
+              "title": "Abertura",
               "aired": "2017-05-27",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Opening"
             },
             {
               "n": 35,
-              "title": "Children",
+              "title": "Crianças",
               "aired": "2017-06-03",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Children"
             },
             {
               "n": 36,
-              "title": "Charge",
+              "title": "Investida",
               "aired": "2017-06-10",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Charge"
             },
             {
               "n": 37,
-              "title": "Scream",
+              "title": "Grito",
               "aired": "2017-06-17",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Scream"
             }
           ]
         },
@@ -349,87 +386,99 @@
           "episodes": [
             {
               "n": 38,
-              "title": "Smoke Signal",
+              "title": "Sinal de Fumaça",
               "aired": "2018-07-23",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Smoke Signal"
             },
             {
               "n": 39,
-              "title": "Pain",
+              "title": "Dor",
               "aired": "2018-07-30",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Pain"
             },
             {
               "n": 40,
-              "title": "Old Story",
+              "title": "Velha História",
               "aired": "2018-08-06",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Old Story"
             },
             {
               "n": 41,
-              "title": "Trust",
+              "title": "Confiança",
               "aired": "2018-08-13",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Trust"
             },
             {
               "n": 42,
-              "title": "Reply",
+              "title": "Resposta",
               "aired": "2018-08-20",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Reply"
             },
             {
               "n": 43,
-              "title": "Sin",
+              "title": "Pecado",
               "aired": "2018-08-27",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Sin"
             },
             {
               "n": 44,
-              "title": "Wish",
+              "title": "Desejo",
               "aired": "2018-09-03",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Wish"
             },
             {
               "n": 45,
-              "title": "Outside the Walls of Orvud District",
+              "title": "Do Lado de Fora das Muralhas do Distrito de Orvud",
               "aired": "2018-09-10",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Outside the Walls of Orvud District"
             },
             {
               "n": 46,
-              "title": "Ruler of the Walls",
+              "title": "O Governante das Muralhas",
               "aired": "2018-09-17",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Ruler of the Walls"
             },
             {
               "n": 47,
-              "title": "Friends",
+              "title": "Amigos",
               "aired": "2018-09-24",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Friends"
             },
             {
               "n": 48,
-              "title": "Bystander",
+              "title": "Espectador",
               "aired": "2018-10-08",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Bystander"
             },
             {
               "n": 49,
-              "title": "Night of the Battle to Retake the Wall",
+              "title": "A Noite da Batalha para Retomar a Muralha",
               "aired": "2018-10-15",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Night of the Battle to Retake the Wall"
             }
           ]
         },
@@ -439,73 +488,83 @@
           "episodes": [
             {
               "n": 50,
-              "title": "The Town Where Everything Began",
+              "title": "A Cidade Onde Tudo Começou",
               "aired": "2019-04-29",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The Town Where Everything Began"
             },
             {
               "n": 51,
-              "title": "Thunder Spears",
+              "title": "Lanças de Trovão",
               "aired": "2019-05-06",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Thunder Spears"
             },
             {
               "n": 52,
-              "title": "Descent",
+              "title": "Descida",
               "aired": "2019-05-13",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Descent"
             },
             {
               "n": 53,
-              "title": "Perfect Game",
+              "title": "Jogo Perfeito",
               "aired": "2019-05-20",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Perfect Game"
             },
             {
               "n": 54,
-              "title": "Hero",
+              "title": "Herói",
               "aired": "2019-05-27",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Hero"
             },
             {
               "n": 55,
-              "title": "Midnight Sun",
+              "title": "Sol da Meia-Noite",
               "aired": "2019-06-03",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Midnight Sun"
             },
             {
               "n": 56,
-              "title": "The Basement",
+              "title": "O Porão",
               "aired": "2019-06-10",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The Basement"
             },
             {
               "n": 57,
-              "title": "That Day",
+              "title": "Aquele Dia",
               "aired": "2019-06-17",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "That Day"
             },
             {
               "n": 58,
-              "title": "Attack Titan",
+              "title": "Titã de Ataque",
               "aired": "2019-06-24",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Attack Titan"
             },
             {
               "n": 59,
-              "title": "The Other Side of the Wall",
+              "title": "O Outro Lado da Muralha",
               "aired": "2019-07-01",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The Other Side of the Wall"
             }
           ]
         },
@@ -515,115 +574,131 @@
           "episodes": [
             {
               "n": 60,
-              "title": "The Other Side of the Sea",
+              "title": "O Outro Lado do Mar",
               "aired": "2020-12-07",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The Other Side of the Sea"
             },
             {
               "n": 61,
-              "title": "Midnight Train",
+              "title": "Trem da Meia-Noite",
               "aired": "2020-12-14",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Midnight Train"
             },
             {
               "n": 62,
-              "title": "The Door of Hope",
+              "title": "A Porta da Esperança",
               "aired": "2020-12-21",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The Door of Hope"
             },
             {
               "n": 63,
-              "title": "From One Hand to Another",
+              "title": "De Uma Mão para Outra",
               "aired": "2020-12-28",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "From One Hand to Another"
             },
             {
               "n": 64,
-              "title": "Declaration of War",
+              "title": "Declaração de Guerra",
               "aired": "2021-01-11",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Declaration of War"
             },
             {
               "n": 65,
-              "title": "The War Hammer Titan",
+              "title": "O Titã Martelo de Guerra",
               "aired": "2021-01-18",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The War Hammer Titan"
             },
             {
               "n": 66,
-              "title": "Assault",
+              "title": "Assalto",
               "aired": "2021-01-25",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Assault"
             },
             {
               "n": 67,
-              "title": "Assassin's Bullet",
+              "title": "A Bala do Assassino",
               "aired": "2021-02-01",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Assassin's Bullet"
             },
             {
               "n": 68,
-              "title": "Brave Volunteers",
+              "title": "Voluntários Corajosos",
               "aired": "2021-02-08",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Brave Volunteers"
             },
             {
               "n": 69,
-              "title": "A Sound Argument",
+              "title": "Um Argumento Sólido",
               "aired": "2021-02-15",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "A Sound Argument"
             },
             {
               "n": 70,
-              "title": "Deceiver",
+              "title": "Enganador",
               "aired": "2021-02-22",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Deceiver"
             },
             {
               "n": 71,
-              "title": "Guides",
+              "title": "Guias",
               "aired": "2021-03-01",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Guides"
             },
             {
               "n": 72,
-              "title": "Children of the Forest",
+              "title": "Filhos da Floresta",
               "aired": "2021-03-08",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Children of the Forest"
             },
             {
               "n": 73,
-              "title": "Savagery",
+              "title": "Selvageria",
               "aired": "2021-03-22",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Savagery"
             },
             {
               "n": 74,
-              "title": "Sole Salvation",
+              "title": "Única Salvação",
               "aired": "2021-03-22",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Sole Salvation"
             },
             {
               "n": 75,
-              "title": "Above and Below",
+              "title": "Acima e Abaixo",
               "aired": "2021-03-29",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Above and Below"
             }
           ]
         },
@@ -633,87 +708,99 @@
           "episodes": [
             {
               "n": 76,
-              "title": "Judgment",
+              "title": "Julgamento",
               "aired": "2022-01-10",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Judgment"
             },
             {
               "n": 77,
-              "title": "Sneak Attack",
+              "title": "Ataque Surpresa",
               "aired": "2022-01-17",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Sneak Attack"
             },
             {
               "n": 78,
-              "title": "Two Brothers",
+              "title": "Dois Irmãos",
               "aired": "2022-01-24",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Two Brothers"
             },
             {
               "n": 79,
-              "title": "Memories of the Future",
+              "title": "Memórias do Futuro",
               "aired": "2022-01-31",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Memories of the Future"
             },
             {
               "n": 80,
-              "title": "From You, 2,000 Years Ago",
+              "title": "De Você, 2000 Anos Atrás",
               "aired": "2022-02-07",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "From You, 2,000 Years Ago"
             },
             {
               "n": 81,
-              "title": "Thaw",
+              "title": "Degelo",
               "aired": "2022-02-14",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Thaw"
             },
             {
               "n": 82,
-              "title": "Sunset",
+              "title": "Pôr do Sol",
               "aired": "2022-02-21",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Sunset"
             },
             {
               "n": 83,
-              "title": "Pride",
+              "title": "Orgulho",
               "aired": "2022-02-28",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Pride"
             },
             {
               "n": 84,
-              "title": "Night of the End",
+              "title": "A Noite do Fim",
               "aired": "2022-03-07",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Night of the End"
             },
             {
               "n": 85,
-              "title": "Traitor",
+              "title": "Traidor",
               "aired": "2022-03-14",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Traitor"
             },
             {
               "n": 86,
-              "title": "Retrospective",
+              "title": "Retrospectiva",
               "aired": "2022-03-21",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Retrospective"
             },
             {
               "n": 87,
-              "title": "The Dawn of Humanity",
+              "title": "O Amanhecer da Humanidade",
               "aired": "2022-04-04",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The Dawn of Humanity"
             }
           ]
         },
@@ -723,52 +810,59 @@
           "episodes": [
             {
               "n": 88,
-              "title": "The Rumbling",
+              "title": "O Ressonar",
               "aired": "2023-11-05",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The Rumbling"
             },
             {
               "n": 89,
-              "title": "The Wings of Freedom",
+              "title": "As Asas da Liberdade",
               "aired": "2023-11-05",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The Wings of Freedom"
             },
             {
               "n": 90,
-              "title": "In the Depths of Despair",
+              "title": "Nas Profundezas do Desespero",
               "aired": "2023-11-05",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "In the Depths of Despair"
             },
             {
               "n": 91,
-              "title": "The Battle of Heaven and Earth",
+              "title": "A Batalha do Céu e da Terra",
               "aired": "2023-11-19",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "The Battle of Heaven and Earth"
             },
             {
               "n": 92,
-              "title": "Dedicate Your Heart",
+              "title": "Dedique o Seu Coração",
               "aired": "2023-11-19",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Dedicate Your Heart"
             },
             {
               "n": 93,
-              "title": "A Long Dream",
+              "title": "Um Longo Sonho",
               "aired": "2023-11-19",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "A Long Dream"
             },
             {
               "n": 94,
-              "title": "Toward the Tree on That Hill",
+              "title": "Rumo à Árvore Naquela Colina",
               "aired": "2023-11-19",
               "watched": true,
-              "duration": 24
+              "duration": 24,
+              "titleOriginal": "Toward the Tree on That Hill"
             }
           ]
         }
@@ -776,19 +870,21 @@
       "specials": [
         {
           "n": 95,
-          "title": "The Final Chapters (Part 1)",
+          "title": "Os Capítulos Finais (Parte 1)",
           "aired": "2023-03-04",
           "watched": true,
           "special": true,
-          "duration": 61
+          "duration": 61,
+          "titleOriginal": "The Final Chapters (Part 1)"
         },
         {
           "n": 96,
-          "title": "The Final Chapters (Part 2)",
+          "title": "Os Capítulos Finais (Parte 2)",
           "aired": "2023-11-05",
           "watched": true,
           "special": true,
-          "duration": 85
+          "duration": 85,
+          "titleOriginal": "The Final Chapters (Part 2)"
         }
       ],
       "totalEpisodes": 94,
