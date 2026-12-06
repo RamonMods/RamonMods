@@ -6,7 +6,7 @@ Catálogo pessoal de filmes, séries e animes — capas, temporadas, episódios,
 - Visual: shell e home do opencode (MIT), com CSS próprio para o catálogo.
 - Dados: `data/animes.json`.
 - Guia completo: `data/guia-attack-on-titan.json`, aberto em `#/guia/attack-on-titan` (spoilers de todas as temporadas).
-- Progresso: salvo no `localStorage` do navegador; botão **Exportar progresso** gera um JSON.
+- Progresso: salvo no `localStorage` do navegador.
 - Status: verde = assistido, laranja = em andamento, vermelho = não começou.
 
 ## Estrutura
@@ -26,16 +26,7 @@ assets/ui.css          dialog, toast e responsividade
 assets/covers/         capas dos títulos
 assets/fonts/          Inter e OpenMono
 _headers               CSP e cache do Cloudflare Pages
-tools/serve.js         servidor local de teste
 ```
-
-## Rodar local
-
-```sh
-node tools/serve.js . 4173
-```
-
-Abrir `http://127.0.0.1:4173/`.
 
 ## Deploy
 
@@ -45,7 +36,7 @@ npx wrangler pages deploy . --project-name ramonmods --branch=main --commit-dirt
 
 ## Adicionar um título
 
-Use o botão **+ Adicionar título** no catálogo. Para dados completos (sinopse, elenco, capa e episódios reais), edite `data/animes.json`:
+Para adicionar um título, edite `data/animes.json` com o registro completo (sinopse, elenco, capa e episódios reais):
 
 ```json
 {

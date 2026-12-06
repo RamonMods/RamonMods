@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T20:02:01.943Z",
-  "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_episodes",
+  "updatedAt": "2026-12-06T20:57:14.993Z",
+  "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_episodes · https://www.tvmaze.com/shows/78665/dexter-resurrection",
   "animes": [
     {
       "id": "attack-on-titan",
@@ -796,6 +796,205 @@
       "type": "anime",
       "cover": "assets/covers/attack-on-titan.jpg",
       "titleOriginal": "Shingeki no Kyojin"
+    },
+    {
+      "id": "dexter-resurrection",
+      "title": "Dexter: Resurrection",
+      "titleOriginal": "Dexter: Resurrection",
+      "type": "serie",
+      "year": 2025,
+      "yearEnd": 2026,
+      "studio": "Showtime · Paramount+",
+      "creator": "Clyde Phillips",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Suspense",
+        "Mistério"
+      ],
+      "synopsis": "Dez semanas após os eventos de Dexter: New Blood, Dexter Morgan desperta do coma e vai a Nova York em busca de Harrison, disposto a reconstruir a relação com o filho. Enquanto tenta recomeçar longe de Miami, o passado o alcança: Angel Batista chega à cidade com perguntas e uma sociedade secreta de assassinos cruza seu caminho. Na segunda temporada, Dexter se vê dividido entre dois assassinos e encara uma crise de meia-idade, enquanto Harrison segue seu próprio senso de justiça.",
+      "art": "blood",
+      "accent": "#b3212b",
+      "cover": "assets/covers/dexter-resurrection.jpg",
+      "cast": [
+        {
+          "name": "Dexter Morgan",
+          "va": "Michael C. Hall"
+        },
+        {
+          "name": "Harrison Morgan",
+          "va": "Jack Alcott"
+        },
+        {
+          "name": "Charley Brown",
+          "va": "Uma Thurman"
+        },
+        {
+          "name": "Leon Prater",
+          "va": "Peter Dinklage"
+        },
+        {
+          "name": "Angel Batista",
+          "va": "David Zayas"
+        },
+        {
+          "name": "Harry Morgan",
+          "va": "James Remar"
+        },
+        {
+          "name": "Lucas Stark / Five Borough Killer",
+          "va": "Dan Stevens"
+        },
+        {
+          "name": "Captain Mixon",
+          "va": "Bokeem Woodbine"
+        },
+        {
+          "name": "Joey Quinn",
+          "va": "Desmond Harrington"
+        },
+        {
+          "name": "Fiona Mixon",
+          "va": "Nona Parker Johnson"
+        },
+        {
+          "name": "Don Framt / New York Ripper",
+          "va": "Brian Cox"
+        },
+        {
+          "name": "Blessing Kamara",
+          "va": "Ntare Guma Mbaho Mwine"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "temporada-1",
+          "title": "Temporada 1",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "A Beating Heart...",
+              "aired": "2025-07-11",
+              "watched": true,
+              "duration": 51
+            },
+            {
+              "n": 2,
+              "title": "Camera Shy",
+              "aired": "2025-07-11",
+              "watched": true,
+              "duration": 47
+            },
+            {
+              "n": 3,
+              "title": "Backseat Driver",
+              "aired": "2025-07-18",
+              "watched": true,
+              "duration": 52
+            },
+            {
+              "n": 4,
+              "title": "Call Me Red",
+              "aired": "2025-07-25",
+              "watched": true,
+              "duration": 66
+            },
+            {
+              "n": 5,
+              "title": "Murder Horny",
+              "aired": "2025-08-01",
+              "watched": true,
+              "duration": 49
+            },
+            {
+              "n": 6,
+              "title": "Cats & Mouse",
+              "aired": "2025-08-08",
+              "watched": true,
+              "duration": 56
+            },
+            {
+              "n": 7,
+              "title": "Course Correction",
+              "aired": "2025-08-15",
+              "watched": true,
+              "duration": 53
+            },
+            {
+              "n": 8,
+              "title": "The Kill Room Where It Happens",
+              "aired": "2025-08-22",
+              "watched": true,
+              "duration": 45
+            },
+            {
+              "n": 9,
+              "title": "Touched by an Ángel",
+              "aired": "2025-08-29",
+              "watched": true,
+              "duration": 47
+            },
+            {
+              "n": 10,
+              "title": "And Justice For All...",
+              "aired": "2025-09-05",
+              "watched": true,
+              "duration": 46
+            }
+          ]
+        },
+        {
+          "id": "temporada-2",
+          "title": "Temporada 2",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Risky Business",
+              "aired": "2026-10-30",
+              "watched": true,
+              "duration": 50
+            },
+            {
+              "n": 2,
+              "title": "Fallen",
+              "aired": "2026-11-06",
+              "watched": true,
+              "duration": 58
+            },
+            {
+              "n": 3,
+              "title": "Live Free and Die",
+              "aired": "2026-11-13",
+              "watched": true,
+              "duration": 55
+            },
+            {
+              "n": 4,
+              "title": "Young Blood",
+              "aired": "2026-11-20",
+              "watched": true,
+              "duration": 60
+            },
+            {
+              "n": 5,
+              "title": "Out of the Past",
+              "aired": "2026-11-27",
+              "watched": true,
+              "duration": 53
+            },
+            {
+              "n": 6,
+              "title": "Panic Attack",
+              "aired": "2026-12-04",
+              "watched": true,
+              "duration": 63
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 16,
+      "totalSpecials": 0
     }
   ]
 }

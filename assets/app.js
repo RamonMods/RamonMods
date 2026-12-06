@@ -583,6 +583,15 @@
   }
 
   /* ---------------- cards ---------------- */
+  function iconeCardStatus(status) {
+    const icones = {
+      seen: '<circle cx="8" cy="8" r="6.2"/><path d="M5.1 8.2l1.9 1.9 3.9-4.2"/>',
+      watching: '<circle cx="8" cy="8" r="6.2"/><path d="M6.6 5.4v5.2L10.7 8z"/>',
+      unseen: '<circle cx="8" cy="8" r="6.2"/><path d="M8 4.6v3.8l2.6 1.5"/>'
+    };
+    return `<svg class="anime-status-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icones[status] || icones.unseen}</svg>`;
+  }
+
   function cardHTML(anime) {
     const p = progresso(anime);
     const status = statusDe(anime);
@@ -599,14 +608,14 @@
       : `<span class="anime-cover-fallback" aria-hidden="true"><span>${escapar(iniciais(anime.title))}</span></span>`;
     return `<li class="catalog-card anime-card" data-status="${status}" data-tipo="${tipo}" data-genero="${generoSlugs(anime).join(" ")}">
 <a href="#/item/${encodeURIComponent(anime.id)}" aria-label="${escapar(rotulo)}">
-<div class="anime-cover">${coverHTML}<span class="anime-status status-${status}"><span class="status-dot" aria-hidden="true"></span>${STATUS[status]}</span></div>
+<div class="anime-cover">${coverHTML}<span class="anime-status status-${status}">${iconeCardStatus(status)}${STATUS[status]}</span></div>
 <div class="anime-card-body">
 <div class="catalog-card-head"><span class="catalog-card-tipo">${TIPOS[tipo]}</span><span class="catalog-card-origem">${escapar(anoLabel(anime))}</span></div>
 <h3>${escapar(anime.title)}</h3>
 ${sinopse ? `<p>${escapar(sinopse)}</p>` : ""}
 ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
 <div class="anime-card-progress"><span class="anime-progress-bar"><span style="width:${p.pct}%"></span></span><span class="anime-progress-text">${p.vistos}/${p.total} ep · ${p.pct}%</span></div>
-<div class="catalog-card-meta"><span class="catalog-card-cat">${escapar(anime.studio || "—")}</span><span class="catalog-card-arrow" aria-hidden="true">abrir dossiê →</span></div>
+<div class="catalog-card-meta"><span class="catalog-card-cat">${escapar(anime.studio || "—")}</span><span class="catalog-card-arrow" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6h7M6.7 3.2L9.5 6l-2.8 2.8"/></svg></span></div>
 </div>
 </a></li>`;
   }

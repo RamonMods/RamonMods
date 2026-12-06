@@ -152,9 +152,9 @@
         <legend class="catalog-legend">Tipo</legend>
         <span class="catalog-filter-title" aria-hidden="true">Tipo</span>
         <button type="button" data-tipo="all" aria-pressed="true">Tudo <span class="catalog-count" data-count="tipo-all">1</span></button>
-        <button type="button" data-tipo="anime" aria-pressed="false">Animes <span class="catalog-count" data-count="tipo-anime">1</span></button>
-        <button type="button" data-tipo="serie" aria-pressed="false">Séries <span class="catalog-count" data-count="tipo-serie">0</span></button>
         <button type="button" data-tipo="filme" aria-pressed="false">Filmes <span class="catalog-count" data-count="tipo-filme">0</span></button>
+        <button type="button" data-tipo="serie" aria-pressed="false">Séries <span class="catalog-count" data-count="tipo-serie">0</span></button>
+        <button type="button" data-tipo="anime" aria-pressed="false">Animes <span class="catalog-count" data-count="tipo-anime">1</span></button>
       </fieldset>
       <fieldset class="catalog-filters" id="filtro-status">
         <legend class="catalog-legend">Status</legend>
@@ -170,12 +170,8 @@
       </div>
       <div class="catalog-status-row">
         <p class="catalog-status" id="catalog-status" role="status" aria-live="polite">Carregando…</p>
-        <button type="button" class="catalog-clear-filters" id="limpar-filtros" hidden>Limpar filtros</button>
+        <button type="button" class="catalog-clear-filters" id="limpar-filtros" hidden><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6"/></svg>Limpar filtros</button>
       </div>
-    </div>
-    <div class="catalog-tools">
-      <button type="button" class="catalog-more" id="add-btn">+ Adicionar título</button>
-      <button type="button" class="catalog-more" id="export-btn">Exportar progresso</button>
     </div>
     <ul class="catalog-grid" id="catalog-grid" role="list" aria-label="Títulos do arquivo"></ul>
     <div class="catalog-more-wrap">
@@ -238,7 +234,7 @@
   <h2 data-slot="label">Sobre o arquivo</h2>
   <div data-slot="body">
     <p data-slot="lead" id="sobre-texto">Carregando…</p>
-    <p>Os dados ficam em <code>data/animes.json</code>. O progresso e os títulos adicionados ficam neste navegador; use <strong>Exportar progresso</strong> para guardar uma cópia em JSON.</p>
+    <p>Os dados ficam em <code>data/animes.json</code>. O progresso e os títulos adicionados ficam neste navegador.</p>
     <p>O código do site fica no <a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer">repositório RamonMods</a>.</p>
     <dl class="arquivo-stats" id="sobre-stats"></dl>
     <div data-component="oss-proof" data-layout="stats">
