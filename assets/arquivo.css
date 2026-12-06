@@ -22,7 +22,7 @@
 }
 .anime-cover {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 2 / 3;
   background: #101010;
   overflow: hidden;
   border-bottom: 1px solid var(--border);

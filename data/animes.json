@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T20:57:14.993Z",
+  "updatedAt": "2026-12-06T21:06:45.822Z",
   "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_episodes · https://www.tvmaze.com/shows/78665/dexter-resurrection",
   "animes": [
     {
@@ -794,7 +794,7 @@
       "totalEpisodes": 94,
       "totalSpecials": 2,
       "type": "anime",
-      "cover": "assets/covers/attack-on-titan.jpg",
+      "cover": "assets/covers/attack-on-titan-poster.jpg",
       "titleOriginal": "Shingeki no Kyojin"
     },
     {
@@ -873,73 +873,93 @@
           "episodes": [
             {
               "n": 1,
-              "title": "A Beating Heart...",
+              "title": "Um Coração Batendo...",
               "aired": "2025-07-11",
               "watched": true,
-              "duration": 51
+              "duration": 51,
+              "titleOriginal": "A Beating Heart...",
+              "upcoming": false
             },
             {
               "n": 2,
-              "title": "Camera Shy",
+              "title": "Fuga da Câmera",
               "aired": "2025-07-11",
               "watched": true,
-              "duration": 47
+              "duration": 47,
+              "titleOriginal": "Camera Shy",
+              "upcoming": false
             },
             {
               "n": 3,
-              "title": "Backseat Driver",
+              "title": "Passageiro do Banco de Trás",
               "aired": "2025-07-18",
               "watched": true,
-              "duration": 52
+              "duration": 52,
+              "titleOriginal": "Backseat Driver",
+              "upcoming": false
             },
             {
               "n": 4,
-              "title": "Call Me Red",
+              "title": "Pode Me Chamar de Red",
               "aired": "2025-07-25",
               "watched": true,
-              "duration": 66
+              "duration": 66,
+              "titleOriginal": "Call Me Red",
+              "upcoming": false
             },
             {
               "n": 5,
-              "title": "Murder Horny",
+              "title": "Fome de Matar",
               "aired": "2025-08-01",
               "watched": true,
-              "duration": 49
+              "duration": 49,
+              "titleOriginal": "Murder Horny",
+              "upcoming": false
             },
             {
               "n": 6,
-              "title": "Cats & Mouse",
+              "title": "Gato e Rato",
               "aired": "2025-08-08",
               "watched": true,
-              "duration": 56
+              "duration": 56,
+              "titleOriginal": "Cats & Mouse",
+              "upcoming": false
             },
             {
               "n": 7,
-              "title": "Course Correction",
+              "title": "Correção de Rota",
               "aired": "2025-08-15",
               "watched": true,
-              "duration": 53
+              "duration": 53,
+              "titleOriginal": "Course Correction",
+              "upcoming": false
             },
             {
               "n": 8,
-              "title": "The Kill Room Where It Happens",
+              "title": "A Sala Onde Tudo Acontece",
               "aired": "2025-08-22",
               "watched": true,
-              "duration": 45
+              "duration": 45,
+              "titleOriginal": "The Kill Room Where It Happens",
+              "upcoming": false
             },
             {
               "n": 9,
-              "title": "Touched by an Ángel",
+              "title": "Tocado por um Anjo",
               "aired": "2025-08-29",
               "watched": true,
-              "duration": 47
+              "duration": 47,
+              "titleOriginal": "Touched by an Ángel",
+              "upcoming": false
             },
             {
               "n": 10,
-              "title": "And Justice For All...",
+              "title": "E Justiça para Todos...",
               "aired": "2025-09-05",
               "watched": true,
-              "duration": 46
+              "duration": 46,
+              "titleOriginal": "And Justice For All...",
+              "upcoming": false
             }
           ]
         },
@@ -949,51 +969,105 @@
           "episodes": [
             {
               "n": 1,
-              "title": "Risky Business",
+              "title": "Negócio Arriscado",
               "aired": "2026-10-30",
               "watched": true,
-              "duration": 50
+              "duration": 50,
+              "titleOriginal": "Risky Business",
+              "upcoming": false,
+              "image": "assets/episodes/dexter-resurrection/s2e1.jpg"
             },
             {
               "n": 2,
-              "title": "Fallen",
+              "title": "Caído",
               "aired": "2026-11-06",
               "watched": true,
-              "duration": 58
+              "duration": 58,
+              "titleOriginal": "Fallen",
+              "upcoming": false,
+              "image": "assets/episodes/dexter-resurrection/s2e2.jpg"
             },
             {
               "n": 3,
-              "title": "Live Free and Die",
+              "title": "Viva Livre e Morra",
               "aired": "2026-11-13",
               "watched": true,
-              "duration": 55
+              "duration": 55,
+              "titleOriginal": "Live Free and Die",
+              "upcoming": false,
+              "image": "assets/episodes/dexter-resurrection/s2e3.jpg"
             },
             {
               "n": 4,
-              "title": "Young Blood",
+              "title": "Sangue Jovem",
               "aired": "2026-11-20",
               "watched": true,
-              "duration": 60
+              "duration": 60,
+              "titleOriginal": "Young Blood",
+              "upcoming": false,
+              "image": "assets/episodes/dexter-resurrection/s2e4.jpg"
             },
             {
               "n": 5,
-              "title": "Out of the Past",
+              "title": "Do Passado",
               "aired": "2026-11-27",
               "watched": true,
-              "duration": 53
+              "duration": 53,
+              "titleOriginal": "Out of the Past",
+              "upcoming": false,
+              "image": "assets/episodes/dexter-resurrection/s2e5.jpg"
             },
             {
               "n": 6,
-              "title": "Panic Attack",
+              "title": "Ataque de Pânico",
               "aired": "2026-12-04",
               "watched": true,
-              "duration": 63
+              "duration": 63,
+              "titleOriginal": "Panic Attack",
+              "upcoming": false,
+              "image": "assets/episodes/dexter-resurrection/s2e6.jpg"
+            },
+            {
+              "n": 7,
+              "title": "Jogo Começou",
+              "titleOriginal": "Game On",
+              "aired": "2026-12-11",
+              "watched": false,
+              "upcoming": true,
+              "image": "assets/covers/dexter-resurrection.jpg"
+            },
+            {
+              "n": 8,
+              "title": "Regra Número Um",
+              "titleOriginal": "Rule Number One",
+              "aired": "2026-12-18",
+              "watched": false,
+              "upcoming": true,
+              "image": "assets/covers/dexter-resurrection.jpg"
+            },
+            {
+              "n": 9,
+              "title": "Crédito a Quem Merece",
+              "titleOriginal": "Credit Where Credit Is Due",
+              "aired": "2026-12-25",
+              "watched": false,
+              "upcoming": true,
+              "image": "assets/covers/dexter-resurrection.jpg"
+            },
+            {
+              "n": 10,
+              "title": "Agora Você Me Vê",
+              "titleOriginal": "Now You See Me",
+              "aired": "2027-01-01",
+              "watched": false,
+              "upcoming": true,
+              "image": "assets/covers/dexter-resurrection.jpg"
             }
           ]
         }
       ],
       "specials": [],
-      "totalEpisodes": 16,
+      "totalEpisodes": 20,
       "totalSpecials": 0
     }
   ]

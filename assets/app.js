@@ -152,7 +152,7 @@
   }
 
   function progresso(anime) {
-    const eps = episodiosDe(anime);
+    const eps = episodiosDe(anime).filter((ep) => !ep.upcoming);
     const total = eps.length;
     const vistos = eps.filter((ep) => ep.watched).length;
     const pct = total ? Math.round((vistos / total) * 100) : 0;
@@ -171,10 +171,12 @@
   }
 
   function duracaoTotal(anime) {
-    return episodiosDe(anime).reduce(
-      (soma, ep) => soma + (Number(ep.duration) || (tipoDe(anime) === "filme" ? 0 : 24)),
-      0
-    );
+    return episodiosDe(anime)
+      .filter((ep) => !ep.upcoming)
+      .reduce(
+        (soma, ep) => soma + (Number(ep.duration) || (tipoDe(anime) === "filme" ? 0 : 24)),
+        0
+      );
   }
 
   function estatisticas() {
@@ -185,7 +187,7 @@
     let personagens = 0;
     for (const anime of itens) {
       const lista = episodiosDe(anime);
-      eps += lista.length;
+      eps += lista.filter((ep) => !ep.upcoming).length;
       temporadas += (anime.seasons || []).length;
       minutos += duracaoTotal(anime);
       personagens += (anime.cast || []).length;
@@ -735,24 +737,6 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
     el.textContent = `${s.itens} ${s.itens === 1 ? "título" : "títulos"}, ${s.eps} ${s.eps === 1 ? "episódio" : "episódios"}, ${s.temporadas} ${s.temporadas === 1 ? "temporada" : "temporadas"} e ${s.personagens} ${s.personagens === 1 ? "personagem" : "personagens"}.`;
   }
 
-  function renderLogoWall() {
-    const s = estatisticas();
-    const longo = $("#logo-wall-label-long");
-    const curto = $("#logo-wall-label-short");
-    if (longo) longo.innerHTML = `Montado a partir de <span data-slot="number">${s.itens}</span> ${s.itens === 1 ? "título" : "títulos"}`;
-    if (curto) curto.innerHTML = `<span data-slot="number">${s.itens}</span> ${s.itens === 1 ? "título" : "títulos"}`;
-    const logos = $("#logo-wall-logos");
-    if (!logos) return;
-    const nomes = [];
-    for (const anime of estado.animes.slice(0, 4)) nomes.push(anime.title);
-    const estudios = [...new Set(estado.animes.map((a) => a.studio).filter(Boolean))].slice(0, 4);
-    nomes.push(...estudios);
-    nomes.push(`${s.eps} episódios`);
-    logos.innerHTML = nomes
-      .map((nome, i) => `<div data-slot="slot" style="--index:${i}"><span data-slot="brand"><span data-slot="mark" data-nome="${escapar(nome)}"></span></span></div>`)
-      .join("");
-  }
-
   const ARTES_STATUS = {
     seen: `<circle class="art-ring" cx="24" cy="24" r="15.5"/><path class="art-check" d="M15.5 24.5l6 6L33 18.5"/>`,
     watching: `<rect class="art-slate" x="5" y="22" width="38" height="21" rx="2"/><path class="art-slate-lid" d="M5 22l3-9h38l-3 9z"/><path class="art-slate-stripes" d="M12 13l-3 9M21 13l-3 9M30 13l-3 9M39 13l-3 9"/><path class="art-slate-lines" d="M11 30h11M11 36h7"/><circle class="art-play-ring" cx="37" cy="32" r="5.5"/><path class="art-play" d="M35 29v6l5-3z"/>`,
@@ -900,7 +884,6 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
 
   function renderTudo() {
     renderHero();
-    renderLogoWall();
     renderProdutos();
     renderGeneros();
     renderFicha();
@@ -911,23 +894,33 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
   /* ---------------- dossiê ---------------- */
   function episodioHTML(seasonId, ep, opts = {}) {
     const numero = opts.filme ? "FILME" : opts.especial ? `SP${opts.numeroEspecial ?? ep.n}` : String(ep.n).padStart(2, "0");
-    return `<div class="ep-row ${ep.watched ? "is-watched" : ""}" data-ep-row="${escapar(seasonId)}:${ep.n}">
-<label class="ep-check-wrap"><input class="ep-check" type="checkbox" ${ep.watched ? "checked" : ""} data-season="${escapar(seasonId)}" data-ep="${ep.n}" aria-label="Marcar ${escapar(ep.title)} como assistido"><span class="ep-tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5"/></svg></span></label>
+    const proximo = Boolean(ep.upcoming);
+    const data = formatarData(ep.aired);
+    const capa = ep.image ? `<span class="ep-thumb"><img src="${escapar(ep.image)}" alt="" loading="lazy" decoding="async"></span>` : "";
+    const check = proximo
+      ? `<span class="ep-check-wrap ep-check-empty" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6"/><path d="M8 4.8V8l2.1 1.3"/></svg></span>`
+      : `<label class="ep-check-wrap"><input class="ep-check" type="checkbox" ${ep.watched ? "checked" : ""} data-season="${escapar(seasonId)}" data-ep="${ep.n}" aria-label="Marcar ${escapar(ep.title)} como assistido"><span class="ep-tick" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5"/></svg></span></label>`;
+    const badge = proximo ? `<span class="ep-badge">Em breve${data ? ` · ${data.slice(0, 5)}` : ""}</span>` : "";
+    return `<div class="ep-row ${ep.watched ? "is-watched" : ""} ${proximo ? "is-upcoming" : ""} ${capa ? "" : "sem-thumb"}" data-ep-row="${escapar(seasonId)}:${ep.n}">
+${check}
 <span class="ep-num ${opts.especial ? "ep-special" : ""}">${numero}</span>
-<span class="ep-title">${escapar(ep.title)}</span>
-<span class="ep-date">${formatarData(ep.aired)}</span>
+${capa}
+<span class="ep-title"${ep.titleOriginal ? ` title="${escapar(ep.titleOriginal)}"` : ""}>${escapar(ep.title)}${badge}</span>
+<span class="ep-date">${data}</span>
 </div>`;
   }
 
   function temporadaHTML(season, aberta = false) {
     const eps = season.episodes || [];
     const especiais = season.id === "specials";
-    const vistos = eps.filter((ep) => ep.watched).length;
+    const lancados = eps.filter((ep) => !ep.upcoming);
+    const emBreve = eps.length - lancados.length;
+    const vistos = lancados.filter((ep) => ep.watched).length;
     return `<details class="season" data-season="${escapar(season.id)}" ${aberta ? "open" : ""}>
 <summary>
 <span class="season-title">${escapar(season.title)}</span>
-<span class="season-count">${eps.length} eps</span>
-<span class="season-progress js-season-progress">${vistos}/${eps.length}</span>
+<span class="season-count">${lancados.length} eps${emBreve ? ` · ${emBreve} em breve` : ""}</span>
+<span class="season-progress js-season-progress">${vistos}/${lancados.length}</span>
 </summary>
 <div class="season-body">${eps.map((ep, i) => episodioHTML(season.id, ep, { especial: especiais, numeroEspecial: i + 1 })).join("")}</div>
 </details>`;
@@ -940,11 +933,16 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
     const ehFilme = tipo === "filme";
     const normal = (anime.seasons || []).reduce((soma, season) => soma + (season.episodes || []).length, 0);
     const especiais = (anime.specials || []).length;
+    const emBreve = (anime.seasons || []).reduce(
+      (soma, season) => soma + (season.episodes || []).filter((ep) => ep.upcoming).length,
+      0
+    );
+    const lancados = normal - emBreve;
     const totalLabel = ehFilme
       ? Number(anime.runtime)
         ? `${anime.runtime} min`
         : "Filme"
-      : `${normal} episódios${especiais ? ` + ${especiais} especiais` : ""}`;
+      : `${lancados} episódios${emBreve ? ` lançados · ${emBreve} em breve` : ""}${especiais ? ` + ${especiais} especiais` : ""}`;
     const temporadas = [
       ...(anime.seasons || []),
       ...(especiais ? [{ id: "specials", title: "Especiais", episodes: anime.specials }] : [])
@@ -1252,7 +1250,10 @@ ${secao("09", "O final explicado", `<p class="guia-final" data-guia-busca="${gui
         seasonId === "specials"
           ? { episodes: anime.specials || [] }
           : (anime.seasons || []).find((s) => s.id === seasonId);
-      if (season) el.textContent = `${season.episodes.filter((ep) => ep.watched).length}/${season.episodes.length}`;
+      if (season) {
+        const lancados = season.episodes.filter((ep) => !ep.upcoming);
+        el.textContent = `${lancados.filter((ep) => ep.watched).length}/${lancados.length}`;
+      }
     });
     const hint = $(".js-season-hint");
     if (hint) hint.textContent = `${p.vistos}/${p.total} marcados`;
