@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300">
+  <style>
+    .traco { fill: none; stroke: #0c0c0c; stroke-width: 18; }
+    .miolo { fill: #0c0c0c; }
+    @media (prefers-color-scheme: dark) {
+      .traco { stroke: #fbfbfb; }
+      .miolo { fill: #fbfbfb; }
+    }
+  </style>
+  <path class="traco" d="M120 30 210 82v136l-90 52-90-52V82l90-52Z"/>
+  <path class="miolo" d="M120 100 165 126v56l-45 26-45-26v-56l45-26Z"/>
+</svg>

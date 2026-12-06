@@ -1,0 +1,339 @@
+/* Dossiê — capa, ficha, elenco, temporadas e episódios. */
+
+.anime-detail {
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 1rem 0 4rem;
+}
+.detail-back {
+  display: inline-flex;
+  align-items: center;
+  gap: .375rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  color: var(--text-weak);
+  text-decoration: none;
+  margin-bottom: 1.5rem;
+}
+.detail-back:hover { color: var(--text-strong); }
+.detail-back:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+
+.detail-hero {
+  display: grid;
+  grid-template-columns: minmax(200px, 280px) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 2rem;
+}
+.detail-poster {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  border: 1px solid var(--border);
+  background: #101010;
+  overflow: hidden;
+}
+.detail-poster img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.detail-poster-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+  background:
+    radial-gradient(120% 90% at 80% 10%, color-mix(in srgb, var(--link) 26%, transparent), transparent 62%),
+    linear-gradient(160deg, #1c1c1c, #0c0c0c 70%);
+  color: #fafafa;
+}
+.detail-poster-year {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  color: rgba(255,255,255,.6);
+}
+.detail-poster-num {
+  font-family: var(--font-mono);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: .9;
+  letter-spacing: -.06em;
+  margin-top: auto;
+}
+.detail-poster-label {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  color: rgba(255,255,255,.6);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.detail-poster-mark {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  color: rgba(255,255,255,.4);
+  margin-top: .75rem;
+  letter-spacing: .12em;
+}
+
+.detail-head { min-width: 0; }
+.detail-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  color: var(--text-weak);
+}
+.detail-type {
+  border: 1px solid var(--border-control);
+  padding: .25rem .5rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--text-strong);
+}
+.detail-status {
+  display: inline-flex;
+  align-items: center;
+  gap: .375rem;
+  border: 1px solid currentColor;
+  padding: .25rem .5rem;
+}
+.detail-title {
+  font-family: var(--font-mono);
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: -.04em;
+  margin: .75rem 0 .25rem;
+  color: var(--text-strong);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.detail-jp {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small, .875rem);
+  color: var(--text-weak);
+  margin-bottom: .75rem;
+}
+.detail-synopsis {
+  max-width: 62ch;
+  font-size: var(--fs-small, .875rem);
+  line-height: 1.55;
+  color: var(--text);
+  text-wrap: pretty;
+}
+.detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .375rem;
+  margin-top: 1rem;
+}
+.detail-tag {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  border: 1px solid var(--border);
+  padding: .25rem .5rem;
+  color: var(--text-weak);
+}
+.detail-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: .75rem;
+  margin-top: 1.25rem;
+}
+.detail-meta div {
+  border-top: 1px solid var(--border);
+  padding-top: .5rem;
+  min-width: 0;
+}
+.detail-meta dt {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  color: var(--text-weak);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.detail-meta dd {
+  margin: .25rem 0 0;
+  font-size: var(--fs-small, .875rem);
+  color: var(--text-strong);
+  overflow-wrap: anywhere;
+}
+
+.detail-progress { margin-top: 1.25rem; max-width: 34rem; }
+.detail-progress-bar {
+  height: 6px;
+  background: var(--border);
+  overflow: hidden;
+}
+.detail-progress-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--status-ok);
+  transition: width .3s ease;
+}
+.detail-progress[data-status="seen"] .detail-progress-bar > span { background: var(--status-ok); }
+.detail-progress[data-status="watching"] .detail-progress-bar > span { background: var(--status-degraded); }
+.detail-progress[data-status="unseen"] .detail-progress-bar > span { background: var(--status-outage); }
+.detail-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: .375rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  color: var(--text-weak);
+}
+.detail-cast, .detail-seasons { margin-top: 2rem; }
+.detail-cast h2, .detail-seasons h2 {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  letter-spacing: -.01em;
+  color: var(--text-strong);
+  margin-bottom: .75rem;
+}
+.detail-cast-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: .5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cast-chip {
+  display: flex;
+  flex-direction: column;
+  gap: .125rem;
+  border: 1px solid var(--border);
+  padding: .625rem .75rem;
+  background: var(--bg);
+  min-width: 0;
+}
+.cast-name {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small, .875rem);
+  color: var(--text-strong);
+  overflow-wrap: anywhere;
+}
+.cast-va {
+  font-size: var(--fs-micro, .6875rem);
+  color: var(--text-weak);
+  overflow-wrap: anywhere;
+}
+
+.detail-seasons-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: .75rem;
+}
+.detail-seasons-head h2 { margin: 0; }
+.js-season-hint {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  color: var(--text-weak);
+  white-space: nowrap;
+}
+.season {
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+.season + .season { margin-top: .5rem; }
+.season summary {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .75rem 1rem;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-mono);
+  font-size: var(--fs-small, .875rem);
+  color: var(--text-strong);
+}
+.season summary::-webkit-details-marker { display: none; }
+.season summary::before {
+  content: "+";
+  display: inline-flex;
+  justify-content: center;
+  width: 1rem;
+  flex: 0 0 1rem;
+  color: var(--text-weak);
+}
+.season[open] summary::before { content: "−"; }
+.season-title { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.season-count, .season-progress {
+  color: var(--text-weak);
+  font-size: var(--fs-micro, .6875rem);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.season-body { border-top: 1px solid var(--border); }
+.ep-row {
+  display: grid;
+  grid-template-columns: 1.25rem 2.5rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .75rem;
+  padding: .5rem 1rem;
+  border-bottom: 1px solid var(--border);
+  font-size: var(--fs-small, .875rem);
+}
+.ep-row:last-child { border-bottom: 0; }
+.ep-row.is-watched { background: color-mix(in srgb, var(--status-ok) 7%, transparent); }
+.ep-check-wrap { display: flex; align-items: center; justify-content: center; }
+.ep-check {
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  border: 1px solid var(--border-control);
+  background: var(--bg);
+  cursor: pointer;
+  position: relative;
+  flex: 0 0 auto;
+}
+.ep-check:checked { background: var(--status-ok); border-color: var(--status-ok); }
+.ep-check:checked::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 0;
+  width: 4px;
+  height: 8px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.ep-check:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.ep-num {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  color: var(--text-weak);
+  font-variant-numeric: tabular-nums;
+}
+.ep-num.ep-special { color: var(--link); }
+.ep-title { color: var(--text); overflow-wrap: anywhere; }
+.ep-row.is-watched .ep-title { color: var(--text-strong); }
+.ep-date {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  color: var(--text-weak);
+  white-space: nowrap;
+}
+.movie-box { border: 1px solid var(--border); background: var(--bg); }
+.movie-box .ep-row { border-bottom: 0; padding: 1rem; }
+
+@media (max-width: 48rem) {
+  .detail-hero { grid-template-columns: 1fr; gap: 1.25rem; }
+  .detail-poster { max-width: 16rem; }
+  .detail-title { font-size: clamp(1.6rem, 7vw, 2.4rem); }
+  .ep-row { grid-template-columns: 1.25rem 2rem minmax(0, 1fr); }
+  .ep-date { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .detail-progress-bar > span { transition: none !important; }
+}

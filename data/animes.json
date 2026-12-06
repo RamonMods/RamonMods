@@ -1,0 +1,801 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-06T20:02:01.943Z",
+  "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_episodes",
+  "animes": [
+    {
+      "id": "attack-on-titan",
+      "title": "Attack on Titan",
+      "titleJp": "進撃の巨人",
+      "titleRomaji": "Shingeki no Kyojin",
+      "year": 2013,
+      "yearEnd": 2023,
+      "studio": "WIT Studio · MAPPA",
+      "creator": "Hajime Isayama",
+      "genres": [
+        "Ação",
+        "Drama",
+        "Fantasia sombria",
+        "Mistério"
+      ],
+      "synopsis": "A humanidade sobrevive atrás de três muralhas colossais, protegida de titãs que devoram pessoas sem motivo aparente. Quando o Titã Colossal abre uma brecha na Muralha Maria, Eren Yeager perde a casa e a mãe no mesmo dia. Ao lado de Mikasa e Armin, ele entra para a Divisão de Reconhecimento disposto a retomar o mundo — e descobre que a verdade sobre os titãs é maior que as muralhas.",
+      "art": "walls",
+      "accent": "#c9a227",
+      "cast": [
+        {
+          "name": "Eren Yeager",
+          "va": "Yuki Kaji"
+        },
+        {
+          "name": "Mikasa Ackerman",
+          "va": "Yui Ishikawa"
+        },
+        {
+          "name": "Armin Arlert",
+          "va": "Marina Inoue"
+        },
+        {
+          "name": "Levi Ackerman",
+          "va": "Hiroshi Kamiya"
+        },
+        {
+          "name": "Hange Zoë",
+          "va": "Romi Park"
+        },
+        {
+          "name": "Erwin Smith",
+          "va": "Daisuke Ono"
+        },
+        {
+          "name": "Jean Kirstein",
+          "va": "Kisho Taniyama"
+        },
+        {
+          "name": "Historia Reiss",
+          "va": "Yoko Hikasa"
+        },
+        {
+          "name": "Sasha Blouse",
+          "va": "Yuu Kobayashi"
+        },
+        {
+          "name": "Reiner Braun",
+          "va": "Yoshimasa Hosoya"
+        },
+        {
+          "name": "Connie Springer",
+          "va": "Hiro Shimono"
+        },
+        {
+          "name": "Bertholdt Hoover",
+          "va": "Tomohisa Hashizume"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "temporada-1",
+          "title": "Temporada 1",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "To You, in 2000 Years: The Fall of Shiganshina, Part 1",
+              "aired": "2013-04-07",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 2,
+              "title": "That Day: The Fall of Shiganshina, Part 2",
+              "aired": "2013-04-14",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 3,
+              "title": "A Dim Light Amid Despair: Humanity's Comeback, Part 1",
+              "aired": "2013-04-21",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 4,
+              "title": "The Night of the Closing Ceremony: Humanity's Comeback, Part 2",
+              "aired": "2013-04-28",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 5,
+              "title": "First Battle: The Struggle for Trost, Part 1",
+              "aired": "2013-05-05",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 6,
+              "title": "The World the Girl Saw: The Struggle for Trost, Part 2",
+              "aired": "2013-05-12",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 7,
+              "title": "Small Blade: The Struggle for Trost, Part 3",
+              "aired": "2013-05-19",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 8,
+              "title": "I Can Hear His Heartbeat: The Struggle for Trost, Part 4",
+              "aired": "2013-05-26",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 9,
+              "title": "Whereabouts of His Left Arm: The Struggle for Trost, Part 5",
+              "aired": "2013-06-02",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 10,
+              "title": "Response: The Struggle for Trost, Part 6",
+              "aired": "2013-06-09",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 11,
+              "title": "Idol: The Struggle for Trost, Part 7",
+              "aired": "2013-06-16",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 12,
+              "title": "Wound: The Struggle for Trost, Part 8",
+              "aired": "2013-06-23",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 13,
+              "title": "Primal Desire: The Struggle for Trost, Part 9",
+              "aired": "2013-06-30",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 14,
+              "title": "Can't Look into His Eyes Yet: Eve of the Counterattack, Part 1",
+              "aired": "2013-07-14",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 15,
+              "title": "Special Operations Squad: Eve of the Counterattack, Part 2",
+              "aired": "2013-07-21",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 16,
+              "title": "What Needs to Be Done Now: Eve of the Counterattack, Part 3",
+              "aired": "2013-07-28",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 17,
+              "title": "Female Titan: The 57th Exterior Scouting Mission, Part 1",
+              "aired": "2013-08-04",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 18,
+              "title": "Forest of Giant Trees: The 57th Exterior Scouting Mission, Part 2",
+              "aired": "2013-08-11",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 19,
+              "title": "Bite: The 57th Exterior Scouting Mission, Part 3",
+              "aired": "2013-08-18",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 20,
+              "title": "Erwin Smith: The 57th Exterior Scouting Mission, Part 4",
+              "aired": "2013-08-25",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 21,
+              "title": "Crushing Blow: The 57th Exterior Scouting Mission, Part 5",
+              "aired": "2013-09-01",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 22,
+              "title": "The Defeated: The 57th Exterior Scouting Mission, Part 6",
+              "aired": "2013-09-08",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 23,
+              "title": "Smile: Assault on Stohess, Part 1",
+              "aired": "2013-09-15",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 24,
+              "title": "Mercy: Assault on Stohess, Part 2",
+              "aired": "2013-09-22",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 25,
+              "title": "Wall: Assault on Stohess, Part 3",
+              "aired": "2013-09-29",
+              "watched": true,
+              "duration": 24
+            }
+          ]
+        },
+        {
+          "id": "temporada-2",
+          "title": "Temporada 2",
+          "episodes": [
+            {
+              "n": 26,
+              "title": "Beast Titan",
+              "aired": "2017-04-01",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 27,
+              "title": "I'm Home",
+              "aired": "2017-04-08",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 28,
+              "title": "Southwestward",
+              "aired": "2017-04-15",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 29,
+              "title": "Soldier",
+              "aired": "2017-04-22",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 30,
+              "title": "Historia",
+              "aired": "2017-04-29",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 31,
+              "title": "Warrior",
+              "aired": "2017-05-06",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 32,
+              "title": "Close Combat",
+              "aired": "2017-05-13",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 33,
+              "title": "The Hunters",
+              "aired": "2017-05-20",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 34,
+              "title": "Opening",
+              "aired": "2017-05-27",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 35,
+              "title": "Children",
+              "aired": "2017-06-03",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 36,
+              "title": "Charge",
+              "aired": "2017-06-10",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 37,
+              "title": "Scream",
+              "aired": "2017-06-17",
+              "watched": true,
+              "duration": 24
+            }
+          ]
+        },
+        {
+          "id": "temporada-3-parte-1",
+          "title": "Temporada 3 · Parte 1",
+          "episodes": [
+            {
+              "n": 38,
+              "title": "Smoke Signal",
+              "aired": "2018-07-23",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 39,
+              "title": "Pain",
+              "aired": "2018-07-30",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 40,
+              "title": "Old Story",
+              "aired": "2018-08-06",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 41,
+              "title": "Trust",
+              "aired": "2018-08-13",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 42,
+              "title": "Reply",
+              "aired": "2018-08-20",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 43,
+              "title": "Sin",
+              "aired": "2018-08-27",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 44,
+              "title": "Wish",
+              "aired": "2018-09-03",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 45,
+              "title": "Outside the Walls of Orvud District",
+              "aired": "2018-09-10",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 46,
+              "title": "Ruler of the Walls",
+              "aired": "2018-09-17",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 47,
+              "title": "Friends",
+              "aired": "2018-09-24",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 48,
+              "title": "Bystander",
+              "aired": "2018-10-08",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 49,
+              "title": "Night of the Battle to Retake the Wall",
+              "aired": "2018-10-15",
+              "watched": true,
+              "duration": 24
+            }
+          ]
+        },
+        {
+          "id": "temporada-3-parte-2",
+          "title": "Temporada 3 · Parte 2",
+          "episodes": [
+            {
+              "n": 50,
+              "title": "The Town Where Everything Began",
+              "aired": "2019-04-29",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 51,
+              "title": "Thunder Spears",
+              "aired": "2019-05-06",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 52,
+              "title": "Descent",
+              "aired": "2019-05-13",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 53,
+              "title": "Perfect Game",
+              "aired": "2019-05-20",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 54,
+              "title": "Hero",
+              "aired": "2019-05-27",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 55,
+              "title": "Midnight Sun",
+              "aired": "2019-06-03",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 56,
+              "title": "The Basement",
+              "aired": "2019-06-10",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 57,
+              "title": "That Day",
+              "aired": "2019-06-17",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 58,
+              "title": "Attack Titan",
+              "aired": "2019-06-24",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 59,
+              "title": "The Other Side of the Wall",
+              "aired": "2019-07-01",
+              "watched": true,
+              "duration": 24
+            }
+          ]
+        },
+        {
+          "id": "temporada-4-parte-1",
+          "title": "Temporada 4 · Parte 1",
+          "episodes": [
+            {
+              "n": 60,
+              "title": "The Other Side of the Sea",
+              "aired": "2020-12-07",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 61,
+              "title": "Midnight Train",
+              "aired": "2020-12-14",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 62,
+              "title": "The Door of Hope",
+              "aired": "2020-12-21",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 63,
+              "title": "From One Hand to Another",
+              "aired": "2020-12-28",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 64,
+              "title": "Declaration of War",
+              "aired": "2021-01-11",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 65,
+              "title": "The War Hammer Titan",
+              "aired": "2021-01-18",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 66,
+              "title": "Assault",
+              "aired": "2021-01-25",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 67,
+              "title": "Assassin's Bullet",
+              "aired": "2021-02-01",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 68,
+              "title": "Brave Volunteers",
+              "aired": "2021-02-08",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 69,
+              "title": "A Sound Argument",
+              "aired": "2021-02-15",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 70,
+              "title": "Deceiver",
+              "aired": "2021-02-22",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 71,
+              "title": "Guides",
+              "aired": "2021-03-01",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 72,
+              "title": "Children of the Forest",
+              "aired": "2021-03-08",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 73,
+              "title": "Savagery",
+              "aired": "2021-03-22",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 74,
+              "title": "Sole Salvation",
+              "aired": "2021-03-22",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 75,
+              "title": "Above and Below",
+              "aired": "2021-03-29",
+              "watched": true,
+              "duration": 24
+            }
+          ]
+        },
+        {
+          "id": "temporada-4-parte-2",
+          "title": "Temporada 4 · Parte 2",
+          "episodes": [
+            {
+              "n": 76,
+              "title": "Judgment",
+              "aired": "2022-01-10",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 77,
+              "title": "Sneak Attack",
+              "aired": "2022-01-17",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 78,
+              "title": "Two Brothers",
+              "aired": "2022-01-24",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 79,
+              "title": "Memories of the Future",
+              "aired": "2022-01-31",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 80,
+              "title": "From You, 2,000 Years Ago",
+              "aired": "2022-02-07",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 81,
+              "title": "Thaw",
+              "aired": "2022-02-14",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 82,
+              "title": "Sunset",
+              "aired": "2022-02-21",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 83,
+              "title": "Pride",
+              "aired": "2022-02-28",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 84,
+              "title": "Night of the End",
+              "aired": "2022-03-07",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 85,
+              "title": "Traitor",
+              "aired": "2022-03-14",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 86,
+              "title": "Retrospective",
+              "aired": "2022-03-21",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 87,
+              "title": "The Dawn of Humanity",
+              "aired": "2022-04-04",
+              "watched": true,
+              "duration": 24
+            }
+          ]
+        },
+        {
+          "id": "temporada-4-final-chapters",
+          "title": "Temporada 4 · Final Chapters",
+          "episodes": [
+            {
+              "n": 88,
+              "title": "The Rumbling",
+              "aired": "2023-11-05",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 89,
+              "title": "The Wings of Freedom",
+              "aired": "2023-11-05",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 90,
+              "title": "In the Depths of Despair",
+              "aired": "2023-11-05",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 91,
+              "title": "The Battle of Heaven and Earth",
+              "aired": "2023-11-19",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 92,
+              "title": "Dedicate Your Heart",
+              "aired": "2023-11-19",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 93,
+              "title": "A Long Dream",
+              "aired": "2023-11-19",
+              "watched": true,
+              "duration": 24
+            },
+            {
+              "n": 94,
+              "title": "Toward the Tree on That Hill",
+              "aired": "2023-11-19",
+              "watched": true,
+              "duration": 24
+            }
+          ]
+        }
+      ],
+      "specials": [
+        {
+          "n": 95,
+          "title": "The Final Chapters (Part 1)",
+          "aired": "2023-03-04",
+          "watched": true,
+          "special": true,
+          "duration": 61
+        },
+        {
+          "n": 96,
+          "title": "The Final Chapters (Part 2)",
+          "aired": "2023-11-05",
+          "watched": true,
+          "special": true,
+          "duration": 85
+        }
+      ],
+      "totalEpisodes": 94,
+      "totalSpecials": 2,
+      "type": "anime",
+      "cover": "assets/covers/attack-on-titan.jpg",
+      "titleOriginal": "Shingeki no Kyojin"
+    }
+  ]
+}

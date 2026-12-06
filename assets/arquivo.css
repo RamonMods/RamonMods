@@ -1,0 +1,170 @@
+/* Arquivo de filmes, séries e animes — cards, capas, status e progresso. */
+
+/* ---------- status ---------- */
+.status-dot {
+  display: inline-block;
+  width: .5rem;
+  height: .5rem;
+  border-radius: 50%;
+  background: currentColor;
+  flex: 0 0 auto;
+}
+.status-seen { color: light-dark(#0f7a3d, var(--status-ok)); }
+.status-watching { color: light-dark(#8a5200, var(--status-degraded)); }
+.status-unseen { color: var(--status-outage); }
+
+/* ---------- card com capa ---------- */
+.anime-card > a {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+}
+.anime-cover {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: #101010;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+.anime-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform .5s var(--ease-out, cubic-bezier(.2,.8,.2,1));
+}
+.anime-cover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,.02) 38%, rgba(0,0,0,.64));
+  pointer-events: none;
+}
+.anime-cover-fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(120% 90% at 85% 10%, color-mix(in srgb, var(--link) 26%, transparent), transparent 62%),
+    linear-gradient(160deg, #1c1c1c, #0c0c0c 70%);
+  color: #fafafa;
+}
+.anime-cover-fallback span {
+  font-family: var(--font-mono);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -.06em;
+  opacity: .92;
+}
+.anime-status {
+  position: absolute;
+  z-index: 1;
+  left: .75rem;
+  bottom: .75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .375rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  line-height: 1;
+  padding: .375rem .5rem;
+  color: #fafafa;
+  background: rgba(12,12,12,.82);
+  border: 1px solid rgba(255,255,255,.2);
+  backdrop-filter: blur(6px);
+}
+.anime-status.status-seen { color: #54d483; border-color: color-mix(in srgb, #54d483 45%, transparent); }
+.anime-status.status-watching { color: #f4b434; border-color: color-mix(in srgb, #f4b434 45%, transparent); }
+.anime-status.status-unseen { color: #ed5a5a; border-color: color-mix(in srgb, #ed5a5a 45%, transparent); }
+.anime-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  padding: 1rem;
+  flex: 1;
+  min-width: 0;
+}
+.anime-card[data-tipo="anime"] .catalog-card-tipo { color: var(--link); border-color: color-mix(in srgb, var(--link) 40%, transparent); }
+.anime-card[data-tipo="serie"] .catalog-card-tipo { color: var(--link-visited); border-color: color-mix(in srgb, var(--link-visited) 40%, transparent); }
+.anime-card[data-tipo="filme"] .catalog-card-tipo { color: light-dark(#8a5200, var(--status-degraded)); border-color: color-mix(in srgb, var(--status-degraded) 40%, transparent); }
+.anime-card-progress {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin-top: auto;
+  padding-top: .25rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  color: var(--text-weak);
+}
+.anime-progress-bar {
+  flex: 1;
+  height: 3px;
+  background: var(--border);
+  overflow: hidden;
+}
+.anime-progress-bar > span {
+  display: block;
+  height: 100%;
+  background: currentColor;
+  transition: width .3s ease;
+}
+.anime-card[data-status="seen"] .anime-progress-bar { color: var(--status-ok); }
+.anime-card[data-status="watching"] .anime-progress-bar { color: var(--status-degraded); }
+.anime-card[data-status="unseen"] .anime-progress-bar { color: var(--status-outage); }
+.anime-progress-text { white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* ---------- controles extras ---------- */
+.catalog-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: 1rem;
+}
+
+/* ---------- numeros do arquivo ---------- */
+.arquivo-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  margin-top: 1.5rem;
+}
+.arquivo-stats div { background: var(--bg); padding: 1rem; }
+.arquivo-stats dt {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  color: var(--text-weak);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.arquivo-stats dd {
+  margin: .25rem 0 0;
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -.03em;
+  color: var(--text-strong);
+}
+
+/* ---------- midia dos cards de status ---------- */
+.cat-media-seen {
+  background:
+    radial-gradient(120% 90% at 85% 10%, color-mix(in srgb, #239f50 30%, transparent), transparent 62%),
+    linear-gradient(160deg, #13251a, #0c0c0c 70%);
+}
+.cat-media-watching {
+  background:
+    radial-gradient(120% 90% at 85% 10%, color-mix(in srgb, #eb980a 30%, transparent), transparent 62%),
+    linear-gradient(160deg, #251c0d, #0c0c0c 70%);
+}
+.cat-media-unseen {
+  background:
+    radial-gradient(120% 90% at 85% 10%, color-mix(in srgb, #db2424 28%, transparent), transparent 62%),
+    linear-gradient(160deg, #251010, #0c0c0c 70%);
+}

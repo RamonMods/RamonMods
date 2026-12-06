@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="pt-BR" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arquivo de filmes, séries e animes — RamonMods</title>
+<meta name="description" content="Catálogo pessoal de filmes, séries e animes com capas, temporadas, episódios, elenco e progresso. Verde para assistido, laranja para em andamento e vermelho para o que ainda não começou.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfbfb">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0c0c0c">
+<link rel="canonical" href="https://ramonmods.pages.dev/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Arquivo de filmes, séries e animes — RamonMods">
+<meta property="og:title" content="Arquivo de filmes, séries e animes — RamonMods">
+<meta property="og:description" content="Catálogo pessoal com capas, temporadas, episódios, elenco e progresso. Verde, laranja e vermelho por status.">
+<meta property="og:url" content="https://ramonmods.pages.dev/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Arquivo de filmes, séries e animes — RamonMods">
+<meta name="twitter:description" content="Catálogo pessoal com capas, temporadas, episódios, elenco e progresso. Verde, laranja e vermelho por status.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32" type="image/x-icon">
+<link rel="preload" href="assets/fonts/inter-latin-BsVPJDxa.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/openmono-regular-latin-Dt1DA-0c.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/openmono-bold-latin-BHV4giTj.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="data/animes.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="assets/opencode/shell.css">
+<link rel="stylesheet" href="assets/opencode/home.css">
+<link rel="stylesheet" href="assets/catalog.css">
+<link rel="stylesheet" href="assets/arquivo.css">
+<link rel="stylesheet" href="assets/dossie.css">
+<link rel="stylesheet" href="assets/ui.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ramonmods.pages.dev/#website",
+      "url": "https://ramonmods.pages.dev/",
+      "name": "Arquivo de filmes, séries e animes — RamonMods",
+      "description": "Catálogo pessoal de filmes, séries e animes com capas, temporadas, episódios, elenco e progresso.",
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://ramonmods.pages.dev/#page",
+      "url": "https://ramonmods.pages.dev/",
+      "name": "Arquivo de filmes, séries e animes",
+      "description": "Catálogo pessoal com capas, temporadas, episódios, elenco e progresso.",
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "https://ramonmods.pages.dev/#website" }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div data-site data-sidebar="column" data-page="home" data-theme="system" data-popover="auto" data-spacer="line" data-logo="icon" data-menu-active="bar" data-menu-color="grey" data-button-hover="blue" data-menu-align="edge" data-nav-numbers="1" data-dark-blue="6b8fff" style="font-weight:400;--selection-alpha:10%;--hero-scale:1">
+<script>(()=>{try{const q=new URLSearchParams(location.search).get("tema");const t=q==="light"||q==="dark"||q==="system"?q:localStorage.getItem("opencode-theme");const el=document.currentScript.parentElement;if(t==="light"||t==="dark"||t==="system")el.dataset.theme=t;const l="#fbfbfb";document.querySelectorAll('meta[name="theme-color"]').forEach((m)=>{m.content=el.dataset.theme==="dark"||(el.dataset.theme!=="light"&&m.media.includes("dark"))?"#0c0c0c":l})}catch(e){}})()</script>
+
+<a data-component="skip-link" href="#topo">Pular para o conteúdo</a>
+<header data-component="topbar">
+  <a data-slot="logo" data-variant="icon" aria-label="Arquivo — início" title="Arquivo — início" data-nav-logo href="#topo">
+    <svg data-slot="icon" width="24" height="30" viewBox="0 0 240 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M120 30 210 82v136l-90 52-90-52V82l90-52Z" stroke="currentColor" stroke-width="18"/><path d="M120 100 165 126v56l-45 26-45-26v-56l45-26Z" fill="currentColor"/></svg>
+  </a>
+  <a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer" data-component="github-link" data-owner="topbar" aria-label="Repositório no GitHub">
+    <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>
+  </a>
+  <button type="button" data-component="menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-haspopup="dialog" aria-label="Abrir menu"><span data-slot="line"></span><span data-slot="line"></span></button>
+</header>
+
+<div data-component="site-menu-sheet" id="site-menu" role="dialog" aria-modal="true" aria-label="Menu principal">
+  <div data-slot="backdrop"></div>
+  <nav data-slot="panel" aria-label="Principal">
+    <ul role="list">
+      <li data-nav-id="catalogo"><a href="#catalogo"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="1"></span>]</span><span data-slot="label">Catálogo</span></a></li>
+      <li data-nav-id="filmes"><a href="#catalogo?tipo=filme"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="2"></span>]</span><span data-slot="label">Filmes</span><span data-slot="count" data-count="tipo-filme">0</span></a></li>
+      <li data-nav-id="series"><a href="#catalogo?tipo=serie"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="3"></span>]</span><span data-slot="label">Séries</span><span data-slot="count" data-count="tipo-serie">0</span></a></li>
+      <li data-nav-id="animes"><a href="#catalogo?tipo=anime"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="4"></span>]</span><span data-slot="label">Animes</span><span data-slot="count" data-count="tipo-anime">1</span></a></li>
+      <li data-nav-id="assistidos"><a href="#catalogo?status=seen"><span data-slot="label">Assistidos</span><span data-slot="count" data-count="seen">1</span></a></li>
+      <li data-nav-id="andamento"><a href="#catalogo?status=watching"><span data-slot="label">Em andamento</span><span data-slot="count" data-count="watching">0</span></a></li>
+      <li data-nav-id="nao-comecei"><a href="#catalogo?status=unseen"><span data-slot="label">Não comecei</span><span data-slot="count" data-count="unseen">0</span></a></li>
+      <li data-nav-id="como-funciona"><a href="#como-funciona"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="5"></span>]</span><span data-slot="label">Como funciona</span></a></li>
+      <li data-nav-id="ficha"><a href="#ficha"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="6"></span>]</span><span data-slot="label">Ficha técnica</span></a></li>
+      <li data-nav-id="github"><a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer"><span data-slot="index" aria-hidden="true">[<span data-slot="number" data-n="-"></span>]</span><span data-slot="label">GitHub</span><span data-slot="sr-only"> (abre em nova aba)</span></a></li>
+    </ul>
+  </nav>
+</div>
+
+<aside data-component="sidebar" aria-label="Navegação do site">
+  <a data-slot="logo" data-variant="icon" aria-label="Arquivo — início" title="Arquivo — início" data-nav-logo href="#topo">
+    <svg data-slot="icon" width="24" height="30" viewBox="0 0 240 300" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M120 30 210 82v136l-90 52-90-52V82l90-52Z" stroke="currentColor" stroke-width="18"/><path d="M120 100 165 126v56l-45 26-45-26v-56l45-26Z" fill="currentColor"/></svg>
+  </a>
+  <nav data-component="nav" data-variant="index" aria-label="Principal">
+    <ul role="list">
+      <li data-nav-id="catalogo"><a href="#catalogo"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="1"></span>]</span><span data-slot="label">Catálogo</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
+      <li data-nav-id="filmes"><a href="#catalogo?tipo=filme"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="2"></span>]</span><span data-slot="label">Filmes</span><span data-slot="count" data-count="tipo-filme">0</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
+      <li data-nav-id="series"><a href="#catalogo?tipo=serie"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="3"></span>]</span><span data-slot="label">Séries</span><span data-slot="count" data-count="tipo-serie">0</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
+      <li data-nav-id="animes"><a href="#catalogo?tipo=anime"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="4"></span>]</span><span data-slot="label">Animes</span><span data-slot="count" data-count="tipo-anime">1</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
+      <li data-nav-id="assistidos"><a href="#catalogo?status=seen"><span data-slot="label">Assistidos</span><span data-slot="count" data-count="seen">1</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
+      <li data-nav-id="andamento"><a href="#catalogo?status=watching"><span data-slot="label">Em andamento</span><span data-slot="count" data-count="watching">0</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
+      <li data-nav-id="nao-comecei"><a href="#catalogo?status=unseen"><span data-slot="label">Não comecei</span><span data-slot="count" data-count="unseen">0</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
+      <li data-nav-id="como-funciona"><a href="#como-funciona"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="5"></span>]</span><span data-slot="label">Como funciona</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
+      <li data-nav-id="ficha"><a href="#ficha"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="6"></span>]</span><span data-slot="label">Ficha técnica</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
+      <li data-nav-id="github"><a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer"><span data-slot="index" aria-hidden="true">[<span data-slot="number" data-n="-"></span>]</span><span data-slot="label">GitHub</span><span data-slot="label-preload" aria-hidden="true"></span><span data-slot="sr-only"> (abre em nova aba)</span></a></li>
+    </ul>
+  </nav>
+</aside>
+
+<main data-component="content" id="topo" tabindex="-1">
+<div id="home-sections">
+
+<section data-component="hero" data-section="hero" data-variant="three-up" data-title-size="fitted" style="--title-chars:30">
+  <h1>Meu arquivo de filmes, séries e animes</h1>
+  <p data-width="3"><span id="hero-stats">Carregando o arquivo…</span> <span>Verde para assistido, laranja para em andamento e vermelho para o que ainda não começou.</span></p>
+</section>
+
+<section data-component="logo-wall" data-section="logos" data-kind="companies" data-layout="card" data-reveal data-entrance aria-label="Ficha do arquivo">
+  <div data-slot="row">
+    <span data-slot="probe" aria-hidden="true"></span>
+    <p data-slot="label" data-size="card" aria-hidden="true"><span data-slot="long" id="logo-wall-label-long">Montado a partir de <span data-slot="number">1</span> título</span><span data-slot="short" id="logo-wall-label-short"><span data-slot="number">1</span> título</span></p>
+    <div data-slot="logos" id="logo-wall-logos" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section data-component="products" data-section="products" data-layout="carousel" data-tone="color" data-card-info="stacked" data-phone-content="overlay" aria-label="Status e gêneros">
+  <h2 data-slot="sr-only">Status e gêneros do arquivo</h2>
+  <div data-slot="track" id="products-track"></div>
+  <div data-slot="carousel-nav">
+    <span data-component="carousel-arrows">
+      <button type="button" aria-label="Anterior" data-tip="Anterior" aria-controls="products-track"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M7.5 3L4.5 6L7.5 9" stroke="currentColor" stroke-width="1.25" stroke-linecap="square"></path></svg></button>
+      <button type="button" aria-label="Próximo" data-tip="Próximo" aria-controls="products-track"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3L7.5 6L4.5 9" stroke="currentColor" stroke-width="1.25" stroke-linecap="square"></path></svg></button>
+    </span>
+  </div>
+</section>
+
+<section data-component="block" data-section="catalog" data-columns="2" id="catalogo">
+  <h2 data-slot="label">Buscar no arquivo</h2>
+  <div data-slot="body">
+    <p data-slot="lead"><span>Busque por título, estúdio, personagem ou gênero.</span> <span>Filtre por tipo, status e gênero. Cada item abre o dossiê completo.</span></p>
+    <div class="catalog-controls">
+      <div class="catalog-search">
+        <svg class="catalog-search-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.4"/><path d="M11 11l3.2 3.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg>
+        <input type="search" id="catalog-search" placeholder="Buscar título, estúdio, personagem ou gênero…" aria-label="Buscar no arquivo" autocomplete="off" spellcheck="false" aria-keyshortcuts="/ Control+K Meta+K">
+        <kbd class="catalog-kbd" aria-hidden="true">/</kbd>
+        <button type="button" class="catalog-clear" aria-label="Limpar busca" hidden><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 3L9 9M9 3L3 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg></button>
+      </div>
+      <fieldset class="catalog-filters" id="filtro-tipo">
+        <legend class="catalog-legend">Filtrar por tipo</legend>
+        <button type="button" data-tipo="all" aria-pressed="true">Tudo <span class="catalog-count" data-count="tipo-all">1</span></button>
+        <button type="button" data-tipo="anime" aria-pressed="false">Animes <span class="catalog-count" data-count="tipo-anime">1</span></button>
+        <button type="button" data-tipo="serie" aria-pressed="false">Séries <span class="catalog-count" data-count="tipo-serie">0</span></button>
+        <button type="button" data-tipo="filme" aria-pressed="false">Filmes <span class="catalog-count" data-count="tipo-filme">0</span></button>
+      </fieldset>
+      <fieldset class="catalog-filters" id="filtro-status">
+        <legend class="catalog-legend">Filtrar por status</legend>
+        <button type="button" data-status="all" aria-pressed="true">Tudo <span class="catalog-count" data-count="all">1</span></button>
+        <button type="button" data-status="seen" aria-pressed="false">Assistidos <span class="catalog-count" data-count="seen">1</span></button>
+        <button type="button" data-status="watching" aria-pressed="false">Em andamento <span class="catalog-count" data-count="watching">0</span></button>
+        <button type="button" data-status="unseen" aria-pressed="false">Não comecei <span class="catalog-count" data-count="unseen">0</span></button>
+      </fieldset>
+      <div class="catalog-filters" id="filtro-genero" role="group" aria-label="Filtrar por gênero"></div>
+      <p class="catalog-status" id="catalog-status" role="status" aria-live="polite">Carregando…</p>
+    </div>
+    <div class="catalog-tools">
+      <button type="button" class="catalog-more" id="add-btn">+ Adicionar título</button>
+      <button type="button" class="catalog-more" id="export-btn">Exportar progresso</button>
+    </div>
+    <ul class="catalog-grid" id="catalog-grid" role="list" aria-label="Títulos do arquivo"></ul>
+    <div class="catalog-more-wrap">
+      <button type="button" class="catalog-more" id="catalog-more" hidden>Mostrar mais</button>
+    </div>
+    <noscript><p class="catalog-noscript">O catálogo precisa de JavaScript para buscar e filtrar. Os dados estão em <a href="data/animes.json">data/animes.json</a>.</p></noscript>
+  </div>
+</section>
+
+<section data-component="block" data-section="what" data-phone-features="accordion" data-columns="2">
+  <h2 data-slot="label">O que tem no arquivo</h2>
+  <div data-slot="body">
+    <p data-slot="lead"><span>Um dossiê por título, com tudo que importa para acompanhar a maratona.</span> <a href="#catalogo">Buscar no catálogo</a>.</p>
+    <ul data-component="features" role="list">
+      <li><a href="#catalogo"><strong><span>Capas e fotos</span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></strong><span>Cada título tem capa, ano, estúdio e sinopse em português.</span></a></li>
+      <li><a href="#catalogo"><strong><span>Temporadas e episódios</span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></strong><span>Séries e animes com todos os episódios; filmes com a duração exata.</span></a></li>
+      <li><a href="#catalogo"><strong><span>Elenco</span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></strong><span>Personagens com dubladores japoneses ou atores e seus papéis.</span></a></li>
+      <li><a href="#catalogo"><strong><span>Progresso por episódio</span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></strong><span>Marque e desmarque cada episódio; o total e o status mudam na hora.</span></a></li>
+      <li><a href="#catalogo"><strong><span>Status automático</span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></strong><span>Verde com 100%, laranja entre 1% e 99%, vermelho com 0%.</span></a></li>
+      <li><a href="#catalogo"><strong><span>Filmes, séries e animes</span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></strong><span>Um só arquivo para os três tipos, com filtro por tipo no catálogo.</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section data-component="block" data-section="getStarted" data-style="steps" data-columns="2" id="como-funciona">
+  <h2 data-slot="label">Como funciona o progresso</h2>
+  <div data-slot="body">
+    <p data-slot="lead"><span>O arquivo é local: fica salvo neste navegador.</span> <span>Nenhuma conta, nenhum servidor, nenhum episódio perdido.</span></p>
+    <ol data-slot="steps" role="list">
+      <li>
+        <span data-slot="number" aria-hidden="true">01</span>
+        <div data-slot="text"><h3>Abra o dossiê</h3><p>Clique em qualquer título do catálogo para ver capa, sinopse, ficha técnica, elenco e todos os episódios.</p></div>
+        <div data-slot="action"><a href="#catalogo" data-slot="more">Ir para o catálogo<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M4.5 3L7.5 6L4.5 9" stroke="currentColor" stroke-width="1.25" stroke-linecap="square"></path></svg></a></div>
+      </li>
+      <li>
+        <span data-slot="number" aria-hidden="true">02</span>
+        <div data-slot="text"><h3>Marque os episódios</h3><p>Cada checkbox salva o progresso no <code>localStorage</code> deste navegador. Pode marcar tudo, desmarcar ou voltar episódio por episódio.</p></div>
+        <div data-slot="action"><a href="#catalogo" data-slot="more">Abrir o catálogo<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></a></div>
+      </li>
+      <li>
+        <span data-slot="number" aria-hidden="true">03</span>
+        <div data-slot="text"><h3>Veja o status</h3><p>O cartão e o dossiê mudam de cor sozinhos: verde para 100%, laranja para parcial e vermelho para zero episódios vistos.</p></div>
+        <div data-slot="action"><a href="#catalogo" data-slot="more">Ver os status<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></a></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section data-component="block" data-section="byos" data-style="grid" data-columns="2" id="ficha">
+  <h2 data-slot="label">Ficha técnica do arquivo</h2>
+  <div data-slot="body">
+    <p data-slot="lead"><span>Números, estúdios, gêneros e anos do que já entrou no arquivo.</span> <span>Tudo gerado a partir dos dados.</span></p>
+    <div data-slot="grid">
+      <ul data-component="tools" data-tiles="icon" data-grid="outline" data-entrance role="list" aria-label="Ficha do arquivo" id="ficha-grid"></ul>
+    </div>
+  </div>
+</section>
+
+<section data-component="block" data-section="openSource" data-columns="2">
+  <h2 data-slot="label">Sobre o arquivo</h2>
+  <div data-slot="body">
+    <p data-slot="lead" id="sobre-texto">Carregando…</p>
+    <p>Os dados ficam em <code>data/animes.json</code>. O progresso e os títulos adicionados ficam neste navegador; use <strong>Exportar progresso</strong> para guardar uma cópia em JSON.</p>
+    <p>O código do site fica no <a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer">repositório RamonMods</a>.</p>
+    <dl class="arquivo-stats" id="sobre-stats"></dl>
+    <div data-component="oss-proof" data-layout="stats">
+      <h3 data-slot="sr-only">Gêneros do arquivo</h3>
+      <ul data-slot="people" role="list" aria-label="Gêneros" id="sobre-generos"></ul>
+    </div>
+  </div>
+</section>
+
+<section data-component="block" data-section="console" data-columns="2" data-console="panel" data-console-height="compact" data-console-label="left" data-console-layout="block" style="--clearing-strength:0.65">
+  <h2 data-slot="label">Repositório no GitHub</h2>
+  <div data-slot="console">
+    <div data-component="console-field" aria-hidden="true"></div>
+    <div data-slot="copy">
+      <p data-slot="eyebrow">No GitHub</p>
+      <h3>Um arquivo. Filmes, séries e animes. Nenhum episódio esquecido.</h3>
+      <p>O repositório reúne o catálogo em JSON, os dados e a página deste arquivo. O progresso continua salvo no seu navegador.</p>
+      <div data-slot="actions"><a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer" data-component="site-button">Ver o repositório no GitHub</a></div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<div id="anime-detail" hidden></div>
+
+</main>
+
+<footer data-component="site-footer" data-layout="list">
+  <div data-slot="secondary">
+    <nav data-component="secondary-nav" aria-label="Secundário">
+      <ul role="list">
+        <li><a href="#catalogo"><span data-slot="box" aria-hidden="true">[<span data-slot="fill"></span>]</span>Catálogo</a></li>
+        <li><a href="#ficha"><span data-slot="box" aria-hidden="true">[<span data-slot="fill"></span>]</span>Ficha técnica</a></li>
+        <li><a href="#como-funciona"><span data-slot="box" aria-hidden="true">[<span data-slot="fill"></span>]</span>Como funciona</a></li>
+        <li><a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer"><span data-slot="box" aria-hidden="true">[<span data-slot="fill"></span>]</span>GitHub<svg width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 9L9 3M9 3H4.5M9 3V7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></a></li>
+      </ul>
+    </nav>
+    <div data-slot="footer-controls">
+      <div data-component="theme-toggle" data-variant="cycle" role="group" aria-label="Tema">
+        <button type="button" data-slot="cycle" aria-label="Tema do sistema. Mudar para claro">
+          <span data-slot="icon" data-current><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="9" stroke="currentColor" stroke-width="1.2"/><path d="M5 14h6" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></span>
+          <span data-slot="icon"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.2"/><path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3.05 3.05l1.06 1.06M11.89 11.89l1.06 1.06M12.95 3.05l-1.06 1.06M4.11 11.89l-1.06 1.06" stroke="currentColor" stroke-width="1.1" stroke-linecap="square"/></svg></span>
+          <span data-slot="icon"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.5 10.2A6 6 0 0 1 5.8 2.5a6 6 0 1 0 7.7 7.7Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<dialog id="add-dialog" class="add-dialog" aria-labelledby="add-title">
+  <form id="add-form" method="dialog">
+    <div class="add-head">
+      <div>
+        <p class="add-eyebrow">Novo item</p>
+        <h2 id="add-title">Adicionar ao arquivo</h2>
+      </div>
+      <button type="button" class="add-close" data-close aria-label="Fechar">×</button>
+    </div>
+    <label class="add-field"><span>Título</span><input name="title" id="add-title-input" required maxlength="120" autocomplete="off"></label>
+    <div class="add-row">
+      <label class="add-field"><span>Tipo</span><select name="type" id="add-type"><option value="anime">Anime</option><option value="serie">Série</option><option value="filme">Filme</option></select></label>
+      <label class="add-field"><span>Ano</span><input name="year" type="number" min="1900" max="2100" placeholder="2024"></label>
+    </div>
+    <label class="add-field" id="add-episodes-field"><span>Episódios</span><input name="episodes" type="number" min="1" max="2000" value="12"></label>
+    <label class="add-field" id="add-runtime-field" hidden><span>Duração (min)</span><input name="runtime" type="number" min="1" max="600" value="120"></label>
+    <label class="add-field"><span>Estúdio / produtora</span><input name="studio" maxlength="120" autocomplete="off"></label>
+    <label class="add-field"><span>Capa (URL ou caminho da imagem)</span><input name="cover" type="text" maxlength="500" placeholder="https://… ou assets/covers/…" autocomplete="off" spellcheck="false"></label>
+    <label class="add-check"><input type="checkbox" name="watchedAll"> Já assisti tudo</label>
+    <div class="add-actions">
+      <button type="button" class="catalog-more" data-close>Cancelar</button>
+      <button type="submit" class="catalog-more add-submit">Adicionar</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+</div>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

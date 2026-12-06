@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Página não encontrada | Arquivo RamonMods</title>
+<meta name="description" content="A página que você tentou abrir não existe neste arquivo.">
+<meta name="robots" content="noindex, follow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfbfb">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0c0c0c">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32" type="image/x-icon">
+<link rel="stylesheet" href="/assets/opencode/shell.css">
+<style>
+html { background-color: light-dark(#fbfbfb, #0c0c0c); }
+.erro {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: 6rem 1.5rem;
+  text-align: center;
+}
+.erro .codigo {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.875rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: light-dark(#5f5f5f, #a8a8a8);
+}
+.erro h1 {
+  font-size: clamp(1.75rem, 5vw, 3rem);
+  line-height: 1.1;
+  margin: 0;
+  text-wrap: balance;
+}
+.erro p {
+  max-width: 42ch;
+  margin: 0;
+  opacity: 0.75;
+  text-wrap: pretty;
+}
+.erro .acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+.erro .acoes a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 1.1rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  color: light-dark(#3b5cf6, #6b8fff);
+}
+.erro .acoes a:hover { background: rgba(128, 128, 128, 0.12); }
+.erro .acoes a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+</style>
+</head>
+<body id="topo">
+<main class="erro">
+  <span class="codigo">Erro 404</span>
+  <h1>Esta página não existe.</h1>
+  <p>O endereço foi digitado errado, mudou de lugar ou nunca existiu. Volte ao arquivo para buscar o que você procura.</p>
+  <div class="acoes">
+    <a href="/">Voltar ao arquivo</a>
+    <a href="/#catalogo">Ver o catálogo</a>
+  </div>
+</main>
+</body>
+</html>
