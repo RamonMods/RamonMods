@@ -1,0 +1,83 @@
+[
+  {
+    "id": "legiao",
+    "title": "Legião",
+    "titleOriginal": "Legion",
+    "type": "filme",
+    "year": 2010,
+    "runtime": 100,
+    "aired": "2010-01-22",
+    "studio": "Screen Gems · Sony Pictures",
+    "creator": "Scott Stewart",
+    "genres": [
+      "Ação",
+      "Fantasia",
+      "Terror",
+      "Suspense"
+    ],
+    "synopsis": "Quando Deus perde a fé na humanidade, envia legiões de anjos para dar início ao apocalipse. Num posto de gasolina isolado no deserto, um grupo de estranhos fica cercado por forças sobrenaturais e sem contato com o mundo lá fora. A única esperança do grupo é Michael, um arcanjo que se rebela contra a ordem divina para proteger uma criança que ainda vai nascer. Cercados por inimigos que não param de chegar, eles precisam resistir até o amanhecer.",
+    "art": "blood",
+    "accent": "#8b1a1a",
+    "cover": "assets/covers/legiao.jpg",
+    "cast": [
+      {
+        "name": "Michael",
+        "va": "Paul Bettany"
+      },
+      {
+        "name": "Jeep Hanson",
+        "va": "Lucas Black"
+      },
+      {
+        "name": "Kyle Williams",
+        "va": "Tyrese Gibson"
+      },
+      {
+        "name": "Charlie",
+        "va": "Adrianne Palicki"
+      },
+      {
+        "name": "Percy Walker",
+        "va": "Charles S. Dutton"
+      },
+      {
+        "name": "Howard Anderson",
+        "va": "Jon Tenney"
+      },
+      {
+        "name": "Gabriel",
+        "va": "Kevin Durand"
+      },
+      {
+        "name": "Audrey Anderson",
+        "va": "Willa Holland"
+      },
+      {
+        "name": "Sandra Anderson",
+        "va": "Kate Walsh"
+      },
+      {
+        "name": "Bob Hanson",
+        "va": "Dennis Quaid"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Legião",
+            "titleOriginal": "Legion",
+            "aired": "2010-01-22",
+            "watched": true,
+            "duration": 100
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

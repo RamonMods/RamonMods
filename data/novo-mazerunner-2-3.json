@@ -1,0 +1,184 @@
+[
+  {
+    "id": "maze-runner-prova-de-fogo",
+    "title": "Maze Runner: Prova de Fogo",
+    "titleOriginal": "Maze Runner: The Scorch Trials",
+    "type": "filme",
+    "year": 2015,
+    "runtime": 131,
+    "aired": "2015-09-18",
+    "studio": "20th Century Fox",
+    "creator": "Wes Ball",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica",
+      "Suspense"
+    ],
+    "synopsis": "Depois de escapar do labirinto, Thomas e os outros Clareiros são levados para um abrigo que promete segurança e respostas. A rotina dura pouco: eles descobrem que o lugar esconde os planos da WCKD e precisam fugir para a Terra Queimada. Em um deserto hostil, o grupo se une a novos aliados e corre contra o tempo para sobreviver.",
+    "art": "blood",
+    "accent": "#c2703a",
+    "cover": "assets/covers/maze-runner-prova-de-fogo.jpg",
+    "cast": [
+      {
+        "name": "Thomas",
+        "va": "Dylan O'Brien"
+      },
+      {
+        "name": "Teresa Agnes",
+        "va": "Kaya Scodelario"
+      },
+      {
+        "name": "Newt",
+        "va": "Thomas Brodie-Sangster"
+      },
+      {
+        "name": "Minho",
+        "va": "Ki Hong Lee"
+      },
+      {
+        "name": "Jorge",
+        "va": "Giancarlo Esposito"
+      },
+      {
+        "name": "Janson",
+        "va": "Aidan Gillen"
+      },
+      {
+        "name": "Brenda",
+        "va": "Rosa Salazar"
+      },
+      {
+        "name": "Ava Paige",
+        "va": "Patricia Clarkson"
+      },
+      {
+        "name": "Aris Jones",
+        "va": "Jacob Lofland"
+      },
+      {
+        "name": "Vince",
+        "va": "Barry Pepper"
+      },
+      {
+        "name": "Frypan",
+        "va": "Dexter Darden"
+      },
+      {
+        "name": "Winston",
+        "va": "Alexander Flores"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Maze Runner: Prova de Fogo",
+            "titleOriginal": "Maze Runner: The Scorch Trials",
+            "aired": "2015-09-18",
+            "watched": true,
+            "duration": 131
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "maze-runner-a-cura-mortal",
+    "title": "Maze Runner: A Cura Mortal",
+    "titleOriginal": "Maze Runner: The Death Cure",
+    "type": "filme",
+    "year": 2018,
+    "runtime": 143,
+    "aired": "2018-01-26",
+    "studio": "20th Century Fox",
+    "creator": "Wes Ball",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica",
+      "Suspense"
+    ],
+    "synopsis": "Thomas e os Clareiros restantes recebem uma última missão: invadir a Cidade Final, último reduto da WCKD, para resgatar Minho. No caminho, eles enfrentam muralhas, soldados e a própria divisão do grupo sobre em quem confiar. A resposta para o que a WCKD busca desde o início está do outro lado da cidade.",
+    "art": "blood",
+    "accent": "#3a7d8c",
+    "cover": "assets/covers/maze-runner-a-cura-mortal.jpg",
+    "cast": [
+      {
+        "name": "Thomas",
+        "va": "Dylan O'Brien"
+      },
+      {
+        "name": "Teresa Agnes",
+        "va": "Kaya Scodelario"
+      },
+      {
+        "name": "Newt",
+        "va": "Thomas Brodie-Sangster"
+      },
+      {
+        "name": "Minho",
+        "va": "Ki Hong Lee"
+      },
+      {
+        "name": "Jorge",
+        "va": "Giancarlo Esposito"
+      },
+      {
+        "name": "Janson",
+        "va": "Aidan Gillen"
+      },
+      {
+        "name": "Brenda",
+        "va": "Rosa Salazar"
+      },
+      {
+        "name": "Harriet",
+        "va": "Nathalie Emmanuel"
+      },
+      {
+        "name": "Ava Paige",
+        "va": "Patricia Clarkson"
+      },
+      {
+        "name": "Gally",
+        "va": "Will Poulter"
+      },
+      {
+        "name": "Lawrence",
+        "va": "Walton Goggins"
+      },
+      {
+        "name": "Vince",
+        "va": "Barry Pepper"
+      },
+      {
+        "name": "Frypan",
+        "va": "Dexter Darden"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Maze Runner: A Cura Mortal",
+            "titleOriginal": "Maze Runner: The Death Cure",
+            "aired": "2018-01-26",
+            "watched": true,
+            "duration": 143
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

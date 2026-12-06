@@ -1,0 +1,82 @@
+[
+  {
+    "id": "as-cronicas-de-narnia-o-leao-a-feiticeira-e-o-guarda-roupa",
+    "title": "As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa",
+    "titleOriginal": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+    "type": "filme",
+    "year": 2005,
+    "yearEnd": 2005,
+    "studio": "Walt Disney Pictures · Walden Media",
+    "creator": "Andrew Adamson",
+    "genres": [
+      "Fantasia",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "Durante a Segunda Guerra Mundial, os quatro irmãos Pevensie são mandados para o campo e descobrem um guarda-roupa que os leva ao reino mágico de Nárnia, preso em um inverno sem fim pela Feiticeira Branca. Com a ajuda do fauno Tumnus, de castores falantes e do leão Aslan, eles precisam reunir coragem para libertar o reino e cumprir a profecia que os coloca no trono.",
+    "art": "blood",
+    "accent": "#7aa9c9",
+    "cover": "assets/covers/as-cronicas-de-narnia-o-leao-a-feiticeira-e-o-guarda-roupa.jpg",
+    "cast": [
+      {
+        "name": "Lucy Pevensie",
+        "va": "Georgie Henley"
+      },
+      {
+        "name": "Edmund Pevensie",
+        "va": "Skandar Keynes"
+      },
+      {
+        "name": "Peter Pevensie",
+        "va": "William Moseley"
+      },
+      {
+        "name": "Susan Pevensie",
+        "va": "Anna Popplewell"
+      },
+      {
+        "name": "Feiticeira Branca",
+        "va": "Tilda Swinton"
+      },
+      {
+        "name": "Aslan",
+        "va": "Liam Neeson"
+      },
+      {
+        "name": "Sr. Tumnus",
+        "va": "James McAvoy"
+      },
+      {
+        "name": "Professor Digory Kirke",
+        "va": "Jim Broadbent"
+      },
+      {
+        "name": "Sr. Castor",
+        "va": "Ray Winstone"
+      },
+      {
+        "name": "Sra. Castor",
+        "va": "Dawn French"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa",
+            "titleOriginal": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+            "aired": "2005-12-09",
+            "watched": true,
+            "duration": 143
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  }
+]

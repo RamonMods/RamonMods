@@ -1,0 +1,178 @@
+[
+  {
+    "id": "pantera-negra",
+    "title": "Pantera Negra",
+    "titleOriginal": "Black Panther",
+    "type": "filme",
+    "year": 2018,
+    "runtime": 134,
+    "aired": "2018-02-16",
+    "studio": "Marvel Studios",
+    "creator": "Ryan Coogler",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Depois da morte do pai, T'Challa volta a Wakanda para assumir o trono e o manto do Pantera Negra. O país mais avançado do mundo vive isolado atrás de um escudo de vibranium, enquanto o novo rei se divide entre a tradição e a abertura para o resto do planeta. A chegada de Erik Killmonger, herdeiro de um passado escondido, coloca o trono e o próprio sentido de Wakanda em xeque.",
+    "art": "blood",
+    "accent": "#7b2cbf",
+    "cover": "assets/covers/pantera-negra.jpg",
+    "cast": [
+      {
+        "name": "T'Challa / Pantera Negra",
+        "va": "Chadwick Boseman"
+      },
+      {
+        "name": "Erik Killmonger",
+        "va": "Michael B. Jordan"
+      },
+      {
+        "name": "Nakia",
+        "va": "Lupita Nyong'o"
+      },
+      {
+        "name": "Okoye",
+        "va": "Danai Gurira"
+      },
+      {
+        "name": "Everett K. Ross",
+        "va": "Martin Freeman"
+      },
+      {
+        "name": "W'Kabi",
+        "va": "Daniel Kaluuya"
+      },
+      {
+        "name": "Shuri",
+        "va": "Letitia Wright"
+      },
+      {
+        "name": "M'Baku",
+        "va": "Winston Duke"
+      },
+      {
+        "name": "Rainha Ramonda",
+        "va": "Angela Bassett"
+      },
+      {
+        "name": "Zuri",
+        "va": "Forest Whitaker"
+      },
+      {
+        "name": "Ulysses Klaue",
+        "va": "Andy Serkis"
+      },
+      {
+        "name": "N'Jobu",
+        "va": "Sterling K. Brown"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Pantera Negra",
+            "titleOriginal": "Black Panther",
+            "aired": "2018-02-16",
+            "watched": true,
+            "duration": 134
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "pantera-negra-wakanda-para-sempre",
+    "title": "Pantera Negra: Wakanda Para Sempre",
+    "titleOriginal": "Black Panther: Wakanda Forever",
+    "type": "filme",
+    "year": 2022,
+    "runtime": 161,
+    "aired": "2022-11-11",
+    "studio": "Marvel Studios",
+    "creator": "Ryan Coogler",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Após a perda de T'Challa, Wakanda tenta se reconstruir sob o comando da rainha Ramonda e da princesa Shuri. A descoberta de um reino submerso liderado por Namor expõe uma ameaça que o vibranium atraiu, e a nação precisa decidir entre vingança e aliança. Shuri assume o legado do irmão enquanto o mundo pressiona pelo metal que sustenta Wakanda.",
+    "art": "blood",
+    "accent": "#6a0dad",
+    "cover": "assets/covers/pantera-negra-wakanda-para-sempre.jpg",
+    "cast": [
+      {
+        "name": "Shuri / Pantera Negra",
+        "va": "Letitia Wright"
+      },
+      {
+        "name": "Namor",
+        "va": "Tenoch Huerta"
+      },
+      {
+        "name": "Okoye",
+        "va": "Danai Gurira"
+      },
+      {
+        "name": "Riri Williams",
+        "va": "Dominique Thorne"
+      },
+      {
+        "name": "Rainha Ramonda",
+        "va": "Angela Bassett"
+      },
+      {
+        "name": "M'Baku",
+        "va": "Winston Duke"
+      },
+      {
+        "name": "Nakia",
+        "va": "Lupita Nyong'o"
+      },
+      {
+        "name": "Everett K. Ross",
+        "va": "Martin Freeman"
+      },
+      {
+        "name": "Aneka",
+        "va": "Michaela Coel"
+      },
+      {
+        "name": "Attuma",
+        "va": "Alex Livinalli"
+      },
+      {
+        "name": "Namora",
+        "va": "Mabel Cadena"
+      },
+      {
+        "name": "Ayo",
+        "va": "Florence Kasumba"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Pantera Negra: Wakanda Para Sempre",
+            "titleOriginal": "Black Panther: Wakanda Forever",
+            "aired": "2022-11-11",
+            "watched": true,
+            "duration": 161
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

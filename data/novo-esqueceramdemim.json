@@ -1,0 +1,486 @@
+[
+  {
+    "id": "esqueceram-de-mim",
+    "title": "Esqueceram de Mim",
+    "titleOriginal": "Home Alone",
+    "type": "filme",
+    "year": 1990,
+    "runtime": 103,
+    "aired": "1990-11-16",
+    "studio": "20th Century Fox",
+    "creator": "Chris Columbus",
+    "genres": [
+      "Comédia",
+      "Família",
+      "Aventura"
+    ],
+    "synopsis": "Kevin McCallister, de oito anos, é deixado para trás quando a família inteira viaja para Paris no Natal. Sozinho em casa, ele aproveita a liberdade até descobrir que dois ladrões planejam invadir a residência. Armado de imaginação e armadilhas caseiras, Kevin decide defender o lar — e o espírito natalino — do jeito dele.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/esqueceram-de-mim.jpg",
+    "cast": [
+      {
+        "name": "Kevin McCallister",
+        "va": "Macaulay Culkin"
+      },
+      {
+        "name": "Harry Lyme",
+        "va": "Joe Pesci"
+      },
+      {
+        "name": "Marv Merchants",
+        "va": "Daniel Stern"
+      },
+      {
+        "name": "Kate McCallister",
+        "va": "Catherine O'Hara"
+      },
+      {
+        "name": "Peter McCallister",
+        "va": "John Heard"
+      },
+      {
+        "name": "Velho Marley",
+        "va": "Roberts Blossom"
+      },
+      {
+        "name": "Buzz McCallister",
+        "va": "Devin Ratray"
+      },
+      {
+        "name": "Tio Frank McCallister",
+        "va": "Gerry Bamman"
+      },
+      {
+        "name": "Gus Polinski",
+        "va": "John Candy"
+      },
+      {
+        "name": "Linnie McCallister",
+        "va": "Angela Goethals"
+      },
+      {
+        "name": "Megan McCallister",
+        "va": "Hillary Wolf"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Esqueceram de Mim",
+            "titleOriginal": "Home Alone",
+            "aired": "1990-11-16",
+            "watched": true,
+            "duration": 103
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "esqueceram-de-mim-2-perdido-em-nova-york",
+    "title": "Esqueceram de Mim 2: Perdido em Nova York",
+    "titleOriginal": "Home Alone 2: Lost in New York",
+    "type": "filme",
+    "year": 1992,
+    "runtime": 120,
+    "aired": "1992-11-20",
+    "studio": "20th Century Fox",
+    "creator": "Chris Columbus",
+    "genres": [
+      "Comédia",
+      "Família",
+      "Aventura"
+    ],
+    "synopsis": "Kevin embarca por engano no avião para Nova York e acaba sozinho na cidade, com o cartão de crédito do pai e um hotel de luxo à disposição. Quando os bandidos Harry e Marv reaparecem dispostos a assaltar uma loja de brinquedos na véspera de Natal, o menino volta a armar suas pegadinhas. Só que desta vez a cidade inteira é o seu quintal.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/esqueceram-de-mim-2-perdido-em-nova-york.jpg",
+    "cast": [
+      {
+        "name": "Kevin McCallister",
+        "va": "Macaulay Culkin"
+      },
+      {
+        "name": "Harry Lyme",
+        "va": "Joe Pesci"
+      },
+      {
+        "name": "Marv Merchants",
+        "va": "Daniel Stern"
+      },
+      {
+        "name": "Kate McCallister",
+        "va": "Catherine O'Hara"
+      },
+      {
+        "name": "Peter McCallister",
+        "va": "John Heard"
+      },
+      {
+        "name": "Sr. Hector",
+        "va": "Tim Curry"
+      },
+      {
+        "name": "Cedric",
+        "va": "Rob Schneider"
+      },
+      {
+        "name": "Mulher dos Pombos",
+        "va": "Brenda Fricker"
+      },
+      {
+        "name": "Tio Frank McCallister",
+        "va": "Gerry Bamman"
+      },
+      {
+        "name": "Buzz McCallister",
+        "va": "Devin Ratray"
+      },
+      {
+        "name": "Linnie McCallister",
+        "va": "Angela Goethals"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Esqueceram de Mim 2: Perdido em Nova York",
+            "titleOriginal": "Home Alone 2: Lost in New York",
+            "aired": "1992-11-20",
+            "watched": true,
+            "duration": 120
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "esqueceram-de-mim-3",
+    "title": "Esqueceram de Mim 3",
+    "titleOriginal": "Home Alone 3",
+    "type": "filme",
+    "year": 1997,
+    "runtime": 102,
+    "aired": "1997-12-12",
+    "studio": "20th Century Fox",
+    "creator": "Raja Gosnell",
+    "genres": [
+      "Comédia",
+      "Família",
+      "Aventura"
+    ],
+    "synopsis": "Alex Pruitt, de oito anos, está em casa com catapora quando recebe por engano um carrinho de controle remoto que esconde um microchip secreto. Um grupo de criminosos internacionais quer o brinquedo de volta e cerca a casa. Alex transforma o isolamento em campo de batalha e usa toda a sua inventividade para deter os invasores.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/esqueceram-de-mim-3.jpg",
+    "cast": [
+      {
+        "name": "Alex Pruitt",
+        "va": "Alex D. Linz"
+      },
+      {
+        "name": "Alice Ribbons",
+        "va": "Rya Kihlstedt"
+      },
+      {
+        "name": "Peter Beaupre",
+        "va": "Olek Krupa"
+      },
+      {
+        "name": "Burton Jernigan",
+        "va": "Lenny von Dohlen"
+      },
+      {
+        "name": "Earl Unger",
+        "va": "David Thornton"
+      },
+      {
+        "name": "Karen Pruitt",
+        "va": "Haviland Morris"
+      },
+      {
+        "name": "Jack Pruitt",
+        "va": "Kevin Kilner"
+      },
+      {
+        "name": "Sra. Hess",
+        "va": "Marian Seldes"
+      },
+      {
+        "name": "Molly Pruitt",
+        "va": "Scarlett Johansson"
+      },
+      {
+        "name": "Stan Pruitt",
+        "va": "Seth Smith"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Esqueceram de Mim 3",
+            "titleOriginal": "Home Alone 3",
+            "aired": "1997-12-12",
+            "watched": true,
+            "duration": 102
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "esqueceram-de-mim-4",
+    "title": "Esqueceram de Mim 4",
+    "titleOriginal": "Home Alone 4: Taking Back the House",
+    "type": "filme",
+    "year": 2002,
+    "runtime": 84,
+    "aired": "2002-11-03",
+    "studio": "20th Century Fox Television",
+    "creator": "Rod Daniel",
+    "genres": [
+      "Comédia",
+      "Família",
+      "Aventura"
+    ],
+    "synopsis": "Depois do divórcio dos pais, Kevin passa o Natal com o pai na mansão de Natalie, a nova namorada dele. A casa luxuosa vira alvo de Marv e de sua nova parceira Vera, que planejam um assalto. Kevin precisa proteger a família e a mansão sem estragar a ceia.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/esqueceram-de-mim-4.jpg",
+    "cast": [
+      {
+        "name": "Kevin McCallister",
+        "va": "Mike Weinberg"
+      },
+      {
+        "name": "Marv Merchants",
+        "va": "French Stewart"
+      },
+      {
+        "name": "Vera",
+        "va": "Missi Pyle"
+      },
+      {
+        "name": "Peter McCallister",
+        "va": "Jason Beghe"
+      },
+      {
+        "name": "Natalie",
+        "va": "Joanna Going"
+      },
+      {
+        "name": "Kate McCallister",
+        "va": "Clare Carey"
+      },
+      {
+        "name": "Prescott",
+        "va": "Erick Avari"
+      },
+      {
+        "name": "Molly",
+        "va": "Barbara Babcock"
+      },
+      {
+        "name": "Buzz McCallister",
+        "va": "Gideon Jacobs"
+      },
+      {
+        "name": "Megan McCallister",
+        "va": "Chelsea Russo"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Esqueceram de Mim 4",
+            "titleOriginal": "Home Alone 4: Taking Back the House",
+            "aired": "2002-11-03",
+            "watched": true,
+            "duration": 84
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "esqueceram-de-mim-5-sozinho-no-natal",
+    "title": "Esqueceram de Mim 5: Sozinho no Natal",
+    "titleOriginal": "Home Alone: The Holiday Heist",
+    "type": "filme",
+    "year": 2012,
+    "runtime": 87,
+    "aired": "2012-11-25",
+    "studio": "20th Century Fox Television",
+    "creator": "Peter Hewitt",
+    "genres": [
+      "Comédia",
+      "Família",
+      "Aventura"
+    ],
+    "synopsis": "Finn Baxter se muda com a família da Califórnia para uma casa antiga no Maine e acredita que o lugar é assombrado. Quando os pais ficam presos em outra cidade por causa de uma nevasca, ele e a irmã Alexis ficam sozinhos. A dupla de assaltantes que busca uma pintura escondida no porão descobre que o \"fantasma\" tem armadilhas de sobra.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/esqueceram-de-mim-5-sozinho-no-natal.jpg",
+    "cast": [
+      {
+        "name": "Finn Baxter",
+        "va": "Christian Martyn"
+      },
+      {
+        "name": "Alexis Baxter",
+        "va": "Jodelle Ferland"
+      },
+      {
+        "name": "Sinclair",
+        "va": "Malcolm McDowell"
+      },
+      {
+        "name": "Jessica",
+        "va": "Debi Mazar"
+      },
+      {
+        "name": "Sr. Hughes",
+        "va": "Eddie Steeples"
+      },
+      {
+        "name": "Curtis Baxter",
+        "va": "Doug Murray"
+      },
+      {
+        "name": "Catherine Baxter",
+        "va": "Ellie Harvie"
+      },
+      {
+        "name": "Mason",
+        "va": "Peter DaCunha"
+      },
+      {
+        "name": "Simon",
+        "va": "Bill Turnbull"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Esqueceram de Mim 5: Sozinho no Natal",
+            "titleOriginal": "Home Alone: The Holiday Heist",
+            "aired": "2012-11-25",
+            "watched": true,
+            "duration": 87
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "esqueceram-de-mim-de-novo",
+    "title": "Esqueceram de Mim de Novo",
+    "titleOriginal": "Home Sweet Home Alone",
+    "type": "filme",
+    "year": 2021,
+    "runtime": 93,
+    "aired": "2021-11-12",
+    "studio": "20th Century Studios · Disney+",
+    "creator": "Dan Mazer",
+    "genres": [
+      "Comédia",
+      "Família",
+      "Aventura"
+    ],
+    "synopsis": "Max Mercer, de dez anos, é esquecido em casa quando a família viaja para o Japão. Enquanto isso, o casal Jeff e Pam tenta recuperar um objeto de família que acredita estar na casa dos Mercer. Max confunde a dupla com ladrões e organiza uma defesa cheia de confusões.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/esqueceram-de-mim-de-novo.jpg",
+    "cast": [
+      {
+        "name": "Max Mercer",
+        "va": "Archie Yates"
+      },
+      {
+        "name": "Pam McKenzie",
+        "va": "Ellie Kemper"
+      },
+      {
+        "name": "Jeff McKenzie",
+        "va": "Rob Delaney"
+      },
+      {
+        "name": "Carol Mercer",
+        "va": "Aisling Bea"
+      },
+      {
+        "name": "Buzz McCallister",
+        "va": "Devin Ratray"
+      },
+      {
+        "name": "Tio Blake",
+        "va": "Pete Holmes"
+      },
+      {
+        "name": "Gavin Washington",
+        "va": "Kenan Thompson"
+      },
+      {
+        "name": "Hunter",
+        "va": "Timothy Simons"
+      },
+      {
+        "name": "Tio Stu",
+        "va": "Chris Parnell"
+      },
+      {
+        "name": "Abby McKenzie",
+        "va": "Ally Maki"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Esqueceram de Mim de Novo",
+            "titleOriginal": "Home Sweet Home Alone",
+            "aired": "2021-11-12",
+            "watched": true,
+            "duration": 93
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

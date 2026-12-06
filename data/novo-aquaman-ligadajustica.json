@@ -1,0 +1,362 @@
+[
+  {
+    "id": "aquaman",
+    "title": "Aquaman",
+    "titleOriginal": "Aquaman",
+    "type": "filme",
+    "year": 2018,
+    "runtime": 143,
+    "aired": "2018-12-21",
+    "studio": "Warner Bros. · DC Films",
+    "creator": "James Wan",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "synopsis": "Arthur Curry é filho de uma humana com a rainha de Atlântida e cresceu longe do reino submerso. Quando o meio-irmão Orm assume o trono e planeja atacar a superfície, Arthur precisa reivindicar seu lugar como herdeiro. Ao lado de Mera e do conselheiro Vulko, ele parte em busca do lendário Tridente de Atlan para impedir a guerra.",
+    "art": "blood",
+    "accent": "#0e7490",
+    "cover": "assets/covers/aquaman.jpg",
+    "cast": [
+      {
+        "name": "Arthur Curry / Aquaman",
+        "va": "Jason Momoa"
+      },
+      {
+        "name": "Mera",
+        "va": "Amber Heard"
+      },
+      {
+        "name": "Nuidis Vulko",
+        "va": "Willem Dafoe"
+      },
+      {
+        "name": "Rei Orm Marius / Mestre do Oceano",
+        "va": "Patrick Wilson"
+      },
+      {
+        "name": "Atlanna",
+        "va": "Nicole Kidman"
+      },
+      {
+        "name": "Rei Nereus",
+        "va": "Dolph Lundgren"
+      },
+      {
+        "name": "David Kane / Arraia Negra",
+        "va": "Yahya Abdul-Mateen II"
+      },
+      {
+        "name": "Thomas Curry",
+        "va": "Temuera Morrison"
+      },
+      {
+        "name": "Capitão Murk",
+        "va": "Ludi Lin"
+      },
+      {
+        "name": "Dr. Stephen Shin",
+        "va": "Randall Park"
+      },
+      {
+        "name": "Rei Atlan",
+        "va": "Graham McTavish"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Aquaman",
+            "titleOriginal": "Aquaman",
+            "aired": "2018-12-21",
+            "watched": true,
+            "duration": 143
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "aquaman-2-o-reino-perdido",
+    "title": "Aquaman 2: O Reino Perdido",
+    "titleOriginal": "Aquaman and the Lost Kingdom",
+    "type": "filme",
+    "year": 2023,
+    "runtime": 124,
+    "aired": "2023-12-22",
+    "studio": "Warner Bros. · DC Films",
+    "creator": "James Wan",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "synopsis": "Arthur Curry agora concilia o trono de Atlântida com a vida de pai e marido na superfície. Quando o Arraia Negra encontra uma arma antiga e liberta uma força sombria, ele é forçado a procurar ajuda onde menos esperava. Para salvar o mundo, Arthur precisa enfrentar o passado da família e impedir que o reino perdido retorne ao poder.",
+    "art": "blood",
+    "accent": "#0b5e8a",
+    "cover": "assets/covers/aquaman-2-o-reino-perdido.jpg",
+    "cast": [
+      {
+        "name": "Arthur Curry / Aquaman",
+        "va": "Jason Momoa"
+      },
+      {
+        "name": "Orm Marius",
+        "va": "Patrick Wilson"
+      },
+      {
+        "name": "David Kane / Arraia Negra",
+        "va": "Yahya Abdul-Mateen II"
+      },
+      {
+        "name": "Dr. Stephen Shin",
+        "va": "Randall Park"
+      },
+      {
+        "name": "Mera",
+        "va": "Amber Heard"
+      },
+      {
+        "name": "Atlanna",
+        "va": "Nicole Kidman"
+      },
+      {
+        "name": "Rei Nereus",
+        "va": "Dolph Lundgren"
+      },
+      {
+        "name": "Thomas Curry",
+        "va": "Temuera Morrison"
+      },
+      {
+        "name": "Karshon",
+        "va": "Indya Moore"
+      },
+      {
+        "name": "Kordax",
+        "va": "Pilou Asbæk"
+      },
+      {
+        "name": "Stingray",
+        "va": "Jani Zhao"
+      },
+      {
+        "name": "Rei Atlan",
+        "va": "Vincent Regan"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Aquaman 2: O Reino Perdido",
+            "titleOriginal": "Aquaman and the Lost Kingdom",
+            "aired": "2023-12-22",
+            "watched": true,
+            "duration": 124
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "liga-da-justica",
+    "title": "Liga da Justiça",
+    "titleOriginal": "Justice League",
+    "type": "filme",
+    "year": 2017,
+    "runtime": 120,
+    "aired": "2017-11-17",
+    "studio": "Warner Bros. · DC Films",
+    "creator": "Zack Snyder (finalização de Joss Whedon)",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "synopsis": "Depois da morte de Superman, Bruce Wayne reúne heróis dispostos a proteger a Terra de uma ameaça que vem do espaço. Com Diana Prince, ele procura o Flash, o Aquaman e o Cyborg para formar uma equipe sem precedentes. Juntos, eles tentam impedir que o vilão Steppenwolf encontre três artefatos capazes de transformar o planeta.",
+    "art": "blood",
+    "accent": "#1f4fa8",
+    "cover": "assets/covers/liga-da-justica.jpg",
+    "cast": [
+      {
+        "name": "Bruce Wayne / Batman",
+        "va": "Ben Affleck"
+      },
+      {
+        "name": "Clark Kent / Superman",
+        "va": "Henry Cavill"
+      },
+      {
+        "name": "Lois Lane",
+        "va": "Amy Adams"
+      },
+      {
+        "name": "Diana Prince / Mulher-Maravilha",
+        "va": "Gal Gadot"
+      },
+      {
+        "name": "Barry Allen / Flash",
+        "va": "Ezra Miller"
+      },
+      {
+        "name": "Arthur Curry / Aquaman",
+        "va": "Jason Momoa"
+      },
+      {
+        "name": "Victor Stone / Ciborgue",
+        "va": "Ray Fisher"
+      },
+      {
+        "name": "Alfred Pennyworth",
+        "va": "Jeremy Irons"
+      },
+      {
+        "name": "Martha Kent",
+        "va": "Diane Lane"
+      },
+      {
+        "name": "Rainha Hipólita",
+        "va": "Connie Nielsen"
+      },
+      {
+        "name": "Comissário Gordon",
+        "va": "J.K. Simmons"
+      },
+      {
+        "name": "Steppenwolf",
+        "va": "Ciarán Hinds"
+      },
+      {
+        "name": "Mera",
+        "va": "Amber Heard"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Liga da Justiça",
+            "titleOriginal": "Justice League",
+            "aired": "2017-11-17",
+            "watched": true,
+            "duration": 120
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "liga-da-justica-de-zack-snyder",
+    "title": "Liga da Justiça de Zack Snyder",
+    "titleOriginal": "Zack Snyder's Justice League",
+    "type": "filme",
+    "year": 2021,
+    "runtime": 242,
+    "aired": "2021-03-18",
+    "studio": "Warner Bros. · DC Films · HBO Max",
+    "creator": "Zack Snyder",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "synopsis": "A versão de Zack Snyder para a reunião dos heróis da DC acompanha Bruce Wayne e Diana Prince na busca por meta-humanos capazes de enfrentar uma invasão alienígena. A ameaça é Steppenwolf, que tenta reunir as três Caixas Maternas e abrir caminho para Darkseid. A jornada passa pelo retorno de Superman e pela origem de cada membro da Liga.",
+    "art": "blood",
+    "accent": "#b08d2f",
+    "cover": "assets/covers/liga-da-justica-de-zack-snyder.jpg",
+    "cast": [
+      {
+        "name": "Bruce Wayne / Batman",
+        "va": "Ben Affleck"
+      },
+      {
+        "name": "Clark Kent / Superman",
+        "va": "Henry Cavill"
+      },
+      {
+        "name": "Diana Prince / Mulher-Maravilha",
+        "va": "Gal Gadot"
+      },
+      {
+        "name": "Victor Stone / Ciborgue",
+        "va": "Ray Fisher"
+      },
+      {
+        "name": "Arthur Curry / Aquaman",
+        "va": "Jason Momoa"
+      },
+      {
+        "name": "Barry Allen / Flash",
+        "va": "Ezra Miller"
+      },
+      {
+        "name": "Steppenwolf",
+        "va": "Ciarán Hinds"
+      },
+      {
+        "name": "Lois Lane",
+        "va": "Amy Adams"
+      },
+      {
+        "name": "Nuidis Vulko",
+        "va": "Willem Dafoe"
+      },
+      {
+        "name": "Alfred Pennyworth",
+        "va": "Jeremy Irons"
+      },
+      {
+        "name": "Lex Luthor",
+        "va": "Jesse Eisenberg"
+      },
+      {
+        "name": "Martha Kent",
+        "va": "Diane Lane"
+      },
+      {
+        "name": "Rainha Hipólita",
+        "va": "Connie Nielsen"
+      },
+      {
+        "name": "Comissário Gordon",
+        "va": "J.K. Simmons"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Liga da Justiça de Zack Snyder",
+            "titleOriginal": "Zack Snyder's Justice League",
+            "aired": "2021-03-18",
+            "watched": true,
+            "duration": 242
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

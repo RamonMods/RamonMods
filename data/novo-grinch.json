@@ -1,0 +1,86 @@
+[
+  {
+    "id": "o-grinch-2000",
+    "title": "O Grinch",
+    "titleOriginal": "How the Grinch Stole Christmas",
+    "type": "filme",
+    "year": 2000,
+    "runtime": 104,
+    "aired": "2000-11-17",
+    "studio": "Universal Pictures · Imagine Entertainment",
+    "creator": "Ron Howard",
+    "genres": [
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Em Whoville, os Whos vivem obcecados pelo Natal, enquanto o Grinch, criatura verde e amarga que mora na caverna do Monte Crumpit, detesta a data e trama um jeito de acabar com a festa. Criado como bicho estranho entre os Whos, ele guarda mágoas de uma infância humilhada e de um amor antigo que nunca esqueceu. Quando a pequena Cindy Lou Who decide descobrir por que ele é assim, a menina acaba aproximando o Grinch da cidade que ele jurou destruir. Disposto a roubar o Natal de uma vez por todas, ele prepara um plano para descer o monte na véspera da data.",
+    "art": "blood",
+    "accent": "#2e7d32",
+    "cover": "assets/covers/o-grinch-2000.jpg",
+    "cast": [
+      {
+        "name": "Grinch",
+        "va": "Jim Carrey"
+      },
+      {
+        "name": "Cindy Lou Who",
+        "va": "Taylor Momsen"
+      },
+      {
+        "name": "Prefeito Augustus Maywho",
+        "va": "Jeffrey Tambor"
+      },
+      {
+        "name": "Martha May Whovier",
+        "va": "Christine Baranski"
+      },
+      {
+        "name": "Lou Lou Who",
+        "va": "Bill Irwin"
+      },
+      {
+        "name": "Betty Lou Who",
+        "va": "Molly Shannon"
+      },
+      {
+        "name": "Whobris",
+        "va": "Clint Howard"
+      },
+      {
+        "name": "Grinch aos 8 anos",
+        "va": "Josh Ryan Evans"
+      },
+      {
+        "name": "Clarnella",
+        "va": "Mindy Sterling"
+      },
+      {
+        "name": "Surprised Who",
+        "va": "Bryce Dallas Howard"
+      },
+      {
+        "name": "Narrador",
+        "va": "Anthony Hopkins"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Grinch",
+            "titleOriginal": "How the Grinch Stole Christmas",
+            "aired": "2000-11-17",
+            "watched": true,
+            "duration": 104
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

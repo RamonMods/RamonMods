@@ -1,0 +1,91 @@
+[
+  {
+    "id": "maze-runner-correr-ou-morrer",
+    "title": "Maze Runner: Correr ou Morrer",
+    "titleOriginal": "The Maze Runner",
+    "type": "filme",
+    "year": 2014,
+    "runtime": 113,
+    "aired": "2014-09-19",
+    "studio": "20th Century Fox",
+    "creator": "Wes Ball",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica",
+      "Suspense"
+    ],
+    "synopsis": "Thomas acorda dentro de um elevador em movimento, sem memória de quem é ou de como chegou ali. Lá fora, um grupo de garotos vive em uma clareira cercada por muralhas, com regras próprias e um labirinto que se move todas as noites. Quando Thomas começa a questionar as regras e a procurar respostas sobre o motivo de estarem presos, ele desestabiliza o equilíbrio da comunidade e coloca todos em risco. Para sair, o grupo precisa enfrentar o labirinto e descobrir quem o construiu.",
+    "art": "blood",
+    "accent": "#4f7a3a",
+    "cover": "assets/covers/maze-runner-correr-ou-morrer.jpg",
+    "cast": [
+      {
+        "name": "Thomas",
+        "va": "Dylan O'Brien"
+      },
+      {
+        "name": "Teresa Agnes",
+        "va": "Kaya Scodelario"
+      },
+      {
+        "name": "Newt",
+        "va": "Thomas Brodie-Sangster"
+      },
+      {
+        "name": "Gally",
+        "va": "Will Poulter"
+      },
+      {
+        "name": "Ava Paige",
+        "va": "Patricia Clarkson"
+      },
+      {
+        "name": "Alby",
+        "va": "Aml Ameen"
+      },
+      {
+        "name": "Minho",
+        "va": "Ki Hong Lee"
+      },
+      {
+        "name": "Chuck",
+        "va": "Blake Cooper"
+      },
+      {
+        "name": "Ben",
+        "va": "Chris Sheffield"
+      },
+      {
+        "name": "Winston",
+        "va": "Alexander Flores"
+      },
+      {
+        "name": "Frypan",
+        "va": "Dexter Darden"
+      },
+      {
+        "name": "Jeff",
+        "va": "Jacob Latimore"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Maze Runner: Correr ou Morrer",
+            "titleOriginal": "The Maze Runner",
+            "aired": "2014-09-19",
+            "watched": true,
+            "duration": 113
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

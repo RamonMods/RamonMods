@@ -1,0 +1,350 @@
+[
+  {
+    "id": "john-wick",
+    "title": "John Wick",
+    "titleOriginal": "John Wick",
+    "type": "filme",
+    "year": 2014,
+    "runtime": 101,
+    "aired": "2014-10-24",
+    "studio": "Lionsgate",
+    "creator": "Chad Stahelski",
+    "genres": [
+      "Ação",
+      "Crime",
+      "Suspense"
+    ],
+    "synopsis": "John Wick era o melhor assassino que a máfia russa já teve, até abandonar tudo para viver ao lado da esposa Helen. Quando ela morre de doença, ele recebe de presente um cachorro que a própria Helen deixou para ajudá-lo a seguir em frente. A visita do filho de um chefão mafioso, porém, transforma o luto em guerra: ele mata o cachorro e rouba o carro de Wick. É o suficiente para que o lendário Baba Yaga volte às ruas disposto a cobrar cada dívida em sangue.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/john-wick.jpg",
+    "cast": [
+      {
+        "name": "John Wick",
+        "va": "Keanu Reeves"
+      },
+      {
+        "name": "Viggo Tarasov",
+        "va": "Michael Nyqvist"
+      },
+      {
+        "name": "Iosef Tarasov",
+        "va": "Alfie Allen"
+      },
+      {
+        "name": "Marcus",
+        "va": "Willem Dafoe"
+      },
+      {
+        "name": "Avi",
+        "va": "Dean Winters"
+      },
+      {
+        "name": "Ms. Perkins",
+        "va": "Adrianne Palicki"
+      },
+      {
+        "name": "Winston Scott",
+        "va": "Ian McShane"
+      },
+      {
+        "name": "Charon",
+        "va": "Lance Reddick"
+      },
+      {
+        "name": "Helen Wick",
+        "va": "Bridget Moynahan"
+      },
+      {
+        "name": "Kirill",
+        "va": "Daniel Bernhardt"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "John Wick",
+            "titleOriginal": "John Wick",
+            "aired": "2014-10-24",
+            "watched": true,
+            "duration": 101
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "john-wick-um-novo-dia-para-matar",
+    "title": "John Wick: Um Novo Dia para Matar",
+    "titleOriginal": "John Wick: Chapter 2",
+    "type": "filme",
+    "year": 2017,
+    "runtime": 122,
+    "aired": "2017-02-10",
+    "studio": "Lionsgate",
+    "creator": "Chad Stahelski",
+    "genres": [
+      "Ação",
+      "Crime",
+      "Suspense"
+    ],
+    "synopsis": "Com a vingança contra os Tarasov concluída, John Wick recupera seu Mustang e acredita que pode voltar a viver em paz. A conta que ele ainda deve ao passado, porém, bate à porta na forma de Santino D'Antonio, herdeiro da Camorra que exige o cumprimento de um marcador de sangue. Obrigado a viajar para Roma e matar a própria irmã de Santino, Wick cumpre o contrato e descobre que foi traído logo depois. Expulso da rede de assassinos e com um contrato aberto pela sua cabeça, ele passa a ser caçado por todos os colegas que um dia chamou de aliados.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/john-wick-um-novo-dia-para-matar.jpg",
+    "cast": [
+      {
+        "name": "John Wick",
+        "va": "Keanu Reeves"
+      },
+      {
+        "name": "Cassian",
+        "va": "Common"
+      },
+      {
+        "name": "Bowery King",
+        "va": "Laurence Fishburne"
+      },
+      {
+        "name": "Santino D'Antonio",
+        "va": "Riccardo Scamarcio"
+      },
+      {
+        "name": "Ares",
+        "va": "Ruby Rose"
+      },
+      {
+        "name": "Charon",
+        "va": "Lance Reddick"
+      },
+      {
+        "name": "Abram Tarasov",
+        "va": "Peter Stormare"
+      },
+      {
+        "name": "Helen Wick",
+        "va": "Bridget Moynahan"
+      },
+      {
+        "name": "Julius",
+        "va": "Franco Nero"
+      },
+      {
+        "name": "Aurelio",
+        "va": "John Leguizamo"
+      },
+      {
+        "name": "Winston Scott",
+        "va": "Ian McShane"
+      },
+      {
+        "name": "Gianna D'Antonio",
+        "va": "Claudia Gerini"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "John Wick: Um Novo Dia para Matar",
+            "titleOriginal": "John Wick: Chapter 2",
+            "aired": "2017-02-10",
+            "watched": true,
+            "duration": 122
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "john-wick-3-parabellum",
+    "title": "John Wick: Capítulo 3 — Parabellum",
+    "titleOriginal": "John Wick: Chapter 3 — Parabellum",
+    "type": "filme",
+    "year": 2019,
+    "runtime": 131,
+    "aired": "2019-05-17",
+    "studio": "Lionsgate",
+    "creator": "Chad Stahelski",
+    "genres": [
+      "Ação",
+      "Crime",
+      "Suspense"
+    ],
+    "synopsis": "John Wick tem uma hora para escapar de Nova York depois de matar um membro da Alta Cúpula e perder o direito aos serviços do Continental. O contrato de 14 milhões de dólares atrai assassinos de toda parte, enquanto Winston e o Rei do Bowery tentam ganhar tempo diante do conselho. Em busca de uma saída, Wick cobra um antigo marcador com Sofia, gerente do Continental de Casablanca, e atravessa o deserto para encontrar o Ancião. A única alternativa que sobra é declarar guerra à própria Alta Cúpula.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/john-wick-3-parabellum.jpg",
+    "cast": [
+      {
+        "name": "John Wick",
+        "va": "Keanu Reeves"
+      },
+      {
+        "name": "Sofia",
+        "va": "Halle Berry"
+      },
+      {
+        "name": "Winston Scott",
+        "va": "Ian McShane"
+      },
+      {
+        "name": "Bowery King",
+        "va": "Laurence Fishburne"
+      },
+      {
+        "name": "Zero",
+        "va": "Mark Dacascos"
+      },
+      {
+        "name": "The Adjudicator",
+        "va": "Asia Kate Dillon"
+      },
+      {
+        "name": "Charon",
+        "va": "Lance Reddick"
+      },
+      {
+        "name": "The Director",
+        "va": "Anjelica Huston"
+      },
+      {
+        "name": "The Elder",
+        "va": "Saïd Taghmaoui"
+      },
+      {
+        "name": "Berrada",
+        "va": "Jerome Flynn"
+      },
+      {
+        "name": "The Doctor",
+        "va": "Randall Duk Kim"
+      },
+      {
+        "name": "Administrator",
+        "va": "Robin Lord Taylor"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "John Wick: Capítulo 3 — Parabellum",
+            "titleOriginal": "John Wick: Chapter 3 — Parabellum",
+            "aired": "2019-05-17",
+            "watched": true,
+            "duration": 131
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "john-wick-4-baba-yaga",
+    "title": "John Wick 4: Baba Yaga",
+    "titleOriginal": "John Wick: Chapter 4",
+    "type": "filme",
+    "year": 2023,
+    "runtime": 169,
+    "aired": "2023-03-24",
+    "studio": "Lionsgate",
+    "creator": "Chad Stahelski",
+    "genres": [
+      "Ação",
+      "Crime",
+      "Suspense"
+    ],
+    "synopsis": "Ainda caçado pela Alta Cúpula, John Wick encontra uma forma de recuperar a liberdade: desafiar o Marquês de Gramont, novo responsável pela mesa, para um duelo formal. Para chegar até ele, Wick precisa do apoio de velhos aliados e enfrenta caçadores em Paris, Osaka, Berlim e Nova York. Do outro lado está Caine, um assassino cego e amigo de longa data, obrigado a matá-lo para proteger a filha. O confronto final decide não só o destino de Wick, mas o equilíbrio de poder dentro da organização.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/john-wick-4-baba-yaga.jpg",
+    "cast": [
+      {
+        "name": "John Wick",
+        "va": "Keanu Reeves"
+      },
+      {
+        "name": "Caine",
+        "va": "Donnie Yen"
+      },
+      {
+        "name": "Marquês Vincent de Gramont",
+        "va": "Bill Skarsgård"
+      },
+      {
+        "name": "Winston Scott",
+        "va": "Ian McShane"
+      },
+      {
+        "name": "Bowery King",
+        "va": "Laurence Fishburne"
+      },
+      {
+        "name": "Charon",
+        "va": "Lance Reddick"
+      },
+      {
+        "name": "Mr. Nobody",
+        "va": "Shamier Anderson"
+      },
+      {
+        "name": "Akira Shimazu",
+        "va": "Rina Sawayama"
+      },
+      {
+        "name": "Koji Shimazu",
+        "va": "Hiroyuki Sanada"
+      },
+      {
+        "name": "Killa Hakan",
+        "va": "Scott Adkins"
+      },
+      {
+        "name": "The Harbinger",
+        "va": "Clancy Brown"
+      },
+      {
+        "name": "Katia Javan",
+        "va": "Natalia Tena"
+      },
+      {
+        "name": "Chidi",
+        "va": "Marko Zaror"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "John Wick 4: Baba Yaga",
+            "titleOriginal": "John Wick: Chapter 4",
+            "aired": "2023-03-24",
+            "watched": true,
+            "duration": 169
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

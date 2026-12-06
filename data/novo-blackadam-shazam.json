@@ -1,0 +1,282 @@
+[
+  {
+    "id": "adao-negro",
+    "title": "Adão Negro",
+    "titleOriginal": "Black Adam",
+    "type": "filme",
+    "year": 2022,
+    "runtime": 125,
+    "aired": "2022-10-21",
+    "studio": "Warner Bros. · New Line Cinema · DC Films",
+    "creator": "Jaume Collet-Serra",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "synopsis": "Quase 5 mil anos depois de receber os poderes dos deuses egípcios, Teth Adam é libertado da tumba onde foi aprisionado. Em Kahndaq, ele encontra um povo oprimido e impõe uma justiça que não aceita limites. A Sociedade da Justiça da América é enviada para detê-lo, mas a ameaça real pode ser bem maior do que todos imaginam.",
+    "art": "blood",
+    "accent": "#d4a017",
+    "cover": "assets/covers/adao-negro.jpg",
+    "cast": [
+      {
+        "name": "Teth Adam / Adão Negro",
+        "va": "Dwayne Johnson"
+      },
+      {
+        "name": "Carter Hall / Gavião Negro",
+        "va": "Aldis Hodge"
+      },
+      {
+        "name": "Albert Rothstein / Nuclear",
+        "va": "Noah Centineo"
+      },
+      {
+        "name": "Adrianna Tomaz",
+        "va": "Sarah Shahi"
+      },
+      {
+        "name": "Maxine Hunkel / Ciclone",
+        "va": "Quintessa Swindell"
+      },
+      {
+        "name": "Kent Nelson / Doutor Destino",
+        "va": "Pierce Brosnan"
+      },
+      {
+        "name": "Ishmael Gregor / Sabbac",
+        "va": "Marwan Kenzari"
+      },
+      {
+        "name": "Karim",
+        "va": "Mo Amer"
+      },
+      {
+        "name": "Amon Tomaz",
+        "va": "Bodhi Sabongui"
+      },
+      {
+        "name": "Hurut",
+        "va": "Jalon Christian"
+      },
+      {
+        "name": "Emilia Harcourt",
+        "va": "Jennifer Holland"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Adão Negro",
+            "titleOriginal": "Black Adam",
+            "aired": "2022-10-21",
+            "watched": true,
+            "duration": 125
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "shazam",
+    "title": "Shazam!",
+    "titleOriginal": "Shazam!",
+    "type": "filme",
+    "year": 2019,
+    "runtime": 132,
+    "aired": "2019-04-05",
+    "studio": "Warner Bros. · New Line Cinema · DC Films",
+    "creator": "David F. Sandberg",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "synopsis": "Billy Batson é um adolescente que vive em lares adotivos e está sempre fugindo. Escolhido por um antigo mago, ele ganha a capacidade de se transformar em um herói adulto ao dizer a palavra \"Shazam!\". Agora precisa aprender a usar os poderes, enfrentar o Dr. Sivana e descobrir o que significa ser uma família.",
+    "art": "blood",
+    "accent": "#d7262e",
+    "cover": "assets/covers/shazam.jpg",
+    "cast": [
+      {
+        "name": "Billy Batson",
+        "va": "Asher Angel"
+      },
+      {
+        "name": "Shazam",
+        "va": "Zachary Levi"
+      },
+      {
+        "name": "Freddy Freeman",
+        "va": "Jack Dylan Grazer"
+      },
+      {
+        "name": "Dr. Thaddeus Sivana",
+        "va": "Mark Strong"
+      },
+      {
+        "name": "Mary Bromfield",
+        "va": "Grace Caroline Currey"
+      },
+      {
+        "name": "Darla Dudley",
+        "va": "Faithe Herman"
+      },
+      {
+        "name": "Eugene Choi",
+        "va": "Ian Chen"
+      },
+      {
+        "name": "Pedro Peña",
+        "va": "Jovan Armand"
+      },
+      {
+        "name": "Rosa Vásquez",
+        "va": "Marta Milans"
+      },
+      {
+        "name": "Victor Vásquez",
+        "va": "Cooper Andrews"
+      },
+      {
+        "name": "Mago Shazam",
+        "va": "Djimon Hounsou"
+      },
+      {
+        "name": "Super-Herói Freddy",
+        "va": "Adam Brody"
+      },
+      {
+        "name": "Super-Heroína Darla",
+        "va": "Meagan Good"
+      },
+      {
+        "name": "Super-Heroína Mary",
+        "va": "Michelle Borth"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Shazam!",
+            "titleOriginal": "Shazam!",
+            "aired": "2019-04-05",
+            "watched": true,
+            "duration": 132
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "shazam-furia-dos-deuses",
+    "title": "Shazam! Fúria dos Deuses",
+    "titleOriginal": "Shazam! Fury of the Gods",
+    "type": "filme",
+    "year": 2023,
+    "runtime": 130,
+    "aired": "2023-03-17",
+    "studio": "Warner Bros. · New Line Cinema · DC Films",
+    "creator": "David F. Sandberg",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "synopsis": "Billy Batson e seus irmãos adotivos tentam conciliar a vida de adolescentes com os deveres de super-heróis. Quando as Filhas de Atlas chegam à Terra em busca de vingança, a família precisa voltar à ação para proteger o mundo. O desafio é maior do que qualquer coisa que já enfrentaram, e nem todos os poderes parecem suficientes.",
+    "art": "blood",
+    "accent": "#e0a526",
+    "cover": "assets/covers/shazam-furia-dos-deuses.jpg",
+    "cast": [
+      {
+        "name": "Billy Batson",
+        "va": "Asher Angel"
+      },
+      {
+        "name": "Shazam",
+        "va": "Zachary Levi"
+      },
+      {
+        "name": "Freddy Freeman",
+        "va": "Jack Dylan Grazer"
+      },
+      {
+        "name": "Hespera",
+        "va": "Helen Mirren"
+      },
+      {
+        "name": "Calipso",
+        "va": "Lucy Liu"
+      },
+      {
+        "name": "Anthea",
+        "va": "Rachel Zegler"
+      },
+      {
+        "name": "Mary Bromfield",
+        "va": "Grace Caroline Currey"
+      },
+      {
+        "name": "Darla Dudley",
+        "va": "Faithe Herman"
+      },
+      {
+        "name": "Eugene Choi",
+        "va": "Ian Chen"
+      },
+      {
+        "name": "Pedro Peña",
+        "va": "Jovan Armand"
+      },
+      {
+        "name": "Rosa Vásquez",
+        "va": "Marta Milans"
+      },
+      {
+        "name": "Victor Vásquez",
+        "va": "Cooper Andrews"
+      },
+      {
+        "name": "Mago Shazam",
+        "va": "Djimon Hounsou"
+      },
+      {
+        "name": "Super-Herói Freddy",
+        "va": "Adam Brody"
+      },
+      {
+        "name": "Super-Heroína Mary",
+        "va": "Michelle Borth"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Shazam! Fúria dos Deuses",
+            "titleOriginal": "Shazam! Fury of the Gods",
+            "aired": "2023-03-17",
+            "watched": true,
+            "duration": 130
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

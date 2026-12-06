@@ -1,0 +1,192 @@
+[
+  {
+    "id": "rio",
+    "title": "Rio",
+    "titleOriginal": "Rio",
+    "type": "filme",
+    "year": 2011,
+    "runtime": 96,
+    "aired": "2011-04-15",
+    "studio": "Blue Sky Studios · 20th Century Fox",
+    "creator": "Carlos Saldanha",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Blu é uma arara-azul criada com carinho pela livreira Linda em Moose Lake, no Minnesota, e nunca aprendeu a voar. Quando descobre que Jewel, uma fêmea da mesma espécie, vive no Rio de Janeiro, ele e Linda viajam para a cidade para que os dois se conheçam. Pouco depois de chegarem, Blu e Jewel são capturados por contrabandistas de animais e precisam encontrar um caminho de volta para casa. A aventura leva o casal pelas paisagens do Rio e coloca Blu diante do maior desafio de todos: abrir as asas.",
+    "art": "blood",
+    "accent": "#1f9bd4",
+    "cover": "assets/covers/rio.jpg",
+    "cast": [
+      {
+        "name": "Blu",
+        "va": "Jesse Eisenberg"
+      },
+      {
+        "name": "Jewel",
+        "va": "Anne Hathaway"
+      },
+      {
+        "name": "Linda Gunderson",
+        "va": "Leslie Mann"
+      },
+      {
+        "name": "Tulio Monteiro",
+        "va": "Rodrigo Santoro"
+      },
+      {
+        "name": "Nico",
+        "va": "Jamie Foxx"
+      },
+      {
+        "name": "Pedro",
+        "va": "will.i.am"
+      },
+      {
+        "name": "Rafael",
+        "va": "George Lopez"
+      },
+      {
+        "name": "Luiz",
+        "va": "Tracy Morgan"
+      },
+      {
+        "name": "Nigel",
+        "va": "Jemaine Clement"
+      },
+      {
+        "name": "Fernando",
+        "va": "Jake T. Austin"
+      },
+      {
+        "name": "Marcel",
+        "va": "Carlos Ponce"
+      },
+      {
+        "name": "Tipa",
+        "va": "Jeffrey Garcia"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Rio",
+            "titleOriginal": "Rio",
+            "aired": "2011-04-15",
+            "watched": true,
+            "duration": 96
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "rio-2",
+    "title": "Rio 2",
+    "titleOriginal": "Rio 2",
+    "type": "filme",
+    "year": 2014,
+    "runtime": 101,
+    "aired": "2014-04-11",
+    "studio": "Blue Sky Studios · 20th Century Fox",
+    "creator": "Carlos Saldanha",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Blu, Jewel e os três filhotes vivem uma rotina tranquila no Rio de Janeiro, até Jewel decidir que a família precisa conhecer a Floresta Amazônica. Na viagem, eles encontram um grupo de araras-azuis que vive longe da cidade e reencontram velhos conhecidos. Enquanto Blu tenta se adaptar à vida selvagem, a família descobre que a floresta e seus moradores estão sob ameaça. A aventura mistura música, humor e a defesa da Amazônia.",
+    "art": "blood",
+    "accent": "#0e8f9e",
+    "cover": "assets/covers/rio-2.jpg",
+    "cast": [
+      {
+        "name": "Blu",
+        "va": "Jesse Eisenberg"
+      },
+      {
+        "name": "Jewel",
+        "va": "Anne Hathaway"
+      },
+      {
+        "name": "Roberto",
+        "va": "Bruno Mars"
+      },
+      {
+        "name": "Nico",
+        "va": "Jamie Foxx"
+      },
+      {
+        "name": "Pedro",
+        "va": "will.i.am"
+      },
+      {
+        "name": "Rafael",
+        "va": "George Lopez"
+      },
+      {
+        "name": "Luiz",
+        "va": "Tracy Morgan"
+      },
+      {
+        "name": "Nigel",
+        "va": "Jemaine Clement"
+      },
+      {
+        "name": "Eduardo",
+        "va": "Andy Garcia"
+      },
+      {
+        "name": "Tulio Monteiro",
+        "va": "Rodrigo Santoro"
+      },
+      {
+        "name": "Linda Gunderson",
+        "va": "Leslie Mann"
+      },
+      {
+        "name": "Gabi",
+        "va": "Kristin Chenoweth"
+      },
+      {
+        "name": "Carla",
+        "va": "Rachel Crow"
+      },
+      {
+        "name": "Bia",
+        "va": "Amandla Stenberg"
+      },
+      {
+        "name": "Tiago",
+        "va": "Pierce Gagnon"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Rio 2",
+            "titleOriginal": "Rio 2",
+            "aired": "2014-04-11",
+            "watched": true,
+            "duration": 101
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

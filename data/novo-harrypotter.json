@@ -1,0 +1,746 @@
+[
+  {
+    "id": "harry-potter-e-a-pedra-filosofal",
+    "title": "Harry Potter e a Pedra Filosofal",
+    "titleOriginal": "Harry Potter and the Sorcerer's Stone",
+    "type": "filme",
+    "year": 2001,
+    "yearEnd": 2001,
+    "studio": "Warner Bros.",
+    "creator": "Chris Columbus",
+    "genres": [
+      "Fantasia",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "Harry Potter é um menino órfão que vive infeliz com os tios até descobrir, no seu aniversário de onze anos, que é um bruxo. Convidado para a Escola de Magia e Bruxaria de Hogwarts, ele faz amigos leais e conhece um mundo de feitiços, poções e criaturas. Lá, descobre que um objeto misterioso guardado no castelo pode estar ligado ao seu passado e corre perigo.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/harry-potter-e-a-pedra-filosofal.jpg",
+    "cast": [
+      {
+        "name": "Harry Potter",
+        "va": "Daniel Radcliffe"
+      },
+      {
+        "name": "Rony Weasley",
+        "va": "Rupert Grint"
+      },
+      {
+        "name": "Hermione Granger",
+        "va": "Emma Watson"
+      },
+      {
+        "name": "Albus Dumbledore",
+        "va": "Richard Harris"
+      },
+      {
+        "name": "Severo Snape",
+        "va": "Alan Rickman"
+      },
+      {
+        "name": "Minerva McGonagall",
+        "va": "Maggie Smith"
+      },
+      {
+        "name": "Rúbeo Hagrid",
+        "va": "Robbie Coltrane"
+      },
+      {
+        "name": "Draco Malfoy",
+        "va": "Tom Felton"
+      },
+      {
+        "name": "Professor Quirrell",
+        "va": "Ian Hart"
+      },
+      {
+        "name": "Válter Dursley",
+        "va": "Richard Griffiths"
+      },
+      {
+        "name": "Neville Longbottom",
+        "va": "Matthew Lewis"
+      },
+      {
+        "name": "Olivaras",
+        "va": "John Hurt"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Harry Potter e a Pedra Filosofal",
+            "titleOriginal": "Harry Potter and the Sorcerer's Stone",
+            "aired": "2001-11-16",
+            "watched": true,
+            "duration": 152
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "harry-potter-e-a-camara-secreta",
+    "title": "Harry Potter e a Câmara Secreta",
+    "titleOriginal": "Harry Potter and the Chamber of Secrets",
+    "type": "filme",
+    "year": 2002,
+    "yearEnd": 2002,
+    "studio": "Warner Bros.",
+    "creator": "Chris Columbus",
+    "genres": [
+      "Fantasia",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "De volta a Hogwarts, Harry e os amigos encontram o castelo paralisado por ataques misteriosos e uma mensagem antiga sobre a Câmara Secreta. Alunos são petrificados um a um, e rumores apontam para o herdeiro de Salazar Slytherin. Para salvar a escola, Harry precisa desvendar a verdade sobre a câmara e sobre o próprio vínculo com essa história.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/harry-potter-e-a-camara-secreta.jpg",
+    "cast": [
+      {
+        "name": "Harry Potter",
+        "va": "Daniel Radcliffe"
+      },
+      {
+        "name": "Rony Weasley",
+        "va": "Rupert Grint"
+      },
+      {
+        "name": "Hermione Granger",
+        "va": "Emma Watson"
+      },
+      {
+        "name": "Albus Dumbledore",
+        "va": "Richard Harris"
+      },
+      {
+        "name": "Severo Snape",
+        "va": "Alan Rickman"
+      },
+      {
+        "name": "Minerva McGonagall",
+        "va": "Maggie Smith"
+      },
+      {
+        "name": "Rúbeo Hagrid",
+        "va": "Robbie Coltrane"
+      },
+      {
+        "name": "Draco Malfoy",
+        "va": "Tom Felton"
+      },
+      {
+        "name": "Gilderoy Lockhart",
+        "va": "Kenneth Branagh"
+      },
+      {
+        "name": "Lúcio Malfoy",
+        "va": "Jason Isaacs"
+      },
+      {
+        "name": "Tom Riddle",
+        "va": "Christian Coulson"
+      },
+      {
+        "name": "Murta Que Geme",
+        "va": "Shirley Henderson"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Harry Potter e a Câmara Secreta",
+            "titleOriginal": "Harry Potter and the Chamber of Secrets",
+            "aired": "2002-11-15",
+            "watched": true,
+            "duration": 161
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "harry-potter-e-o-prisioneiro-de-azkaban",
+    "title": "Harry Potter e o Prisioneiro de Azkaban",
+    "titleOriginal": "Harry Potter and the Prisoner of Azkaban",
+    "type": "filme",
+    "year": 2004,
+    "yearEnd": 2004,
+    "studio": "Warner Bros.",
+    "creator": "Alfonso Cuarón",
+    "genres": [
+      "Fantasia",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "No terceiro ano em Hogwarts, Harry descobre que o perigoso bruxo Sirius Black fugiu da prisão de Azkaban e parece estar atrás dele. A escola recebe dementadores, criaturas que sugam a alegria e abalam Harry profundamente. Entre aulas de adivinhação e um mapa que revela passagens secretas, ele investiga o passado dos pais e a verdade sobre Black.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/harry-potter-e-o-prisioneiro-de-azkaban.jpg",
+    "cast": [
+      {
+        "name": "Harry Potter",
+        "va": "Daniel Radcliffe"
+      },
+      {
+        "name": "Rony Weasley",
+        "va": "Rupert Grint"
+      },
+      {
+        "name": "Hermione Granger",
+        "va": "Emma Watson"
+      },
+      {
+        "name": "Albus Dumbledore",
+        "va": "Michael Gambon"
+      },
+      {
+        "name": "Severo Snape",
+        "va": "Alan Rickman"
+      },
+      {
+        "name": "Minerva McGonagall",
+        "va": "Maggie Smith"
+      },
+      {
+        "name": "Rúbeo Hagrid",
+        "va": "Robbie Coltrane"
+      },
+      {
+        "name": "Sirius Black",
+        "va": "Gary Oldman"
+      },
+      {
+        "name": "Remo Lupin",
+        "va": "David Thewlis"
+      },
+      {
+        "name": "Sibila Trelawney",
+        "va": "Emma Thompson"
+      },
+      {
+        "name": "Draco Malfoy",
+        "va": "Tom Felton"
+      },
+      {
+        "name": "Pedro Pettigrew",
+        "va": "Timothy Spall"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Harry Potter e o Prisioneiro de Azkaban",
+            "titleOriginal": "Harry Potter and the Prisoner of Azkaban",
+            "aired": "2004-06-04",
+            "watched": true,
+            "duration": 142
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "harry-potter-e-o-calice-de-fogo",
+    "title": "Harry Potter e o Cálice de Fogo",
+    "titleOriginal": "Harry Potter and the Goblet of Fire",
+    "type": "filme",
+    "year": 2005,
+    "yearEnd": 2005,
+    "studio": "Warner Bros.",
+    "creator": "Mike Newell",
+    "genres": [
+      "Fantasia",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "O Torneio Tribruxo traz estudantes de outras escolas de magia a Hogwarts, e Harry é surpreendentemente escolhido para competir sem ter se inscrito. Ele enfrenta dragões, um lago gelado e um labirinto perigoso enquanto tenta entender quem o colocou na competição. A prova final guarda uma ameaça muito maior do que qualquer campeonato.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/harry-potter-e-o-calice-de-fogo.jpg",
+    "cast": [
+      {
+        "name": "Harry Potter",
+        "va": "Daniel Radcliffe"
+      },
+      {
+        "name": "Rony Weasley",
+        "va": "Rupert Grint"
+      },
+      {
+        "name": "Hermione Granger",
+        "va": "Emma Watson"
+      },
+      {
+        "name": "Albus Dumbledore",
+        "va": "Michael Gambon"
+      },
+      {
+        "name": "Severo Snape",
+        "va": "Alan Rickman"
+      },
+      {
+        "name": "Minerva McGonagall",
+        "va": "Maggie Smith"
+      },
+      {
+        "name": "Rúbeo Hagrid",
+        "va": "Robbie Coltrane"
+      },
+      {
+        "name": "Lorde Voldemort",
+        "va": "Ralph Fiennes"
+      },
+      {
+        "name": "Alastor Moody",
+        "va": "Brendan Gleeson"
+      },
+      {
+        "name": "Cedrico Diggory",
+        "va": "Robert Pattinson"
+      },
+      {
+        "name": "Viktor Krum",
+        "va": "Stanislav Ianevski"
+      },
+      {
+        "name": "Fleur Delacour",
+        "va": "Clémence Poésy"
+      },
+      {
+        "name": "Draco Malfoy",
+        "va": "Tom Felton"
+      },
+      {
+        "name": "Rita Skeeter",
+        "va": "Miranda Richardson"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Harry Potter e o Cálice de Fogo",
+            "titleOriginal": "Harry Potter and the Goblet of Fire",
+            "aired": "2005-11-18",
+            "watched": true,
+            "duration": 157
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "harry-potter-e-a-ordem-da-fenix",
+    "title": "Harry Potter e a Ordem da Fênix",
+    "titleOriginal": "Harry Potter and the Order of the Phoenix",
+    "type": "filme",
+    "year": 2007,
+    "yearEnd": 2007,
+    "studio": "Warner Bros.",
+    "creator": "David Yates",
+    "genres": [
+      "Fantasia",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "Depois do torneio, o Ministério da Magia se recusa a admitir a volta de Voldemort e envia uma professora para vigiar Hogwarts. Isolado e assombrado por visões, Harry forma com os amigos um grupo secreto para aprender feitiços de defesa. Enquanto isso, uma profecia guardada no Ministério pode mudar o rumo da guerra.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/harry-potter-e-a-ordem-da-fenix.jpg",
+    "cast": [
+      {
+        "name": "Harry Potter",
+        "va": "Daniel Radcliffe"
+      },
+      {
+        "name": "Rony Weasley",
+        "va": "Rupert Grint"
+      },
+      {
+        "name": "Hermione Granger",
+        "va": "Emma Watson"
+      },
+      {
+        "name": "Albus Dumbledore",
+        "va": "Michael Gambon"
+      },
+      {
+        "name": "Severo Snape",
+        "va": "Alan Rickman"
+      },
+      {
+        "name": "Minerva McGonagall",
+        "va": "Maggie Smith"
+      },
+      {
+        "name": "Rúbeo Hagrid",
+        "va": "Robbie Coltrane"
+      },
+      {
+        "name": "Sirius Black",
+        "va": "Gary Oldman"
+      },
+      {
+        "name": "Lorde Voldemort",
+        "va": "Ralph Fiennes"
+      },
+      {
+        "name": "Dolores Umbridge",
+        "va": "Imelda Staunton"
+      },
+      {
+        "name": "Bellatrix Lestrange",
+        "va": "Helena Bonham Carter"
+      },
+      {
+        "name": "Luna Lovegood",
+        "va": "Evanna Lynch"
+      },
+      {
+        "name": "Neville Longbottom",
+        "va": "Matthew Lewis"
+      },
+      {
+        "name": "Draco Malfoy",
+        "va": "Tom Felton"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Harry Potter e a Ordem da Fênix",
+            "titleOriginal": "Harry Potter and the Order of the Phoenix",
+            "aired": "2007-07-11",
+            "watched": true,
+            "duration": 138
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "harry-potter-e-o-enigma-do-principe",
+    "title": "Harry Potter e o Enigma do Príncipe",
+    "titleOriginal": "Harry Potter and the Half-Blood Prince",
+    "type": "filme",
+    "year": 2009,
+    "yearEnd": 2009,
+    "studio": "Warner Bros.",
+    "creator": "David Yates",
+    "genres": [
+      "Fantasia",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "Voldemort aperta o cerco ao mundo mágico, e Dumbledore prepara Harry para o confronto que se aproxima. Na escola, o diretor o leva a memórias de um jovem Tom Riddle, enquanto Harry desconfia de Draco Malfoy e se aproxima de Gina. No meio disso, ele encontra um livro de poções anotado por um misterioso Príncipe Mestiço.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/harry-potter-e-o-enigma-do-principe.jpg",
+    "cast": [
+      {
+        "name": "Harry Potter",
+        "va": "Daniel Radcliffe"
+      },
+      {
+        "name": "Rony Weasley",
+        "va": "Rupert Grint"
+      },
+      {
+        "name": "Hermione Granger",
+        "va": "Emma Watson"
+      },
+      {
+        "name": "Albus Dumbledore",
+        "va": "Michael Gambon"
+      },
+      {
+        "name": "Severo Snape",
+        "va": "Alan Rickman"
+      },
+      {
+        "name": "Minerva McGonagall",
+        "va": "Maggie Smith"
+      },
+      {
+        "name": "Rúbeo Hagrid",
+        "va": "Robbie Coltrane"
+      },
+      {
+        "name": "Draco Malfoy",
+        "va": "Tom Felton"
+      },
+      {
+        "name": "Bellatrix Lestrange",
+        "va": "Helena Bonham Carter"
+      },
+      {
+        "name": "Horácio Slughorn",
+        "va": "Jim Broadbent"
+      },
+      {
+        "name": "Gina Weasley",
+        "va": "Bonnie Wright"
+      },
+      {
+        "name": "Luna Lovegood",
+        "va": "Evanna Lynch"
+      },
+      {
+        "name": "Lorde Voldemort",
+        "va": "Ralph Fiennes"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Harry Potter e o Enigma do Príncipe",
+            "titleOriginal": "Harry Potter and the Half-Blood Prince",
+            "aired": "2009-07-15",
+            "watched": true,
+            "duration": 153
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "harry-potter-e-as-reliquias-da-morte-parte-1",
+    "title": "Harry Potter e as Relíquias da Morte — Parte 1",
+    "titleOriginal": "Harry Potter and the Deathly Hallows — Part 1",
+    "type": "filme",
+    "year": 2010,
+    "yearEnd": 2010,
+    "studio": "Warner Bros.",
+    "creator": "David Yates",
+    "genres": [
+      "Fantasia",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "Sem Dumbledore e com Hogwarts sob controle do Ministério, Harry, Rony e Hermione deixam a escola para caçar os horcruxes de Voldemort. A jornada os leva por lugares perigosos e testa a confiança entre os três. Cada passo os aproxima da verdade sobre as Relíquias da Morte e de decisões que vão mudar suas vidas.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/harry-potter-e-as-reliquias-da-morte-parte-1.jpg",
+    "cast": [
+      {
+        "name": "Harry Potter",
+        "va": "Daniel Radcliffe"
+      },
+      {
+        "name": "Rony Weasley",
+        "va": "Rupert Grint"
+      },
+      {
+        "name": "Hermione Granger",
+        "va": "Emma Watson"
+      },
+      {
+        "name": "Severo Snape",
+        "va": "Alan Rickman"
+      },
+      {
+        "name": "Lorde Voldemort",
+        "va": "Ralph Fiennes"
+      },
+      {
+        "name": "Bellatrix Lestrange",
+        "va": "Helena Bonham Carter"
+      },
+      {
+        "name": "Draco Malfoy",
+        "va": "Tom Felton"
+      },
+      {
+        "name": "Rúbeo Hagrid",
+        "va": "Robbie Coltrane"
+      },
+      {
+        "name": "Albus Dumbledore",
+        "va": "Michael Gambon"
+      },
+      {
+        "name": "Rufo Scrimgeour",
+        "va": "Bill Nighy"
+      },
+      {
+        "name": "Xenofílio Lovegood",
+        "va": "Rhys Ifans"
+      },
+      {
+        "name": "Lúcio Malfoy",
+        "va": "Jason Isaacs"
+      },
+      {
+        "name": "Pedro Pettigrew",
+        "va": "Timothy Spall"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Harry Potter e as Relíquias da Morte — Parte 1",
+            "titleOriginal": "Harry Potter and the Deathly Hallows — Part 1",
+            "aired": "2010-11-19",
+            "watched": true,
+            "duration": 146
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "harry-potter-e-as-reliquias-da-morte-parte-2",
+    "title": "Harry Potter e as Relíquias da Morte — Parte 2",
+    "titleOriginal": "Harry Potter and the Deathly Hallows — Part 2",
+    "type": "filme",
+    "year": 2011,
+    "yearEnd": 2011,
+    "studio": "Warner Bros.",
+    "creator": "David Yates",
+    "genres": [
+      "Fantasia",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "A batalha final começa: Harry, Rony e Hermione voltam a Hogwarts para destruir o último horcrux e enfrentar Voldemort de uma vez por todas. Aliados se reúnem, segredos do passado vêm à tona e a escola vira palco de um confronto decisivo. Para vencer, Harry precisa aceitar o papel que sempre esteve reservado a ele.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/harry-potter-e-as-reliquias-da-morte-parte-2.jpg",
+    "cast": [
+      {
+        "name": "Harry Potter",
+        "va": "Daniel Radcliffe"
+      },
+      {
+        "name": "Rony Weasley",
+        "va": "Rupert Grint"
+      },
+      {
+        "name": "Hermione Granger",
+        "va": "Emma Watson"
+      },
+      {
+        "name": "Severo Snape",
+        "va": "Alan Rickman"
+      },
+      {
+        "name": "Lorde Voldemort",
+        "va": "Ralph Fiennes"
+      },
+      {
+        "name": "Bellatrix Lestrange",
+        "va": "Helena Bonham Carter"
+      },
+      {
+        "name": "Draco Malfoy",
+        "va": "Tom Felton"
+      },
+      {
+        "name": "Minerva McGonagall",
+        "va": "Maggie Smith"
+      },
+      {
+        "name": "Rúbeo Hagrid",
+        "va": "Robbie Coltrane"
+      },
+      {
+        "name": "Albus Dumbledore",
+        "va": "Michael Gambon"
+      },
+      {
+        "name": "Sirius Black",
+        "va": "Gary Oldman"
+      },
+      {
+        "name": "Sibila Trelawney",
+        "va": "Emma Thompson"
+      },
+      {
+        "name": "Horácio Slughorn",
+        "va": "Jim Broadbent"
+      },
+      {
+        "name": "Neville Longbottom",
+        "va": "Matthew Lewis"
+      },
+      {
+        "name": "Gina Weasley",
+        "va": "Bonnie Wright"
+      },
+      {
+        "name": "Luna Lovegood",
+        "va": "Evanna Lynch"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Harry Potter e as Relíquias da Morte — Parte 2",
+            "titleOriginal": "Harry Potter and the Deathly Hallows — Part 2",
+            "aired": "2011-07-15",
+            "watched": true,
+            "duration": 130
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  }
+]

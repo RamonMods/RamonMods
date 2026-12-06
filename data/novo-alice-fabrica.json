@@ -1,0 +1,186 @@
+[
+  {
+    "id": "alice-no-pais-das-maravilhas",
+    "title": "Alice no País das Maravilhas",
+    "titleOriginal": "Alice in Wonderland",
+    "type": "filme",
+    "year": 2010,
+    "runtime": 108,
+    "aired": "2010-03-05",
+    "studio": "Walt Disney Pictures",
+    "creator": "Tim Burton",
+    "genres": [
+      "Fantasia",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "Alice está prestes a aceitar um pedido de casamento que não deseja quando foge atrás de um coelho de colete e cai em um mundo onde nada obedece às regras. De volta ao País das Maravilhas, ela descobre que o lugar que visitou na infância virou um reino dividido, com a Rainha Vermelha governando pelo medo. Para restaurar a paz, Alice precisa lembrar quem é e enfrentar aquilo que aprendeu a temer.",
+    "art": "blood",
+    "accent": "#7b5ea7",
+    "cover": "assets/covers/alice-no-pais-das-maravilhas.jpg",
+    "cast": [
+      {
+        "name": "Alice Kingsleigh",
+        "va": "Mia Wasikowska"
+      },
+      {
+        "name": "Tarrant Hightopp / Chapeleiro Maluco",
+        "va": "Johnny Depp"
+      },
+      {
+        "name": "Mirana / Rainha Branca",
+        "va": "Anne Hathaway"
+      },
+      {
+        "name": "Iracebeth / Rainha Vermelha",
+        "va": "Helena Bonham Carter"
+      },
+      {
+        "name": "Ilosovic Stayne / Valete de Copas",
+        "va": "Crispin Glover"
+      },
+      {
+        "name": "Tweedledee / Tweedledum",
+        "va": "Matt Lucas"
+      },
+      {
+        "name": "Absolem / Lagarta",
+        "va": "Alan Rickman"
+      },
+      {
+        "name": "Gato de Cheshire",
+        "va": "Stephen Fry"
+      },
+      {
+        "name": "Nivens McTwisp / Coelho Branco",
+        "va": "Michael Sheen"
+      },
+      {
+        "name": "Bayard Hamar / Cão de Caça",
+        "va": "Timothy Spall"
+      },
+      {
+        "name": "Jabberwocky",
+        "va": "Christopher Lee"
+      },
+      {
+        "name": "Thackery Earwicket / Lebre de Março",
+        "va": "Paul Whitehouse"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Alice no País das Maravilhas",
+            "titleOriginal": "Alice in Wonderland",
+            "aired": "2010-03-05",
+            "watched": true,
+            "duration": 108
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "a-fantastica-fabrica-de-chocolate",
+    "title": "A Fantástica Fábrica de Chocolate",
+    "titleOriginal": "Charlie and the Chocolate Factory",
+    "type": "filme",
+    "year": 2005,
+    "runtime": 115,
+    "aired": "2005-07-15",
+    "studio": "Warner Bros.",
+    "creator": "Tim Burton",
+    "genres": [
+      "Fantasia",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Charlie Bucket é um garoto pobre que adora chocolate e vive com a família apertada perto da fábrica de Willy Wonka, um recluso que não abre as portas há anos. Quando Wonka anuncia cinco convites dourados escondidos em barras de chocolate, Charlie vê a chance de conhecer o lugar dos seus sonhos. Dentro da fábrica, ele e os outros quatro vencedores descobrem um mundo de invenções doces — e que Wonka tem planos para quem desobedece às regras.",
+    "art": "blood",
+    "accent": "#8b5a2b",
+    "cover": "assets/covers/a-fantastica-fabrica-de-chocolate.jpg",
+    "cast": [
+      {
+        "name": "Willy Wonka",
+        "va": "Johnny Depp"
+      },
+      {
+        "name": "Charlie Bucket",
+        "va": "Freddie Highmore"
+      },
+      {
+        "name": "Vovô Joe",
+        "va": "David Kelly"
+      },
+      {
+        "name": "Sra. Bucket",
+        "va": "Helena Bonham Carter"
+      },
+      {
+        "name": "Sr. Bucket",
+        "va": "Noah Taylor"
+      },
+      {
+        "name": "Sra. Beauregarde",
+        "va": "Missi Pyle"
+      },
+      {
+        "name": "Sr. Salt",
+        "va": "James Fox"
+      },
+      {
+        "name": "Oompa Loompa",
+        "va": "Deep Roy"
+      },
+      {
+        "name": "Dr. Wonka",
+        "va": "Christopher Lee"
+      },
+      {
+        "name": "Sr. Teavee",
+        "va": "Adam Godley"
+      },
+      {
+        "name": "Sra. Gloop",
+        "va": "Franziska Troegner"
+      },
+      {
+        "name": "Violet Beauregarde",
+        "va": "AnnaSophia Robb"
+      },
+      {
+        "name": "Veruca Salt",
+        "va": "Julia Winter"
+      },
+      {
+        "name": "Mike Teavee",
+        "va": "Jordan Fry"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "A Fantástica Fábrica de Chocolate",
+            "titleOriginal": "Charlie and the Chocolate Factory",
+            "aired": "2005-07-15",
+            "watched": true,
+            "duration": 115
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

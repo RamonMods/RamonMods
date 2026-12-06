@@ -1,0 +1,350 @@
+[
+  {
+    "id": "shrek",
+    "title": "Shrek",
+    "titleOriginal": "Shrek",
+    "type": "filme",
+    "year": 2001,
+    "runtime": 90,
+    "aired": "2001-05-18",
+    "studio": "DreamWorks Animation",
+    "creator": "Andrew Adamson, Vicky Jenson",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Shrek é um ogro rabugento que vive sozinho em um pântano tranquilo, até que o Lorde Farquaad expulsa todas as criaturas de conto de fadas para lá. Para recuperar a paz, Shrek aceita resgatar a princesa Fiona do castelo de um dragão em troca da escritura de suas terras. Ao lado de um burro falante, ele embarca numa jornada que vira sua vida de cabeça para baixo.",
+    "art": "blood",
+    "accent": "#4f7a28",
+    "cover": "assets/covers/shrek.jpg",
+    "cast": [
+      {
+        "name": "Shrek",
+        "va": "Mike Myers"
+      },
+      {
+        "name": "Burro",
+        "va": "Eddie Murphy"
+      },
+      {
+        "name": "Princesa Fiona",
+        "va": "Cameron Diaz"
+      },
+      {
+        "name": "Lorde Farquaad",
+        "va": "John Lithgow"
+      },
+      {
+        "name": "Dragão",
+        "va": "Frank Welker"
+      },
+      {
+        "name": "Gingy / Biscoito de Gengibre",
+        "va": "Conrad Vernon"
+      },
+      {
+        "name": "Pinóquio",
+        "va": "Cody Cameron"
+      },
+      {
+        "name": "Três Porquinhos",
+        "va": "Cody Cameron"
+      },
+      {
+        "name": "Rato Cego",
+        "va": "Christopher Knights"
+      },
+      {
+        "name": "Espelho Mágico",
+        "va": "Chris Miller"
+      },
+      {
+        "name": "Monsieur Hood",
+        "va": "Vincent Cassel"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Shrek",
+            "titleOriginal": "Shrek",
+            "aired": "2001-05-18",
+            "watched": true,
+            "duration": 90
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "shrek-2",
+    "title": "Shrek 2",
+    "titleOriginal": "Shrek 2",
+    "type": "filme",
+    "year": 2004,
+    "runtime": 93,
+    "aired": "2004-05-19",
+    "studio": "DreamWorks Animation",
+    "creator": "Andrew Adamson, Kelly Asbury, Conrad Vernon",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Depois de se casar, Shrek e Fiona recebem um convite dos pais dela, os reis de Tão Tão Distante, para uma apresentação oficial. O problema é que ninguém esperava que a princesa tivesse escolhido um ogro. Com o Burro e o Gato de Botas ao lado, Shrek tenta conquistar a família real e enfrenta os planos da Fada Madrinha.",
+    "art": "blood",
+    "accent": "#3d7a3d",
+    "cover": "assets/covers/shrek-2.jpg",
+    "cast": [
+      {
+        "name": "Shrek",
+        "va": "Mike Myers"
+      },
+      {
+        "name": "Burro",
+        "va": "Eddie Murphy"
+      },
+      {
+        "name": "Princesa Fiona",
+        "va": "Cameron Diaz"
+      },
+      {
+        "name": "Gato de Botas",
+        "va": "Antonio Banderas"
+      },
+      {
+        "name": "Rainha Lillian",
+        "va": "Julie Andrews"
+      },
+      {
+        "name": "Rei Harold",
+        "va": "John Cleese"
+      },
+      {
+        "name": "Fada Madrinha",
+        "va": "Jennifer Saunders"
+      },
+      {
+        "name": "Príncipe Encantado",
+        "va": "Rupert Everett"
+      },
+      {
+        "name": "Gingy / Biscoito de Gengibre",
+        "va": "Conrad Vernon"
+      },
+      {
+        "name": "Pinóquio",
+        "va": "Cody Cameron"
+      },
+      {
+        "name": "Doris",
+        "va": "Larry King"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Shrek 2",
+            "titleOriginal": "Shrek 2",
+            "aired": "2004-05-19",
+            "watched": true,
+            "duration": 93
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "shrek-terceiro",
+    "title": "Shrek Terceiro",
+    "titleOriginal": "Shrek the Third",
+    "type": "filme",
+    "year": 2007,
+    "runtime": 93,
+    "aired": "2007-05-18",
+    "studio": "DreamWorks Animation",
+    "creator": "Chris Miller",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Com o Rei Harold doente, Shrek descobre que é o próximo na linha de sucessão do trono de Tão Tão Distante e sai em busca do único herdeiro legítimo, o jovem Artie. Enquanto isso, Fiona descobre que está grávida e assume o comando do reino ao lado das outras princesas. O Príncipe Encantado aproveita a ausência de Shrek para tentar tomar o poder.",
+    "art": "blood",
+    "accent": "#2e6b4f",
+    "cover": "assets/covers/shrek-terceiro.jpg",
+    "cast": [
+      {
+        "name": "Shrek",
+        "va": "Mike Myers"
+      },
+      {
+        "name": "Burro",
+        "va": "Eddie Murphy"
+      },
+      {
+        "name": "Princesa Fiona",
+        "va": "Cameron Diaz"
+      },
+      {
+        "name": "Artie",
+        "va": "Justin Timberlake"
+      },
+      {
+        "name": "Gato de Botas",
+        "va": "Antonio Banderas"
+      },
+      {
+        "name": "Rainha Lillian",
+        "va": "Julie Andrews"
+      },
+      {
+        "name": "Príncipe Encantado",
+        "va": "Rupert Everett"
+      },
+      {
+        "name": "Merlin",
+        "va": "Eric Idle"
+      },
+      {
+        "name": "Pinóquio",
+        "va": "Cody Cameron"
+      },
+      {
+        "name": "Gingy / Biscoito de Gengibre",
+        "va": "Conrad Vernon"
+      },
+      {
+        "name": "Doris",
+        "va": "Larry King"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Shrek Terceiro",
+            "titleOriginal": "Shrek the Third",
+            "aired": "2007-05-18",
+            "watched": true,
+            "duration": 93
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "shrek-para-sempre",
+    "title": "Shrek Para Sempre",
+    "titleOriginal": "Shrek Forever After",
+    "type": "filme",
+    "year": 2010,
+    "runtime": 93,
+    "aired": "2010-05-21",
+    "studio": "DreamWorks Animation",
+    "creator": "Mike Mitchell",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Cansado da rotina de marido e pai, Shrek assina um contrato com o trapaceiro Rumpelstiltskin para voltar a ser um ogro temido por um único dia. O feitiço dá errado e ele acorda num mundo alternativo onde os ogros são caçados e Fiona é uma guerreira que nunca o conheceu. Para restaurar tudo, Shrek precisa descobrir o que realmente importa antes que o contrato expire.",
+    "art": "blood",
+    "accent": "#558b2f",
+    "cover": "assets/covers/shrek-para-sempre.jpg",
+    "cast": [
+      {
+        "name": "Shrek",
+        "va": "Mike Myers"
+      },
+      {
+        "name": "Burro",
+        "va": "Eddie Murphy"
+      },
+      {
+        "name": "Princesa Fiona",
+        "va": "Cameron Diaz"
+      },
+      {
+        "name": "Gato de Botas",
+        "va": "Antonio Banderas"
+      },
+      {
+        "name": "Rumpelstiltskin",
+        "va": "Walt Dohrn"
+      },
+      {
+        "name": "Brogan",
+        "va": "Jon Hamm"
+      },
+      {
+        "name": "Cookie",
+        "va": "Craig Robinson"
+      },
+      {
+        "name": "Gretched",
+        "va": "Jane Lynch"
+      },
+      {
+        "name": "Rainha Lillian",
+        "va": "Julie Andrews"
+      },
+      {
+        "name": "Pinóquio",
+        "va": "Cody Cameron"
+      },
+      {
+        "name": "Gingy / Biscoito de Gengibre",
+        "va": "Conrad Vernon"
+      },
+      {
+        "name": "Butter Pants",
+        "va": "Mike Mitchell"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Shrek Para Sempre",
+            "titleOriginal": "Shrek Forever After",
+            "aired": "2010-05-21",
+            "watched": true,
+            "duration": 93
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  }
+]

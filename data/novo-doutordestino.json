@@ -1,0 +1,394 @@
+[
+  {
+    "id": "quarteto-fantastico",
+    "title": "Quarteto Fantástico",
+    "titleOriginal": "Fantastic Four",
+    "type": "filme",
+    "year": 2005,
+    "runtime": 106,
+    "aired": "2005-07-08",
+    "studio": "20th Century Fox",
+    "creator": "Tim Story",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Quatro cientistas ficam expostos à radiação cósmica durante uma missão no espaço e voltam à Terra com habilidades extraordinárias. Reed Richards vira o Senhor Fantástico, Sue Storm a Mulher Invisível, Johnny Storm o Tocha Humana e Ben Grimm o Coisa. Enquanto aprendem a lidar com os novos poderes, o grupo precisa enfrentar Victor Von Doom, antigo rival de Reed que passou pela mesma tempestade.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/quarteto-fantastico.jpg",
+    "cast": [
+      {
+        "name": "Reed Richards / Sr. Fantástico",
+        "va": "Ioan Gruffudd"
+      },
+      {
+        "name": "Sue Storm / Mulher Invisível",
+        "va": "Jessica Alba"
+      },
+      {
+        "name": "Johnny Storm / Tocha Humana",
+        "va": "Chris Evans"
+      },
+      {
+        "name": "Ben Grimm / O Coisa",
+        "va": "Michael Chiklis"
+      },
+      {
+        "name": "Victor Von Doom",
+        "va": "Julian McMahon"
+      },
+      {
+        "name": "Alicia Masters",
+        "va": "Kerry Washington"
+      },
+      {
+        "name": "Dr. Franklin Storm",
+        "va": "Reg E. Cathey"
+      },
+      {
+        "name": "Debbie McIlvane",
+        "va": "Laurie Holden"
+      },
+      {
+        "name": "General Hager",
+        "va": "Michael Kopsa"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Quarteto Fantástico",
+            "titleOriginal": "Fantastic Four",
+            "aired": "2005-07-08",
+            "watched": true,
+            "duration": 106
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "quarteto-fantastico-e-o-surfista-prateado",
+    "title": "Quarteto Fantástico e o Surfista Prateado",
+    "titleOriginal": "Fantastic Four: Rise of the Silver Surfer",
+    "type": "filme",
+    "year": 2007,
+    "runtime": 92,
+    "aired": "2007-06-15",
+    "studio": "20th Century Fox",
+    "creator": "Tim Story",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "O Quarteto Fantástico já é uma celebridade mundial quando um visitante prateado desce dos céus e começa a abrir crateras pelo planeta. O Surfista Prateado anuncia a chegada de Galactus, um devorador de mundos, e o grupo precisa descobrir como detê-lo. Ao mesmo tempo, os poderes de Johnny Storm passam a trocar com os dos colegas sempre que ele toca em alguém.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/quarteto-fantastico-e-o-surfista-prateado.jpg",
+    "cast": [
+      {
+        "name": "Reed Richards / Sr. Fantástico",
+        "va": "Ioan Gruffudd"
+      },
+      {
+        "name": "Sue Storm / Mulher Invisível",
+        "va": "Jessica Alba"
+      },
+      {
+        "name": "Johnny Storm / Tocha Humana",
+        "va": "Chris Evans"
+      },
+      {
+        "name": "Ben Grimm / O Coisa",
+        "va": "Michael Chiklis"
+      },
+      {
+        "name": "Victor Von Doom",
+        "va": "Julian McMahon"
+      },
+      {
+        "name": "Alicia Masters",
+        "va": "Kerry Washington"
+      },
+      {
+        "name": "Surfista Prateado (corpo)",
+        "va": "Doug Jones"
+      },
+      {
+        "name": "Surfista Prateado (voz)",
+        "va": "Laurence Fishburne"
+      },
+      {
+        "name": "Frankie Raye",
+        "va": "Beau Garrett"
+      },
+      {
+        "name": "General Hager",
+        "va": "Andre Braugher"
+      },
+      {
+        "name": "Dr. Franklin Storm",
+        "va": "Reg E. Cathey"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Quarteto Fantástico e o Surfista Prateado",
+            "titleOriginal": "Fantastic Four: Rise of the Silver Surfer",
+            "aired": "2007-06-15",
+            "watched": true,
+            "duration": 92
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "quarteto-fantastico-2015",
+    "title": "Quarteto Fantástico",
+    "titleOriginal": "Fantastic Four",
+    "type": "filme",
+    "year": 2015,
+    "runtime": 100,
+    "aired": "2015-08-07",
+    "studio": "20th Century Fox",
+    "creator": "Josh Trank",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Reed Richards e seu amigo Ben Grimm criam uma máquina capaz de viajar para outra dimensão. O projeto ganha a companhia de Sue Storm, Johnny Storm e Victor Von Doom, e a primeira viagem ao planeta Zero muda o corpo dos cinco para sempre. De volta, o grupo precisa dominar seus novos poderes antes que Victor retorne muito diferente do que era.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/quarteto-fantastico-2015.jpg",
+    "cast": [
+      {
+        "name": "Reed Richards / Sr. Fantástico",
+        "va": "Miles Teller"
+      },
+      {
+        "name": "Sue Storm / Mulher Invisível",
+        "va": "Kate Mara"
+      },
+      {
+        "name": "Johnny Storm / Tocha Humana",
+        "va": "Michael B. Jordan"
+      },
+      {
+        "name": "Ben Grimm / O Coisa",
+        "va": "Jamie Bell"
+      },
+      {
+        "name": "Victor Von Doom",
+        "va": "Toby Kebbell"
+      },
+      {
+        "name": "Dr. Franklin Storm",
+        "va": "Reg E. Cathey"
+      },
+      {
+        "name": "Dr. Harvey Allen",
+        "va": "Tim Blake Nelson"
+      },
+      {
+        "name": "Sr. Richards",
+        "va": "Tim Heidecker"
+      },
+      {
+        "name": "Reed Richards (criança)",
+        "va": "Owen Judge"
+      },
+      {
+        "name": "Ben Grimm (criança)",
+        "va": "Evan Hannemann"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Quarteto Fantástico",
+            "titleOriginal": "Fantastic Four",
+            "aired": "2015-08-07",
+            "watched": true,
+            "duration": 100
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "doutor-estranho",
+    "title": "Doutor Estranho",
+    "titleOriginal": "Doctor Strange",
+    "type": "filme",
+    "year": 2016,
+    "runtime": 115,
+    "aired": "2016-11-04",
+    "studio": "Marvel Studios",
+    "creator": "Scott Derrickson",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "synopsis": "Stephen Strange é um neurocirurgião brilhante e arrogante até um acidente de carro destruir suas mãos. Sem encontrar cura na medicina, ele busca Kamar-Taj e é acolhido pela Anciã, que lhe ensina a manipular energia e acessar outras dimensões. Ao descobrir que o planeta é ameaçado por Kaecilius e pela entidade Dormammu, ele troca o bisturi por um manto e assume a defesa do mundo como Doutor Estranho.",
+    "art": "blood",
+    "accent": "#2f6f8f",
+    "cover": "assets/covers/doutor-estranho.jpg",
+    "cast": [
+      {
+        "name": "Stephen Strange / Doutor Estranho",
+        "va": "Benedict Cumberbatch"
+      },
+      {
+        "name": "Karl Mordo",
+        "va": "Chiwetel Ejiofor"
+      },
+      {
+        "name": "Christine Palmer",
+        "va": "Rachel McAdams"
+      },
+      {
+        "name": "A Anciã",
+        "va": "Tilda Swinton"
+      },
+      {
+        "name": "Kaecilius",
+        "va": "Mads Mikkelsen"
+      },
+      {
+        "name": "Wong",
+        "va": "Benedict Wong"
+      },
+      {
+        "name": "Nicodemus West",
+        "va": "Michael Stuhlbarg"
+      },
+      {
+        "name": "Dormammu (voz)",
+        "va": "Benedict Cumberbatch"
+      },
+      {
+        "name": "Hamir",
+        "va": "Topo Wresniwiro"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Doutor Estranho",
+            "titleOriginal": "Doctor Strange",
+            "aired": "2016-11-04",
+            "watched": true,
+            "duration": 115
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "doutor-estranho-no-multiverso-da-loucura",
+    "title": "Doutor Estranho no Multiverso da Loucura",
+    "titleOriginal": "Doctor Strange in the Multiverse of Madness",
+    "type": "filme",
+    "year": 2022,
+    "runtime": 126,
+    "aired": "2022-05-06",
+    "studio": "Marvel Studios",
+    "creator": "Sam Raimi",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "synopsis": "Doutor Estranho precisa proteger America Chavez, uma adolescente capaz de abrir portais entre universos. Perseguido por uma versão corrompida de si mesmo e por Wanda Maximoff, agora conhecida como Feiticeira Escarlate, ele pede ajuda a aliados improváveis para atravessar o Multiverso. A jornada coloca em risco as fronteiras entre as realidades.",
+    "art": "blood",
+    "accent": "#2f6f8f",
+    "cover": "assets/covers/doutor-estranho-no-multiverso-da-loucura.jpg",
+    "cast": [
+      {
+        "name": "Stephen Strange / Doutor Estranho",
+        "va": "Benedict Cumberbatch"
+      },
+      {
+        "name": "Wanda Maximoff / Feiticeira Escarlate",
+        "va": "Elizabeth Olsen"
+      },
+      {
+        "name": "America Chavez",
+        "va": "Xochitl Gomez"
+      },
+      {
+        "name": "Wong",
+        "va": "Benedict Wong"
+      },
+      {
+        "name": "Christine Palmer",
+        "va": "Rachel McAdams"
+      },
+      {
+        "name": "Karl Mordo",
+        "va": "Chiwetel Ejiofor"
+      },
+      {
+        "name": "Peggy Carter / Capitã Carter",
+        "va": "Hayley Atwell"
+      },
+      {
+        "name": "Charles Xavier",
+        "va": "Patrick Stewart"
+      },
+      {
+        "name": "Reed Richards (variante)",
+        "va": "John Krasinski"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Doutor Estranho no Multiverso da Loucura",
+            "titleOriginal": "Doctor Strange in the Multiverse of Madness",
+            "aired": "2022-05-06",
+            "watched": true,
+            "duration": 126
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

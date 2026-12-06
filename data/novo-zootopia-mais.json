@@ -1,0 +1,114 @@
+[
+  {
+    "id": "zootopia-mais",
+    "title": "Zootopia+",
+    "titleOriginal": "Zootopia+",
+    "type": "serie",
+    "year": 2022,
+    "yearEnd": 2022,
+    "studio": "Walt Disney Animation Studios",
+    "creator": "Trent Correy e Josie Trinidad",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Seis curtas voltam ao universo de Zootopia para mostrar os bastidores da metrópole animal. Cada episódio acompanha um morador diferente, de Judy e Nick a personagens secundários do filme, em histórias rápidas e divertidas.",
+    "art": "city",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/zootopia-mais.jpg",
+    "cast": [
+      {
+        "name": "Judy Hopps",
+        "va": "Ginnifer Goodwin"
+      },
+      {
+        "name": "Nick Wilde",
+        "va": "Jason Bateman"
+      },
+      {
+        "name": "Gazelle",
+        "va": "Shakira"
+      },
+      {
+        "name": "Sr. Big",
+        "va": "Maurice LaMarche"
+      },
+      {
+        "name": "Duke Weaselton",
+        "va": "Alan Tudyk"
+      },
+      {
+        "name": "Clawhauser",
+        "va": "Nate Torrence"
+      },
+      {
+        "name": "Bonnie Hopps",
+        "va": "Bonnie Hunt"
+      },
+      {
+        "name": "Stu Hopps",
+        "va": "Don Lake"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "temporada-1",
+        "title": "Temporada 1",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Hopp A Bordo",
+            "aired": "2022-11-09",
+            "watched": true,
+            "duration": 10,
+            "titleOriginal": "Hopp on Board"
+          },
+          {
+            "n": 2,
+            "title": "Os Roedores Reais da Pequena Rodência",
+            "aired": "2022-11-09",
+            "watched": true,
+            "duration": 11,
+            "titleOriginal": "The Real Rodents of Little Rodentia"
+          },
+          {
+            "n": 3,
+            "title": "Duke: O Musical",
+            "aired": "2022-11-09",
+            "watched": true,
+            "duration": 10,
+            "titleOriginal": "Duke the Musical"
+          },
+          {
+            "n": 4,
+            "title": "O Padrinho da Noiva",
+            "aired": "2022-11-09",
+            "watched": true,
+            "duration": 10,
+            "titleOriginal": "The Godfather of the Bride"
+          },
+          {
+            "n": 5,
+            "title": "Saltitando Com a Estrela",
+            "aired": "2022-11-09",
+            "watched": true,
+            "duration": 10,
+            "titleOriginal": "So You Think You Can Prance"
+          },
+          {
+            "n": 6,
+            "title": "Jantar à Jato",
+            "aired": "2022-11-09",
+            "watched": true,
+            "duration": 12,
+            "titleOriginal": "Dinner Rush"
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 6,
+    "totalSpecials": 0
+  }
+]

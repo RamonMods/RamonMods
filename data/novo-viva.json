@@ -1,0 +1,91 @@
+[
+  {
+    "id": "viva-a-vida-e-uma-festa",
+    "title": "Viva: A Vida é uma Festa",
+    "titleOriginal": "Coco",
+    "type": "filme",
+    "year": 2017,
+    "runtime": 105,
+    "aired": "2017-11-22",
+    "studio": "Pixar · Walt Disney Studios",
+    "creator": "Lee Unkrich",
+    "genres": [
+      "Animação",
+      "Família",
+      "Fantasia",
+      "Música"
+    ],
+    "synopsis": "Miguel é um garoto de doze anos que sonha em ser músico, mas a família de sapateiros em que cresceu proíbe qualquer contato com música há gerações. Na véspera do Día de los Muertos, ele tenta se inscrever num concurso de talentos e acaba atravessando para a Terra dos Mortos. Lá, conhece Héctor, um golpista carismático, e juntos procuram a verdade sobre o ídolo Ernesto de la Cruz. Para voltar para casa antes do amanhecer, Miguel precisa entender o que a família dele realmente guarda.",
+    "art": "blood",
+    "accent": "#e86a17",
+    "cover": "assets/covers/viva-a-vida-e-uma-festa.jpg",
+    "cast": [
+      {
+        "name": "Miguel Rivera",
+        "va": "Anthony Gonzalez"
+      },
+      {
+        "name": "Héctor",
+        "va": "Gael García Bernal"
+      },
+      {
+        "name": "Ernesto de la Cruz",
+        "va": "Benjamin Bratt"
+      },
+      {
+        "name": "Mamá Imelda",
+        "va": "Alanna Ubach"
+      },
+      {
+        "name": "Abuelita Elena",
+        "va": "Renée Victor"
+      },
+      {
+        "name": "Mamá Coco",
+        "va": "Ana Ofelia Murguía"
+      },
+      {
+        "name": "Chicharrón",
+        "va": "Edward James Olmos"
+      },
+      {
+        "name": "Papá Julio",
+        "va": "Alfonso Arau"
+      },
+      {
+        "name": "Tía Rosita",
+        "va": "Selene Luna"
+      },
+      {
+        "name": "Mamá Luisa",
+        "va": "Sofía Espinosa"
+      },
+      {
+        "name": "Frida Kahlo",
+        "va": "Natalia Cordova-Buckley"
+      },
+      {
+        "name": "Anunciador do concurso",
+        "va": "Blanca Araceli"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Viva: A Vida é uma Festa",
+            "titleOriginal": "Coco",
+            "aired": "2017-11-22",
+            "watched": true,
+            "duration": 105
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

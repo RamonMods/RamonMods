@@ -1,0 +1,82 @@
+[
+  {
+    "id": "aves-de-rapina-a-arlequina",
+    "title": "Aves de Rapina: Arlequina e a Fantabulosa Emancipação de uma Arlequina",
+    "titleOriginal": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+    "type": "filme",
+    "year": 2020,
+    "runtime": 109,
+    "aired": "2020-02-07",
+    "studio": "Warner Bros. · DC Films",
+    "creator": "Cathy Yan",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Crime"
+    ],
+    "synopsis": "Depois de romper com o Coringa, Arlequina tenta reconstruir a vida em Gotham sem o namorado que a protegia — e descobre que muita gente tem contas a acertar com ela. Quando o mafioso Roman Sionis põe a cidade atrás de Cassandra Cain, uma jovem batedora de carteira que encontrou um diamante valioso, Arlequina acaba no centro do alvo. Para sobreviver, ela se junta à Caçadora, à Canário Negro e à detetive Renee Montoya numa noite de perseguições, brigas de bar e explosões.",
+    "art": "blood",
+    "accent": "#d81e8a",
+    "cover": "assets/covers/aves-de-rapina-a-arlequina.jpg",
+    "cast": [
+      {
+        "name": "Arlequina (Harley Quinn)",
+        "va": "Margot Robbie"
+      },
+      {
+        "name": "Caçadora (Helena Bertinelli)",
+        "va": "Mary Elizabeth Winstead"
+      },
+      {
+        "name": "Canário Negro (Dinah Lance)",
+        "va": "Jurnee Smollett"
+      },
+      {
+        "name": "Renee Montoya",
+        "va": "Rosie Perez"
+      },
+      {
+        "name": "Roman Sionis / Máscara Negra",
+        "va": "Ewan McGregor"
+      },
+      {
+        "name": "Cassandra Cain",
+        "va": "Ella Jay Basco"
+      },
+      {
+        "name": "Victor Zsasz",
+        "va": "Chris Messina"
+      },
+      {
+        "name": "Ellen Yee",
+        "va": "Ali Wong"
+      },
+      {
+        "name": "Patrick Erickson",
+        "va": "Steven Williams"
+      },
+      {
+        "name": "Sr. Keo",
+        "va": "François Chau"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Aves de Rapina: Arlequina e a Fantabulosa Emancipação de uma Arlequina",
+            "titleOriginal": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+            "aired": "2020-02-07",
+            "watched": true,
+            "duration": 109
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

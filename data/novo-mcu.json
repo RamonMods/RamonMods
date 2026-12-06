@@ -1,0 +1,841 @@
+[
+  {
+    "id": "homem-de-ferro",
+    "title": "Homem de Ferro",
+    "titleOriginal": "Iron Man",
+    "type": "filme",
+    "year": 2008,
+    "studio": "Marvel Studios",
+    "creator": "Jon Favreau",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Tony Stark, bilionário inventor e dono da Stark Industries, é sequestrado por terroristas durante uma demonstração de armas. Para escapar, ele constrói uma armadura de alta tecnologia com os recursos do cativeiro. De volta a casa, decide usar a invenção para proteger o mundo e assume a identidade do Homem de Ferro.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/homem-de-ferro.jpg",
+    "cast": [
+      {
+        "name": "Tony Stark / Homem de Ferro",
+        "va": "Robert Downey Jr."
+      },
+      {
+        "name": "Pepper Potts",
+        "va": "Gwyneth Paltrow"
+      },
+      {
+        "name": "James Rhodes",
+        "va": "Terrence Howard"
+      },
+      {
+        "name": "Obadiah Stane",
+        "va": "Jeff Bridges"
+      },
+      {
+        "name": "Ho Yinsen",
+        "va": "Shaun Toub"
+      },
+      {
+        "name": "Christine Everhart",
+        "va": "Leslie Bibb"
+      },
+      {
+        "name": "Phil Coulson",
+        "va": "Clark Gregg"
+      },
+      {
+        "name": "Raza",
+        "va": "Faran Tahir"
+      },
+      {
+        "name": "Happy Hogan",
+        "va": "Jon Favreau"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Homem de Ferro",
+            "titleOriginal": "Iron Man",
+            "aired": "2008-05-02",
+            "watched": true,
+            "duration": 126
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "homem-de-ferro-2",
+    "title": "Homem de Ferro 2",
+    "titleOriginal": "Iron Man 2",
+    "type": "filme",
+    "year": 2010,
+    "studio": "Marvel Studios",
+    "creator": "Jon Favreau",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Com a identidade de Homem de Ferro revelada, Tony Stark enfrenta a pressão de governos e rivais para entregar sua tecnologia. Ao mesmo tempo, um físico russo com sede de vingança constrói uma arma própria e ameaça a vida de Stark. Entre aliados novos e antigos, Tony precisa provar que a armadura não é apenas um brinquedo.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/homem-de-ferro-2.jpg",
+    "cast": [
+      {
+        "name": "Tony Stark / Homem de Ferro",
+        "va": "Robert Downey Jr."
+      },
+      {
+        "name": "Pepper Potts",
+        "va": "Gwyneth Paltrow"
+      },
+      {
+        "name": "James Rhodes / Máquina de Combate",
+        "va": "Don Cheadle"
+      },
+      {
+        "name": "Natasha Romanoff / Viúva Negra",
+        "va": "Scarlett Johansson"
+      },
+      {
+        "name": "Ivan Vanko / Chicote Negro",
+        "va": "Mickey Rourke"
+      },
+      {
+        "name": "Justin Hammer",
+        "va": "Sam Rockwell"
+      },
+      {
+        "name": "Nick Fury",
+        "va": "Samuel L. Jackson"
+      },
+      {
+        "name": "Happy Hogan",
+        "va": "Jon Favreau"
+      },
+      {
+        "name": "Phil Coulson",
+        "va": "Clark Gregg"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Homem de Ferro 2",
+            "titleOriginal": "Iron Man 2",
+            "aired": "2010-05-07",
+            "watched": true,
+            "duration": 124
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "homem-de-ferro-3",
+    "title": "Homem de Ferro 3",
+    "titleOriginal": "Iron Man 3",
+    "type": "filme",
+    "year": 2013,
+    "studio": "Marvel Studios",
+    "creator": "Shane Black",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Após os eventos de Nova York, Tony Stark sofre crises de ansiedade e passa a construir armaduras obsessivamente. Quando um terrorista conhecido como Mandarim destrói sua casa, ele fica sem recursos e precisa investigar sozinho. A busca o leva a uma conspiração que envolve seu passado e a empresa que herdou.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/homem-de-ferro-3.jpg",
+    "cast": [
+      {
+        "name": "Tony Stark / Homem de Ferro",
+        "va": "Robert Downey Jr."
+      },
+      {
+        "name": "Pepper Potts",
+        "va": "Gwyneth Paltrow"
+      },
+      {
+        "name": "James Rhodes / Máquina de Combate",
+        "va": "Don Cheadle"
+      },
+      {
+        "name": "Maya Hansen",
+        "va": "Rebecca Hall"
+      },
+      {
+        "name": "Aldrich Killian",
+        "va": "Guy Pearce"
+      },
+      {
+        "name": "Trevor Slattery",
+        "va": "Ben Kingsley"
+      },
+      {
+        "name": "Happy Hogan",
+        "va": "Jon Favreau"
+      },
+      {
+        "name": "Harley Keener",
+        "va": "Ty Simpkins"
+      },
+      {
+        "name": "Bruce Banner",
+        "va": "Mark Ruffalo"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Homem de Ferro 3",
+            "titleOriginal": "Iron Man 3",
+            "aired": "2013-05-03",
+            "watched": true,
+            "duration": 130
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "thor",
+    "title": "Thor",
+    "titleOriginal": "Thor",
+    "type": "filme",
+    "year": 2011,
+    "studio": "Marvel Studios",
+    "creator": "Kenneth Branagh",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Filho de Odin, Thor é um guerreiro impulsivo prestes a herdar o trono de Asgard. Após provocar uma guerra proibida, é banido para a Terra sem os poderes do martelo Mjolnir. No exílio, ele conhece a cientista Jane Foster e precisa reaprender o que significa ser digno.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/thor.jpg",
+    "cast": [
+      {
+        "name": "Thor",
+        "va": "Chris Hemsworth"
+      },
+      {
+        "name": "Loki",
+        "va": "Tom Hiddleston"
+      },
+      {
+        "name": "Jane Foster",
+        "va": "Natalie Portman"
+      },
+      {
+        "name": "Odin",
+        "va": "Anthony Hopkins"
+      },
+      {
+        "name": "Frigga",
+        "va": "Rene Russo"
+      },
+      {
+        "name": "Darcy Lewis",
+        "va": "Kat Dennings"
+      },
+      {
+        "name": "Erik Selvig",
+        "va": "Stellan Skarsgård"
+      },
+      {
+        "name": "Heimdall",
+        "va": "Idris Elba"
+      },
+      {
+        "name": "Sif",
+        "va": "Jaimie Alexander"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Thor",
+            "titleOriginal": "Thor",
+            "aired": "2011-05-06",
+            "watched": true,
+            "duration": 115
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "thor-o-mundo-sombrio",
+    "title": "Thor: O Mundo Sombrio",
+    "titleOriginal": "Thor: The Dark World",
+    "type": "filme",
+    "year": 2013,
+    "studio": "Marvel Studios",
+    "creator": "Alan Taylor",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Uma antiga força chamada Aether desperta e cai nas mãos de Jane Foster. Thor leva Jane a Asgard, onde o vilão Malekith e seus Elfos Negros voltam a ameaçar os Nove Reinos. Para detê-los, Thor precisa se aliar a Loki, o irmão que o traiu.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/thor-o-mundo-sombrio.jpg",
+    "cast": [
+      {
+        "name": "Thor",
+        "va": "Chris Hemsworth"
+      },
+      {
+        "name": "Loki",
+        "va": "Tom Hiddleston"
+      },
+      {
+        "name": "Jane Foster",
+        "va": "Natalie Portman"
+      },
+      {
+        "name": "Malekith",
+        "va": "Christopher Eccleston"
+      },
+      {
+        "name": "Odin",
+        "va": "Anthony Hopkins"
+      },
+      {
+        "name": "Frigga",
+        "va": "Rene Russo"
+      },
+      {
+        "name": "Darcy Lewis",
+        "va": "Kat Dennings"
+      },
+      {
+        "name": "Erik Selvig",
+        "va": "Stellan Skarsgård"
+      },
+      {
+        "name": "Heimdall",
+        "va": "Idris Elba"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Thor: O Mundo Sombrio",
+            "titleOriginal": "Thor: The Dark World",
+            "aired": "2013-11-08",
+            "watched": true,
+            "duration": 112
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "thor-ragnarok",
+    "title": "Thor: Ragnarok",
+    "titleOriginal": "Thor: Ragnarok",
+    "type": "filme",
+    "year": 2017,
+    "studio": "Marvel Studios",
+    "creator": "Taika Waititi",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica",
+      "Comédia"
+    ],
+    "synopsis": "Thor descobre que Hela, a deusa da morte, é sua irmã e pretende transformar Asgard em um império de guerra. Lançado em um planeta distante, ele é forçado a lutar em uma arena contra o Hulk. Para salvar seu povo, Thor reúne aliados improváveis e encara o Ragnarok.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/thor-ragnarok.jpg",
+    "cast": [
+      {
+        "name": "Thor",
+        "va": "Chris Hemsworth"
+      },
+      {
+        "name": "Loki",
+        "va": "Tom Hiddleston"
+      },
+      {
+        "name": "Hela",
+        "va": "Cate Blanchett"
+      },
+      {
+        "name": "Valkyrie",
+        "va": "Tessa Thompson"
+      },
+      {
+        "name": "Bruce Banner / Hulk",
+        "va": "Mark Ruffalo"
+      },
+      {
+        "name": "Grão-Mestre",
+        "va": "Jeff Goldblum"
+      },
+      {
+        "name": "Heimdall",
+        "va": "Idris Elba"
+      },
+      {
+        "name": "Skurge",
+        "va": "Karl Urban"
+      },
+      {
+        "name": "Odin",
+        "va": "Anthony Hopkins"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Thor: Ragnarok",
+            "titleOriginal": "Thor: Ragnarok",
+            "aired": "2017-11-03",
+            "watched": true,
+            "duration": 130
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "thor-amor-e-trovao",
+    "title": "Thor: Amor e Trovão",
+    "titleOriginal": "Thor: Love and Thunder",
+    "type": "filme",
+    "year": 2022,
+    "studio": "Marvel Studios",
+    "creator": "Taika Waititi",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica",
+      "Comédia"
+    ],
+    "synopsis": "Thor tenta encontrar um novo propósito após os eventos de Ultimato. Quando Gorr, um assassino de deuses, começa a caçar divindades pelo cosmos, o herói precisa voltar à ação. A jornada o reencontra com Jane Foster, agora empunhando o Mjolnir como a Poderosa Thor.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/thor-amor-e-trovao.jpg",
+    "cast": [
+      {
+        "name": "Thor",
+        "va": "Chris Hemsworth"
+      },
+      {
+        "name": "Jane Foster / Poderosa Thor",
+        "va": "Natalie Portman"
+      },
+      {
+        "name": "Gorr",
+        "va": "Christian Bale"
+      },
+      {
+        "name": "Rei Valkyrie",
+        "va": "Tessa Thompson"
+      },
+      {
+        "name": "Korg",
+        "va": "Taika Waititi"
+      },
+      {
+        "name": "Zeus",
+        "va": "Russell Crowe"
+      },
+      {
+        "name": "Sif",
+        "va": "Jaimie Alexander"
+      },
+      {
+        "name": "Darcy Lewis",
+        "va": "Kat Dennings"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Thor: Amor e Trovão",
+            "titleOriginal": "Thor: Love and Thunder",
+            "aired": "2022-07-08",
+            "watched": true,
+            "duration": 119
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "os-vingadores",
+    "title": "Os Vingadores",
+    "titleOriginal": "The Avengers",
+    "type": "filme",
+    "year": 2012,
+    "studio": "Marvel Studios",
+    "creator": "Joss Whedon",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Loki se alia a um exército alienígena e rouba o Tesseract, ameaçando invadir a Terra. Nick Fury reativa a Iniciativa Vingadores e reúne heróis que mal se conhecem. Homem de Ferro, Capitão América, Thor, Hulk, Viúva Negra e Gavião Arqueiro precisam aprender a trabalhar juntos para salvar Nova York.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/os-vingadores.jpg",
+    "cast": [
+      {
+        "name": "Tony Stark / Homem de Ferro",
+        "va": "Robert Downey Jr."
+      },
+      {
+        "name": "Steve Rogers / Capitão América",
+        "va": "Chris Evans"
+      },
+      {
+        "name": "Thor",
+        "va": "Chris Hemsworth"
+      },
+      {
+        "name": "Bruce Banner / Hulk",
+        "va": "Mark Ruffalo"
+      },
+      {
+        "name": "Natasha Romanoff / Viúva Negra",
+        "va": "Scarlett Johansson"
+      },
+      {
+        "name": "Clint Barton / Gavião Arqueiro",
+        "va": "Jeremy Renner"
+      },
+      {
+        "name": "Loki",
+        "va": "Tom Hiddleston"
+      },
+      {
+        "name": "Nick Fury",
+        "va": "Samuel L. Jackson"
+      },
+      {
+        "name": "Phil Coulson",
+        "va": "Clark Gregg"
+      },
+      {
+        "name": "Maria Hill",
+        "va": "Cobie Smulders"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Os Vingadores",
+            "titleOriginal": "The Avengers",
+            "aired": "2012-05-04",
+            "watched": true,
+            "duration": 143
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "vingadores-era-de-ultron",
+    "title": "Vingadores: Era de Ultron",
+    "titleOriginal": "Avengers: Age of Ultron",
+    "type": "filme",
+    "year": 2015,
+    "studio": "Marvel Studios",
+    "creator": "Joss Whedon",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Os Vingadores tentam proteger o mundo sem depender apenas de si mesmos. Tony Stark e Bruce Banner criam uma inteligência artificial para defender a Terra, mas o projeto ganha vida própria como Ultron. Para deter a ameaça, a equipe se une a novos aliados, Wanda e Pietro Maximoff.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/vingadores-era-de-ultron.jpg",
+    "cast": [
+      {
+        "name": "Tony Stark / Homem de Ferro",
+        "va": "Robert Downey Jr."
+      },
+      {
+        "name": "Steve Rogers / Capitão América",
+        "va": "Chris Evans"
+      },
+      {
+        "name": "Thor",
+        "va": "Chris Hemsworth"
+      },
+      {
+        "name": "Bruce Banner / Hulk",
+        "va": "Mark Ruffalo"
+      },
+      {
+        "name": "Natasha Romanoff / Viúva Negra",
+        "va": "Scarlett Johansson"
+      },
+      {
+        "name": "Clint Barton / Gavião Arqueiro",
+        "va": "Jeremy Renner"
+      },
+      {
+        "name": "Ultron",
+        "va": "James Spader"
+      },
+      {
+        "name": "Wanda Maximoff",
+        "va": "Elizabeth Olsen"
+      },
+      {
+        "name": "Pietro Maximoff",
+        "va": "Aaron Taylor-Johnson"
+      },
+      {
+        "name": "Nick Fury",
+        "va": "Samuel L. Jackson"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Vingadores: Era de Ultron",
+            "titleOriginal": "Avengers: Age of Ultron",
+            "aired": "2015-05-01",
+            "watched": true,
+            "duration": 141
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "vingadores-guerra-infinita",
+    "title": "Vingadores: Guerra Infinita",
+    "titleOriginal": "Avengers: Infinity War",
+    "type": "filme",
+    "year": 2018,
+    "studio": "Marvel Studios",
+    "creator": "Anthony Russo e Joe Russo",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Thanos inicia sua busca pelas seis Joias do Infinito, disposto a eliminar metade da vida do universo. Os Vingadores se dividem entre a Terra, o espaço e Wakanda para impedi-lo. Cada escolha custa caro, e os heróis descobrem que não podem salvar todos.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/vingadores-guerra-infinita.jpg",
+    "cast": [
+      {
+        "name": "Tony Stark / Homem de Ferro",
+        "va": "Robert Downey Jr."
+      },
+      {
+        "name": "Steve Rogers / Capitão América",
+        "va": "Chris Evans"
+      },
+      {
+        "name": "Thor",
+        "va": "Chris Hemsworth"
+      },
+      {
+        "name": "Thanos",
+        "va": "Josh Brolin"
+      },
+      {
+        "name": "Bruce Banner / Hulk",
+        "va": "Mark Ruffalo"
+      },
+      {
+        "name": "Natasha Romanoff / Viúva Negra",
+        "va": "Scarlett Johansson"
+      },
+      {
+        "name": "Stephen Strange / Doutor Estranho",
+        "va": "Benedict Cumberbatch"
+      },
+      {
+        "name": "Peter Parker / Homem-Aranha",
+        "va": "Tom Holland"
+      },
+      {
+        "name": "Gamora",
+        "va": "Zoe Saldana"
+      },
+      {
+        "name": "Wanda Maximoff",
+        "va": "Elizabeth Olsen"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Vingadores: Guerra Infinita",
+            "titleOriginal": "Avengers: Infinity War",
+            "aired": "2018-04-27",
+            "watched": true,
+            "duration": 149
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "vingadores-ultimato",
+    "title": "Vingadores: Ultimato",
+    "titleOriginal": "Avengers: Endgame",
+    "type": "filme",
+    "year": 2019,
+    "studio": "Marvel Studios",
+    "creator": "Anthony Russo e Joe Russo",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Golpeados pela derrota, os Vingadores que sobreviveram tentam seguir em frente. Uma possibilidade inesperada reabre a chance de rever o que Thanos fez. A equipe se reconstrói e embarca em uma missão final para restaurar o universo e encerrar o ciclo iniciado em 2008.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/vingadores-ultimato.jpg",
+    "cast": [
+      {
+        "name": "Tony Stark / Homem de Ferro",
+        "va": "Robert Downey Jr."
+      },
+      {
+        "name": "Steve Rogers / Capitão América",
+        "va": "Chris Evans"
+      },
+      {
+        "name": "Thor",
+        "va": "Chris Hemsworth"
+      },
+      {
+        "name": "Natasha Romanoff / Viúva Negra",
+        "va": "Scarlett Johansson"
+      },
+      {
+        "name": "Bruce Banner / Hulk",
+        "va": "Mark Ruffalo"
+      },
+      {
+        "name": "Clint Barton / Gavião Arqueiro",
+        "va": "Jeremy Renner"
+      },
+      {
+        "name": "Thanos",
+        "va": "Josh Brolin"
+      },
+      {
+        "name": "Scott Lang / Homem-Formiga",
+        "va": "Paul Rudd"
+      },
+      {
+        "name": "Carol Danvers / Capitã Marvel",
+        "va": "Brie Larson"
+      },
+      {
+        "name": "Nebulosa",
+        "va": "Karen Gillan"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Vingadores: Ultimato",
+            "titleOriginal": "Avengers: Endgame",
+            "aired": "2019-04-26",
+            "watched": true,
+            "duration": 181
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  }
+]

@@ -1,0 +1,1013 @@
+[
+  {
+    "id": "teen-wolf",
+    "title": "Teen Wolf",
+    "titleOriginal": "Teen Wolf",
+    "type": "serie",
+    "year": 2011,
+    "yearEnd": 2017,
+    "studio": "MTV",
+    "creator": "Jeff Davis",
+    "genres": [
+      "Drama",
+      "Fantasia",
+      "Terror",
+      "Romance"
+    ],
+    "synopsis": "Scott McCall é um adolescente comum de Beacon Hills até ser mordido por um lobisomem numa noite na floresta. Ele ganha sentidos e força sobre-humanos, mas precisa aprender a controlar a transformação antes que ela o domine. Ao lado de Stiles, Allison e Derek, Scott tenta proteger a cidade de criaturas que chegam atraídas pelo poder do lugar. A série mistura drama adolescente, romance e terror sobrenatural ao longo de seis temporadas.",
+    "art": "moon",
+    "accent": "#5c7fbf",
+    "cover": "assets/covers/teen-wolf.jpg",
+    "cast": [
+      {
+        "name": "Scott McCall",
+        "va": "Tyler Posey"
+      },
+      {
+        "name": "Stiles Stilinski",
+        "va": "Dylan O'Brien"
+      },
+      {
+        "name": "Allison Argent",
+        "va": "Crystal Reed"
+      },
+      {
+        "name": "Derek Hale",
+        "va": "Tyler Hoechlin"
+      },
+      {
+        "name": "Lydia Martin",
+        "va": "Holland Roden"
+      },
+      {
+        "name": "Jackson Whittemore",
+        "va": "Colton Haynes"
+      },
+      {
+        "name": "Malia Tate",
+        "va": "Shelley Hennig"
+      },
+      {
+        "name": "Kira Yukimura",
+        "va": "Arden Cho"
+      },
+      {
+        "name": "Noah Stilinski",
+        "va": "Linden Ashby"
+      },
+      {
+        "name": "Melissa McCall",
+        "va": "Melissa Ponzio"
+      },
+      {
+        "name": "Chris Argent",
+        "va": "JR Bourne"
+      },
+      {
+        "name": "Peter Hale",
+        "va": "Ian Bohen"
+      },
+      {
+        "name": "Kate Argent",
+        "va": "Jill Wagner"
+      },
+      {
+        "name": "Isaac Lahey",
+        "va": "Daniel Sharman"
+      },
+      {
+        "name": "Liam Dunbar",
+        "va": "Dylan Sprayberry"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "temporada-1",
+        "title": "Temporada 1",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Lua dos lobos",
+            "aired": "2011-06-05",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Wolf Moon"
+          },
+          {
+            "n": 2,
+            "title": "Segunda chance",
+            "aired": "2011-06-06",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Second Chance at First Line"
+          },
+          {
+            "n": 3,
+            "title": "Coisas de matilha",
+            "aired": "2011-06-13",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Pack Mentality"
+          },
+          {
+            "n": 4,
+            "title": "Bala mágica",
+            "aired": "2011-06-20",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Magic Bullet"
+          },
+          {
+            "n": 5,
+            "title": "Mais suspeitas",
+            "aired": "2011-06-27",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Tell"
+          },
+          {
+            "n": 6,
+            "title": "Monitor cardíaco",
+            "aired": "2011-07-04",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Heart Monitor"
+          },
+          {
+            "n": 7,
+            "title": "Escola noturna",
+            "aired": "2011-07-11",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Night School"
+          },
+          {
+            "n": 8,
+            "title": "Cara a cara",
+            "aired": "2011-07-18",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Lunatic"
+          },
+          {
+            "n": 9,
+            "title": "Lobo em dificuldade",
+            "aired": "2011-07-25",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Wolf's Bane"
+          },
+          {
+            "n": 10,
+            "title": "Cocapitão",
+            "aired": "2011-08-01",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Co-Captain"
+          },
+          {
+            "n": 11,
+            "title": "Formalidades",
+            "aired": "2011-08-08",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Formality"
+          },
+          {
+            "n": 12,
+            "title": "Quebrando códigos",
+            "aired": "2011-08-15",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Code Breaker"
+          }
+        ]
+      },
+      {
+        "id": "temporada-2",
+        "title": "Temporada 2",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Ômega",
+            "aired": "2012-06-03",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Omega"
+          },
+          {
+            "n": 2,
+            "title": "Mudança de forma",
+            "aired": "2012-06-04",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Shape Shifted"
+          },
+          {
+            "n": 3,
+            "title": "A nova vítima",
+            "aired": "2012-06-11",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Ice Pick"
+          },
+          {
+            "n": 4,
+            "title": "Abominável",
+            "aired": "2012-06-18",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Abomination"
+          },
+          {
+            "n": 5,
+            "title": "Veneno puro",
+            "aired": "2012-06-25",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Venomous"
+          },
+          {
+            "n": 6,
+            "title": "Lobo em pele de cordeiro",
+            "aired": "2012-07-02",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Frenemy"
+          },
+          {
+            "n": 7,
+            "title": "Segurando a onda",
+            "aired": "2012-07-09",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Restraint"
+          },
+          {
+            "n": 8,
+            "title": "Fora de controle",
+            "aired": "2012-07-16",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Raving"
+          },
+          {
+            "n": 9,
+            "title": "Festa de aniversário",
+            "aired": "2012-07-23",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Party Guessed"
+          },
+          {
+            "n": 10,
+            "title": "Fúria",
+            "aired": "2012-07-30",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Fury"
+          },
+          {
+            "n": 11,
+            "title": "Campo de batalha",
+            "aired": "2012-08-06",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Battlefield"
+          },
+          {
+            "n": 12,
+            "title": "Plano mestre",
+            "aired": "2012-08-13",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Master Plan"
+          }
+        ]
+      },
+      {
+        "id": "temporada-3",
+        "title": "Temporada 3",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Tatuagem",
+            "aired": "2013-06-03",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Tattoo"
+          },
+          {
+            "n": 2,
+            "title": "O caos se ergue",
+            "aired": "2013-06-10",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Chaos Rising"
+          },
+          {
+            "n": 3,
+            "title": "Vaga-lumes",
+            "aired": "2013-06-17",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Fireflies"
+          },
+          {
+            "n": 4,
+            "title": "À solta",
+            "aired": "2013-06-24",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Unleashed"
+          },
+          {
+            "n": 5,
+            "title": "À beira do colapso",
+            "aired": "2013-07-01",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Frayed"
+          },
+          {
+            "n": 6,
+            "title": "Motel Califórnia",
+            "aired": "2013-07-08",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Motel California"
+          },
+          {
+            "n": 7,
+            "title": "Correntes",
+            "aired": "2013-07-15",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Currents"
+          },
+          {
+            "n": 8,
+            "title": "Visionário",
+            "aired": "2013-07-22",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Visionary"
+          },
+          {
+            "n": 9,
+            "title": "A garota que sabia demais",
+            "aired": "2013-07-29",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Girl Who Knew Too Much"
+          },
+          {
+            "n": 10,
+            "title": "Os esquecidos",
+            "aired": "2013-08-05",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Overlooked"
+          },
+          {
+            "n": 11,
+            "title": "Pacto Alfa",
+            "aired": "2013-08-12",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Alpha Pact"
+          },
+          {
+            "n": 12,
+            "title": "Eclipse total",
+            "aired": "2013-08-19",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Lunar Ellipse"
+          },
+          {
+            "n": 13,
+            "title": "Âncoras",
+            "aired": "2014-01-06",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Anchors"
+          },
+          {
+            "n": 14,
+            "title": "Mais mal do que bem",
+            "aired": "2014-01-13",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "More Bad Than Good"
+          },
+          {
+            "n": 15,
+            "title": "Galvanizar",
+            "aired": "2014-01-20",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Galvanize"
+          },
+          {
+            "n": 16,
+            "title": "Iluminado",
+            "aired": "2014-01-27",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Illuminated"
+          },
+          {
+            "n": 17,
+            "title": "Dedo de Prata",
+            "aired": "2014-02-03",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Silverfinger"
+          },
+          {
+            "n": 18,
+            "title": "Charada",
+            "aired": "2014-02-10",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Riddled"
+          },
+          {
+            "n": 19,
+            "title": "Letharia Vulpina",
+            "aired": "2014-02-17",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Letharia Vulpina"
+          },
+          {
+            "n": 20,
+            "title": "Casa do Eco",
+            "aired": "2014-02-24",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Echo House"
+          },
+          {
+            "n": 21,
+            "title": "A raposa e o lobo",
+            "aired": "2014-03-03",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Fox and the Wolf"
+          },
+          {
+            "n": 22,
+            "title": "Esvaziado",
+            "aired": "2014-03-10",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "De-Void"
+          },
+          {
+            "n": 23,
+            "title": "Insaciável",
+            "aired": "2014-03-17",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Insatiable"
+          },
+          {
+            "n": 24,
+            "title": "O movimento divino",
+            "aired": "2014-03-24",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Divine Move"
+          }
+        ]
+      },
+      {
+        "id": "temporada-4",
+        "title": "Temporada 4",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Lua escura",
+            "aired": "2014-06-23",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Dark Moon"
+          },
+          {
+            "n": 2,
+            "title": "117",
+            "aired": "2014-06-30",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "117"
+          },
+          {
+            "n": 3,
+            "title": "Reputação em perigo",
+            "aired": "2014-07-07",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Muted"
+          },
+          {
+            "n": 4,
+            "title": "O benfeitor",
+            "aired": "2014-07-14",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Benefactor"
+          },
+          {
+            "n": 5,
+            "title": "Poderes descontrolados",
+            "aired": "2014-07-21",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "I.E.D."
+          },
+          {
+            "n": 6,
+            "title": "Órfão",
+            "aired": "2014-07-28",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Orphaned"
+          },
+          {
+            "n": 7,
+            "title": "Quarentena",
+            "aired": "2014-08-04",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Weaponized"
+          },
+          {
+            "n": 8,
+            "title": "Hora da morte",
+            "aired": "2014-08-11",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Time of Death"
+          },
+          {
+            "n": 9,
+            "title": "Revelações",
+            "aired": "2014-08-18",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Perishable"
+          },
+          {
+            "n": 10,
+            "title": "Monstruoso",
+            "aired": "2014-08-24",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Monstrous"
+          },
+          {
+            "n": 11,
+            "title": "Promessas aos mortos",
+            "aired": "2014-09-01",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "A Promise to the Dead"
+          },
+          {
+            "n": 12,
+            "title": "Cortina de fumaça",
+            "aired": "2014-09-08",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Smoke and Mirrors"
+          }
+        ]
+      },
+      {
+        "id": "temporada-5",
+        "title": "Temporada 5",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Criaturas da noite",
+            "aired": "2015-06-29",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Creatures of the Night"
+          },
+          {
+            "n": 2,
+            "title": "Parassonia",
+            "aired": "2015-06-30",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Parasomnia"
+          },
+          {
+            "n": 3,
+            "title": "Filtros dos sonhos",
+            "aired": "2015-07-06",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Dreamcatchers"
+          },
+          {
+            "n": 4,
+            "title": "Condição terminal",
+            "aired": "2015-07-13",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Condition Terminal"
+          },
+          {
+            "n": 5,
+            "title": "Uma abordagem inédita",
+            "aired": "2015-07-20",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "A Novel Approach"
+          },
+          {
+            "n": 6,
+            "title": "Leitura obrigatória",
+            "aired": "2015-07-27",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Required Reading"
+          },
+          {
+            "n": 7,
+            "title": "Frequências estranhas",
+            "aired": "2015-08-03",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Strange Frequencies"
+          },
+          {
+            "n": 8,
+            "title": "Uroboros",
+            "aired": "2015-08-10",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Ouroboros"
+          },
+          {
+            "n": 9,
+            "title": "Mentiras por omissão",
+            "aired": "2015-08-17",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Lies of Omission"
+          },
+          {
+            "n": 10,
+            "title": "Estado asmático",
+            "aired": "2015-08-24",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Status Asthmaticus"
+          },
+          {
+            "n": 11,
+            "title": "A última quimera",
+            "aired": "2016-01-05",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Last Chimera"
+          },
+          {
+            "n": 12,
+            "title": "Damnatio memoriae",
+            "aired": "2016-01-12",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Damnatio Memoriae"
+          },
+          {
+            "n": 13,
+            "title": "Codominância",
+            "aired": "2016-01-19",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Codominance"
+          },
+          {
+            "n": 14,
+            "title": "A espada e o espírito",
+            "aired": "2016-01-26",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Sword and the Spirit"
+          },
+          {
+            "n": 15,
+            "title": "Amplificação",
+            "aired": "2016-02-02",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Amplification"
+          },
+          {
+            "n": 16,
+            "title": "Habilidade de mentir",
+            "aired": "2016-02-09",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Lie Ability"
+          },
+          {
+            "n": 17,
+            "title": "Uma ameaça crível",
+            "aired": "2016-02-16",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "A Credible Threat"
+          },
+          {
+            "n": 18,
+            "title": "A donzela de Gévaudan",
+            "aired": "2016-02-23",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Maid of Gévaudan"
+          },
+          {
+            "n": 19,
+            "title": "A fera de Beacon Hills",
+            "aired": "2016-03-01",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Beast of Beacon Hills"
+          },
+          {
+            "n": 20,
+            "title": "Apoteose",
+            "aired": "2016-03-08",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Apotheosis"
+          }
+        ]
+      },
+      {
+        "id": "temporada-6",
+        "title": "Temporada 6",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Memória perdida",
+            "aired": "2016-11-15",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Memory Lost"
+          },
+          {
+            "n": 2,
+            "title": "Superposição",
+            "aired": "2016-11-22",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Superposition"
+          },
+          {
+            "n": 3,
+            "title": "Ao anoitecer",
+            "aired": "2016-11-29",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Sundowning"
+          },
+          {
+            "n": 4,
+            "title": "Relíquias",
+            "aired": "2016-12-06",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Relics"
+          },
+          {
+            "n": 5,
+            "title": "Silêncio no rádio",
+            "aired": "2016-12-13",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Radio Silence"
+          },
+          {
+            "n": 6,
+            "title": "Assombrado",
+            "aired": "2017-01-03",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Ghosted"
+          },
+          {
+            "n": 7,
+            "title": "Sem coração",
+            "aired": "2017-01-10",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Heartless"
+          },
+          {
+            "n": 8,
+            "title": "Guerra-relâmpago",
+            "aired": "2017-01-17",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Blitzkrieg"
+          },
+          {
+            "n": 9,
+            "title": "Memória recuperada",
+            "aired": "2017-01-24",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Memory Found"
+          },
+          {
+            "n": 10,
+            "title": "Cavaleiros na tempestade",
+            "aired": "2017-01-31",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Riders on the Storm"
+          },
+          {
+            "n": 11,
+            "title": "Disse a aranha à mosca",
+            "aired": "2017-07-30",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Said the Spider to the Fly"
+          },
+          {
+            "n": 12,
+            "title": "Talento bruto",
+            "aired": "2017-08-06",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Raw Talent"
+          },
+          {
+            "n": 13,
+            "title": "Imagens residuais",
+            "aired": "2017-08-13",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "After Images"
+          },
+          {
+            "n": 14,
+            "title": "Rosto a rosto",
+            "aired": "2017-08-20",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Face-to-Faceless"
+          },
+          {
+            "n": 15,
+            "title": "Teste de pressão",
+            "aired": "2017-08-20",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Pressure Test"
+          },
+          {
+            "n": 16,
+            "title": "Gatilhos",
+            "aired": "2017-09-03",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Triggers"
+          },
+          {
+            "n": 17,
+            "title": "Lobisomens de Londres",
+            "aired": "2017-09-10",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Werewolves of London"
+          },
+          {
+            "n": 18,
+            "title": "Genótipo",
+            "aired": "2017-09-17",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Genotype"
+          },
+          {
+            "n": 19,
+            "title": "Vidro quebrado",
+            "aired": "2017-09-17",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Broken Glass"
+          },
+          {
+            "n": 20,
+            "title": "Os lobos da guerra",
+            "aired": "2017-09-24",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Wolves of War"
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 100,
+    "totalSpecials": 0
+  },
+  {
+    "id": "teen-wolf-o-filme",
+    "title": "Teen Wolf: O Filme",
+    "titleOriginal": "Teen Wolf: The Movie",
+    "type": "filme",
+    "year": 2023,
+    "studio": "Paramount+",
+    "creator": "Jeff Davis",
+    "genres": [
+      "Drama",
+      "Fantasia",
+      "Terror"
+    ],
+    "synopsis": "Anos depois do fim da série, Scott McCall retorna a Beacon Hills como Alfa, agora adulto e líder de uma nova geração de metamorfos. Uma ameaça antiga ressuscita e faz os lobos uivarem outra vez, obrigando Scott a reunir velhos amigos e novos aliados. O filme encerra arcos deixados em aberto e coloca a matilha diante do inimigo mais poderoso que já enfrentou.",
+    "art": "moon",
+    "accent": "#a3283a",
+    "cover": "assets/covers/teen-wolf-o-filme.jpg",
+    "cast": [
+      {
+        "name": "Scott McCall",
+        "va": "Tyler Posey"
+      },
+      {
+        "name": "Lydia Martin",
+        "va": "Holland Roden"
+      },
+      {
+        "name": "Malia Tate",
+        "va": "Shelley Hennig"
+      },
+      {
+        "name": "Derek Hale",
+        "va": "Tyler Hoechlin"
+      },
+      {
+        "name": "Allison Argent",
+        "va": "Crystal Reed"
+      },
+      {
+        "name": "Stiles Stilinski",
+        "va": "Dylan O'Brien"
+      },
+      {
+        "name": "Peter Hale",
+        "va": "Ian Bohen"
+      },
+      {
+        "name": "Chris Argent",
+        "va": "JR Bourne"
+      },
+      {
+        "name": "Melissa McCall",
+        "va": "Melissa Ponzio"
+      },
+      {
+        "name": "Jordan Parrish",
+        "va": "Ryan Kelley"
+      },
+      {
+        "name": "Bobby Finstock",
+        "va": "Orny Adams"
+      },
+      {
+        "name": "Eli Hale",
+        "va": "Vince Mattis"
+      }
+    ],
+    "runtime": 140,
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Teen Wolf: O Filme",
+            "titleOriginal": "Teen Wolf: The Movie",
+            "aired": "2023-01-26",
+            "watched": true,
+            "duration": 140
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  }
+]

@@ -25,13 +25,13 @@
 <link rel="preload" href="assets/fonts/openmono-regular-latin-Dt1DA-0c.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/openmono-bold-latin-BHV4giTj.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="data/animes.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="assets/opencode/shell.css?v=20261206u">
-<link rel="stylesheet" href="assets/opencode/home.css?v=20261206u">
-<link rel="stylesheet" href="assets/catalog.css?v=20261206u">
-<link rel="stylesheet" href="assets/arquivo.css?v=20261206u">
-<link rel="stylesheet" href="assets/dossie.css?v=20261206u">
-<link rel="stylesheet" href="assets/ui.css?v=20261206u">
-<link rel="stylesheet" href="assets/guia.css?v=20261206u">
+<link rel="stylesheet" href="assets/opencode/shell.css?v=20261206w">
+<link rel="stylesheet" href="assets/opencode/home.css?v=20261206w">
+<link rel="stylesheet" href="assets/catalog.css?v=20261206w">
+<link rel="stylesheet" href="assets/arquivo.css?v=20261206w">
+<link rel="stylesheet" href="assets/dossie.css?v=20261206w">
+<link rel="stylesheet" href="assets/ui.css?v=20261206w">
+<link rel="stylesheet" href="assets/guia.css?v=20261206w">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -80,6 +80,7 @@
       <li data-nav-id="filmes"><a href="#catalogo?tipo=filme"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="2"></span>]</span><span data-slot="label">Filmes</span><span data-slot="count" data-count="tipo-filme">0</span></a></li>
       <li data-nav-id="series"><a href="#catalogo?tipo=serie"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="3"></span>]</span><span data-slot="label">Séries</span><span data-slot="count" data-count="tipo-serie">0</span></a></li>
       <li data-nav-id="animes"><a href="#catalogo?tipo=anime"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="4"></span>]</span><span data-slot="label">Animes</span><span data-slot="count" data-count="tipo-anime">1</span></a></li>
+      <li data-nav-id="infantil"><a href="#catalogo?tipo=infantil"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="5"></span>]</span><span data-slot="label">Infantil</span><span data-slot="count" data-count="tipo-infantil">0</span></a></li>
       <li data-nav-id="github"><a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer"><span data-slot="index" aria-hidden="true">[<span data-slot="number" data-n="-"></span>]</span><span data-slot="label">GitHub</span><span data-slot="sr-only"> (abre em nova aba)</span></a></li>
     </ul>
   </nav>
@@ -95,6 +96,7 @@
       <li data-nav-id="filmes"><a href="#catalogo?tipo=filme"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="2"></span>]</span><span data-slot="label">Filmes</span><span data-slot="count" data-count="tipo-filme">0</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
       <li data-nav-id="series"><a href="#catalogo?tipo=serie"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="3"></span>]</span><span data-slot="label">Séries</span><span data-slot="count" data-count="tipo-serie">0</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
       <li data-nav-id="animes"><a href="#catalogo?tipo=anime"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="4"></span>]</span><span data-slot="label">Animes</span><span data-slot="count" data-count="tipo-anime">1</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
+      <li data-nav-id="infantil"><a href="#catalogo?tipo=infantil"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="5"></span>]</span><span data-slot="label">Infantil</span><span data-slot="count" data-count="tipo-infantil">0</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
       <li data-nav-id="github"><a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer"><span data-slot="index" aria-hidden="true">[<span data-slot="number" data-n="-"></span>]</span><span data-slot="label">GitHub</span><span data-slot="label-preload" aria-hidden="true"></span><span data-slot="sr-only"> (abre em nova aba)</span></a></li>
     </ul>
   </nav>
@@ -137,6 +139,7 @@
         <button type="button" data-tipo="filme" aria-pressed="false">Filmes <span class="catalog-count" data-count="tipo-filme">0</span></button>
         <button type="button" data-tipo="serie" aria-pressed="false">Séries <span class="catalog-count" data-count="tipo-serie">0</span></button>
         <button type="button" data-tipo="anime" aria-pressed="false">Animes <span class="catalog-count" data-count="tipo-anime">1</span></button>
+        <button type="button" data-tipo="infantil" aria-pressed="false">Infantil <span class="catalog-count" data-count="tipo-infantil">0</span></button>
       </fieldset>
       <fieldset class="catalog-filters" id="filtro-status">
         <legend class="catalog-legend">Status</legend>
@@ -222,6 +225,6 @@
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
 </div>
-<script src="assets/app.js?v=20261206u" defer></script>
+<script src="assets/app.js?v=20261206w" defer></script>
 </body>
 </html>

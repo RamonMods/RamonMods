@@ -1,0 +1,1587 @@
+[
+  {
+    "id": "the-flash",
+    "title": "The Flash",
+    "titleOriginal": "The Flash",
+    "type": "serie",
+    "year": 2014,
+    "yearEnd": 2023,
+    "studio": "The CW",
+    "creator": "Greg Berlanti, Andrew Kreisberg e Geoff Johns",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica",
+      "Drama"
+    ],
+    "synopsis": "O perito criminal Barry Allen ganha supervelocidade após ser atingido por um raio durante a explosão do acelerador de partículas dos Laboratórios S.T.A.R. Ao lado de Cisco, Caitlin e do detetive Joe West, ele protege Central City como o Flash, enfrenta meta-humanos e viaja pelo tempo em busca de respostas sobre a morte da mãe.",
+    "art": "speed",
+    "accent": "#b3212b",
+    "cover": "assets/covers/the-flash.jpg",
+    "cast": [
+      {
+        "name": "Barry Allen",
+        "va": "Grant Gustin"
+      },
+      {
+        "name": "Iris West",
+        "va": "Candice Patton"
+      },
+      {
+        "name": "Cisco Ramon",
+        "va": "Carlos Valdes"
+      },
+      {
+        "name": "Caitlin Snow",
+        "va": "Danielle Panabaker"
+      },
+      {
+        "name": "Joe West",
+        "va": "Jesse L. Martin"
+      },
+      {
+        "name": "Harrison Wells",
+        "va": "Tom Cavanagh"
+      },
+      {
+        "name": "Nora West-Allen",
+        "va": "Jessica Parker Kennedy"
+      },
+      {
+        "name": "Allegra Garcia",
+        "va": "Kayla Compton"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "temporada-1",
+        "title": "Temporada 1",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Piloto",
+            "aired": "2014-10-07",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Pilot"
+          },
+          {
+            "n": 2,
+            "title": "O Homem Mais Rápido Vivo",
+            "aired": "2014-10-14",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Fastest Man Alive"
+          },
+          {
+            "n": 3,
+            "title": "O Que Não dá Para Ultrapassar",
+            "aired": "2014-10-21",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Things You Can't Outrun"
+          },
+          {
+            "n": 4,
+            "title": "Confiança é Tudo",
+            "aired": "2014-10-28",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Going Rogue"
+          },
+          {
+            "n": 5,
+            "title": "Plástico",
+            "aired": "2014-11-11",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Plastique"
+          },
+          {
+            "n": 6,
+            "title": "O Surgimento do Flash",
+            "aired": "2014-11-18",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Flash Is Born"
+          },
+          {
+            "n": 7,
+            "title": "Queda de Energia",
+            "aired": "2014-11-25",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Power Outage"
+          },
+          {
+            "n": 8,
+            "title": "Flash vs. Arqueiro",
+            "aired": "2014-12-02",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Flash vs. Arrow"
+          },
+          {
+            "n": 9,
+            "title": "O Homem na Roupa Amarela",
+            "aired": "2014-12-09",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Man in the Yellow Suit"
+          },
+          {
+            "n": 10,
+            "title": "A Vingança dos Ladrões",
+            "aired": "2015-01-20",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Revenge of the Rogues"
+          },
+          {
+            "n": 11,
+            "title": "O Som e a Fúria",
+            "aired": "2015-01-27",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Sound and the Fury"
+          },
+          {
+            "n": 12,
+            "title": "Louco Por Você",
+            "aired": "2015-02-03",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Crazy for You"
+          },
+          {
+            "n": 13,
+            "title": "O Homem Nuclear",
+            "aired": "2015-02-10",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Nuclear Man"
+          },
+          {
+            "n": 14,
+            "title": "Recaída",
+            "aired": "2015-02-17",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Fallout"
+          },
+          {
+            "n": 15,
+            "title": "Fora do Tempo",
+            "aired": "2015-03-17",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Out of Time"
+          },
+          {
+            "n": 16,
+            "title": "O Retorno dos Ladrões",
+            "aired": "2015-03-24",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rogue Time"
+          },
+          {
+            "n": 17,
+            "title": "Os Trapaceiros",
+            "aired": "2015-03-31",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Tricksters"
+          },
+          {
+            "n": 18,
+            "title": "Todo o Time Unido",
+            "aired": "2015-04-14",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "All Star Team Up"
+          },
+          {
+            "n": 19,
+            "title": "Quem é Harrison Wells?",
+            "aired": "2015-04-21",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Who Is Harrison Wells?"
+          },
+          {
+            "n": 20,
+            "title": "A Armadilha",
+            "aired": "2015-04-28",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Trap"
+          },
+          {
+            "n": 21,
+            "title": "Surge Grodd",
+            "aired": "2015-05-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Grodd Lives"
+          },
+          {
+            "n": 22,
+            "title": "Acerto de Contas",
+            "aired": "2015-05-12",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rogue Air"
+          },
+          {
+            "n": 23,
+            "title": "Rápido o Bastante",
+            "aired": "2015-05-19",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Fast Enough"
+          }
+        ]
+      },
+      {
+        "id": "temporada-2",
+        "title": "Temporada 2",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Homem Que Salvou Central City",
+            "aired": "2015-10-06",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Man Who Saved Central City"
+          },
+          {
+            "n": 2,
+            "title": "Flash de Dois Mundos",
+            "aired": "2015-10-13",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Flash of Two Worlds"
+          },
+          {
+            "n": 3,
+            "title": "A Família de Trapaceiros",
+            "aired": "2015-10-20",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Family of Rogues"
+          },
+          {
+            "n": 4,
+            "title": "A Fúria do Nuclear",
+            "aired": "2015-10-27",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Fury of Firestorm"
+          },
+          {
+            "n": 5,
+            "title": "A Escuridão e a Luz",
+            "aired": "2015-11-03",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Darkness and the Light"
+          },
+          {
+            "n": 6,
+            "title": "Acionando Zoom",
+            "aired": "2015-11-10",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Enter Zoom"
+          },
+          {
+            "n": 7,
+            "title": "Guerra do Gorila",
+            "aired": "2015-11-17",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Gorilla Warfare"
+          },
+          {
+            "n": 8,
+            "title": "Lendas de Hoje",
+            "aired": "2015-12-01",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Legends of Today"
+          },
+          {
+            "n": 9,
+            "title": "Correndo Para Ficar Parado",
+            "aired": "2015-12-08",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Running to Stand Still"
+          },
+          {
+            "n": 10,
+            "title": "Energia Potencial",
+            "aired": "2016-01-19",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Potential Energy"
+          },
+          {
+            "n": 11,
+            "title": "O Flash Reverso Retorna",
+            "aired": "2016-01-26",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Reverse-Flash Returns"
+          },
+          {
+            "n": 12,
+            "title": "Pista Rápida",
+            "aired": "2016-02-02",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Fast Lane"
+          },
+          {
+            "n": 13,
+            "title": "Bem-Vindos à Terra-2",
+            "aired": "2016-02-09",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Welcome to Earth-2"
+          },
+          {
+            "n": 14,
+            "title": "Fuga da Terra-2",
+            "aired": "2016-02-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Escape from Earth-2"
+          },
+          {
+            "n": 15,
+            "title": "Tubarão-Rei",
+            "aired": "2016-02-23",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "King Shark"
+          },
+          {
+            "n": 16,
+            "title": "Trajetória",
+            "aired": "2016-03-22",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Trajectory"
+          },
+          {
+            "n": 17,
+            "title": "Flash Back",
+            "aired": "2016-03-29",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Flash Back"
+          },
+          {
+            "n": 18,
+            "title": "Contra Zoom",
+            "aired": "2016-04-19",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Versus Zoom"
+          },
+          {
+            "n": 19,
+            "title": "De Volta ao Normal",
+            "aired": "2016-04-26",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Back to Normal"
+          },
+          {
+            "n": 20,
+            "title": "Ruptura",
+            "aired": "2016-05-03",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rupture"
+          },
+          {
+            "n": 21,
+            "title": "O Dinossauro Fujão",
+            "aired": "2016-05-10",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Runaway Dinosaur"
+          },
+          {
+            "n": 22,
+            "title": "Invencível",
+            "aired": "2016-05-17",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Invincible"
+          },
+          {
+            "n": 23,
+            "title": "A Corrida de Sua Vida",
+            "aired": "2016-05-24",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Race of His Life"
+          }
+        ]
+      },
+      {
+        "id": "temporada-3",
+        "title": "Temporada 3",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Ponto de Ignição",
+            "aired": "2016-10-04",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Flashpoint"
+          },
+          {
+            "n": 2,
+            "title": "Paradoxo",
+            "aired": "2016-10-11",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Paradox"
+          },
+          {
+            "n": 3,
+            "title": "Magenta",
+            "aired": "2016-10-18",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Magenta"
+          },
+          {
+            "n": 4,
+            "title": "Novos Trapaceiros",
+            "aired": "2016-10-25",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The New Rogues"
+          },
+          {
+            "n": 5,
+            "title": "Monstro",
+            "aired": "2016-11-01",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Monster"
+          },
+          {
+            "n": 6,
+            "title": "Sombra",
+            "aired": "2016-11-15",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Shade"
+          },
+          {
+            "n": 7,
+            "title": "Nevasca",
+            "aired": "2016-11-22",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Killer Frost"
+          },
+          {
+            "n": 8,
+            "title": "Invasão!",
+            "aired": "2016-11-29",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Invasion!"
+          },
+          {
+            "n": 9,
+            "title": "O Presente",
+            "aired": "2016-12-06",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Present"
+          },
+          {
+            "n": 10,
+            "title": "Problemas Emprestados do Futuro",
+            "aired": "2017-01-24",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Borrowing Problems from the Future"
+          },
+          {
+            "n": 11,
+            "title": "Morto ou Vivo",
+            "aired": "2017-01-31",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Dead or Alive"
+          },
+          {
+            "n": 12,
+            "title": "Intocável",
+            "aired": "2017-02-07",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Untouchable"
+          },
+          {
+            "n": 13,
+            "title": "Ataque na Cidade Gorilla",
+            "aired": "2017-02-21",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Attack on Gorilla City"
+          },
+          {
+            "n": 14,
+            "title": "Ataque em Central City",
+            "aired": "2017-02-28",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Attack on Central City"
+          },
+          {
+            "n": 15,
+            "title": "A Fúria de Savitar",
+            "aired": "2017-03-07",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Wrath of Savitar"
+          },
+          {
+            "n": 16,
+            "title": "Entrando na Força de Aceleração",
+            "aired": "2017-03-14",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Into the Speed Force"
+          },
+          {
+            "n": 17,
+            "title": "Dueto",
+            "aired": "2017-03-21",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Duet"
+          },
+          {
+            "n": 18,
+            "title": "Abra Kadabra",
+            "aired": "2017-03-28",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Abra Kadabra"
+          },
+          {
+            "n": 19,
+            "title": "O Único e Eterno Flash",
+            "aired": "2017-04-25",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Once and Future Flash"
+          },
+          {
+            "n": 20,
+            "title": "Eu Sei Quem Você é",
+            "aired": "2017-05-02",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "I Know Who You Are"
+          },
+          {
+            "n": 21,
+            "title": "Causa e Efeito",
+            "aired": "2017-05-09",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Cause and Effect"
+          },
+          {
+            "n": 22,
+            "title": "Rua Infantino",
+            "aired": "2017-05-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Infantino Street"
+          },
+          {
+            "n": 23,
+            "title": "Linha de Chegada",
+            "aired": "2017-05-23",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Finish Line"
+          }
+        ]
+      },
+      {
+        "id": "temporada-4",
+        "title": "Temporada 4",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Flash Renasce",
+            "aired": "2017-10-10",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Flash Reborn"
+          },
+          {
+            "n": 2,
+            "title": "Sinais Confusos",
+            "aired": "2017-10-17",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mixed Signals"
+          },
+          {
+            "n": 3,
+            "title": "Que a Sorte Seja uma Mulher",
+            "aired": "2017-10-24",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Luck Be a Lady"
+          },
+          {
+            "n": 4,
+            "title": "Longa Jornada Noite Adentro",
+            "aired": "2017-10-31",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Elongated Journey Into Night"
+          },
+          {
+            "n": 5,
+            "title": "A Noite das Garotas",
+            "aired": "2017-11-07",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Girls Night Out"
+          },
+          {
+            "n": 6,
+            "title": "Quando Harry Conheceu Harry",
+            "aired": "2017-11-14",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "When Harry Met Harry…"
+          },
+          {
+            "n": 7,
+            "title": "Logo Existo",
+            "aired": "2017-11-21",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Therefore I Am"
+          },
+          {
+            "n": 8,
+            "title": "Crise na Terra-X - Parte 3",
+            "aired": "2017-11-28",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Crisis on Earth-X, Part 3"
+          },
+          {
+            "n": 9,
+            "title": "Não Corra",
+            "aired": "2017-12-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Don't Run"
+          },
+          {
+            "n": 10,
+            "title": "O Julgamento do Flash",
+            "aired": "2018-01-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Trial of the Flash"
+          },
+          {
+            "n": 11,
+            "title": "Surge o Cavaleiro Elástico",
+            "aired": "2018-01-23",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Elongated Knight Rises"
+          },
+          {
+            "n": 12,
+            "title": "Querida, Encolhi o Time Flash",
+            "aired": "2018-01-30",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Honey, I Shrunk Team Flash"
+          },
+          {
+            "n": 13,
+            "title": "Verdadeiras Cores",
+            "aired": "2018-02-06",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "True Colors"
+          },
+          {
+            "n": 14,
+            "title": "Sujeita 9",
+            "aired": "2018-02-27",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Subject 9"
+          },
+          {
+            "n": 15,
+            "title": "Entre no Tempo do Flash",
+            "aired": "2018-03-06",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Enter Flashtime"
+          },
+          {
+            "n": 16,
+            "title": "Corre Iris, Corre",
+            "aired": "2018-03-13",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Run, Iris, Run"
+          },
+          {
+            "n": 17,
+            "title": "Nula e Irritada",
+            "aired": "2018-04-10",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Null and Annoyed"
+          },
+          {
+            "n": 18,
+            "title": "Se Perder",
+            "aired": "2018-04-17",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Lose Yourself"
+          },
+          {
+            "n": 19,
+            "title": "Criminosa em Fúria",
+            "aired": "2018-04-24",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Fury Rogue"
+          },
+          {
+            "n": 20,
+            "title": "Portanto, Ela é",
+            "aired": "2018-05-01",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Therefore She Is"
+          },
+          {
+            "n": 21,
+            "title": "Harry e os Harrisons",
+            "aired": "2018-05-08",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Harry and the Harrisons"
+          },
+          {
+            "n": 22,
+            "title": "Pensa Rápido",
+            "aired": "2018-05-15",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Think Fast"
+          },
+          {
+            "n": 23,
+            "title": "Nós Somos o Flash",
+            "aired": "2018-05-22",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "We Are the Flash"
+          }
+        ]
+      },
+      {
+        "id": "temporada-5",
+        "title": "Temporada 5",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Nora",
+            "aired": "2018-10-09",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Nora"
+          },
+          {
+            "n": 2,
+            "title": "Bloqueado",
+            "aired": "2018-10-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Blocked"
+          },
+          {
+            "n": 3,
+            "title": "A Morte do Vibro",
+            "aired": "2018-10-23",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Death of Vibe"
+          },
+          {
+            "n": 4,
+            "title": "Notícias de Última Hora",
+            "aired": "2018-10-30",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "News Flash"
+          },
+          {
+            "n": 5,
+            "title": "Todo Embonecado",
+            "aired": "2018-11-13",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "All Doll'd Up"
+          },
+          {
+            "n": 6,
+            "title": "A Chegada da Geada",
+            "aired": "2018-11-20",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Icicle Cometh"
+          },
+          {
+            "n": 7,
+            "title": "Sejamos Gratos",
+            "aired": "2018-11-27",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "O Come, All Ye Thankful"
+          },
+          {
+            "n": 8,
+            "title": "O Passado é Um Prólogo",
+            "aired": "2018-12-04",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "What's Past Is Prologue"
+          },
+          {
+            "n": 9,
+            "title": "Outros Mundos (I)",
+            "aired": "2018-12-09",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Elseworlds, Part 1"
+          },
+          {
+            "n": 10,
+            "title": "Flash & Furiosos",
+            "aired": "2019-01-15",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Flash & The Furious"
+          },
+          {
+            "n": 11,
+            "title": "Vendo em Vermelho",
+            "aired": "2019-01-22",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Seeing Red"
+          },
+          {
+            "n": 12,
+            "title": "Memorabilia",
+            "aired": "2019-01-29",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Memorabilia"
+          },
+          {
+            "n": 13,
+            "title": "Áureo",
+            "aired": "2019-02-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Goldfaced"
+          },
+          {
+            "n": 14,
+            "title": "Causa e XS",
+            "aired": "2019-02-12",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Cause and XS"
+          },
+          {
+            "n": 15,
+            "title": "Tubarão-Rei vs. Gorila Grodd",
+            "aired": "2019-03-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "King Shark vs. Gorilla Grodd"
+          },
+          {
+            "n": 16,
+            "title": "A Falha é uma Órfã",
+            "aired": "2019-03-12",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Failure Is an Orphan"
+          },
+          {
+            "n": 17,
+            "title": "Bomba Relógio",
+            "aired": "2019-03-19",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Time Bomb"
+          },
+          {
+            "n": 18,
+            "title": "Godspeed",
+            "aired": "2019-04-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Godspeed"
+          },
+          {
+            "n": 19,
+            "title": "Bando da Neve",
+            "aired": "2019-04-23",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Snow Pack"
+          },
+          {
+            "n": 20,
+            "title": "As Vilãs",
+            "aired": "2019-04-30",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Gone Rogue"
+          },
+          {
+            "n": 21,
+            "title": "A Garota Com o Raio Vermelho",
+            "aired": "2019-05-07",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Girl with the Red Lightning"
+          },
+          {
+            "n": 22,
+            "title": "Legado",
+            "aired": "2019-05-14",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Legacy"
+          }
+        ]
+      },
+      {
+        "id": "temporada-6",
+        "title": "Temporada 6",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Salto no Vazio",
+            "aired": "2019-10-08",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Into the Void"
+          },
+          {
+            "n": 2,
+            "title": "O Clarão de um Relâmpago",
+            "aired": "2019-10-15",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Flash of the Lightning"
+          },
+          {
+            "n": 3,
+            "title": "Um Morto Que Corre",
+            "aired": "2019-10-22",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Dead Man Running"
+          },
+          {
+            "n": 4,
+            "title": "O Sangue Vai Correr",
+            "aired": "2019-10-29",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "There Will Be Blood"
+          },
+          {
+            "n": 5,
+            "title": "Beijo Beijo Brecha Brecha",
+            "aired": "2019-11-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Kiss Kiss Breach Breach"
+          },
+          {
+            "n": 6,
+            "title": "Licença para Alongar",
+            "aired": "2019-11-19",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "License to Elongate"
+          },
+          {
+            "n": 7,
+            "title": "A Última Tentação de Barry Allen, Parte: 1",
+            "aired": "2019-11-26",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Last Temptation of Barry Allen, Part 1"
+          },
+          {
+            "n": 8,
+            "title": "A Última Tentação de Barry Allen, Parte: 2",
+            "aired": "2019-12-03",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Last Temptation of Barry Allen, Part 2"
+          },
+          {
+            "n": 9,
+            "title": "Crise nas Infinitas Terras - Parte 3",
+            "aired": "2019-12-10",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Crisis on Infinite Earths: Part Three"
+          },
+          {
+            "n": 10,
+            "title": "Maratona",
+            "aired": "2020-02-04",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Marathon"
+          },
+          {
+            "n": 11,
+            "title": "O Amor é um Campo de Batalha",
+            "aired": "2020-02-11",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Love Is a Battlefield"
+          },
+          {
+            "n": 12,
+            "title": "A Garota Chamada Sue",
+            "aired": "2020-02-18",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Girl Named Sue"
+          },
+          {
+            "n": 13,
+            "title": "Grodd Me Aceitou Como Amigo",
+            "aired": "2020-02-25",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Grodd Friended Me"
+          },
+          {
+            "n": 14,
+            "title": "A Morte da Força de Aceleração",
+            "aired": "2020-03-10",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Death of the Speed Force"
+          },
+          {
+            "n": 15,
+            "title": "O Exorcismo de Nash Wells",
+            "aired": "2020-03-17",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Exorcism of Nash Wells"
+          },
+          {
+            "n": 16,
+            "title": "Até Logo e Boa Noite",
+            "aired": "2020-04-21",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "So Long and Goodnight"
+          },
+          {
+            "n": 17,
+            "title": "Libertação",
+            "aired": "2020-04-28",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Liberation"
+          },
+          {
+            "n": 18,
+            "title": "Pague o Flautista",
+            "aired": "2020-05-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Pay the Piper"
+          },
+          {
+            "n": 19,
+            "title": "O Sucesso é Garantido",
+            "aired": "2020-05-12",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Success Is Assured"
+          }
+        ]
+      },
+      {
+        "id": "temporada-7",
+        "title": "Temporada 7",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Tudo Está Bem Quando Termina em Wells",
+            "aired": "2021-03-02",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "All's Well That Ends Wells"
+          },
+          {
+            "n": 2,
+            "title": "A Velocidade do Pensamento",
+            "aired": "2021-03-09",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Speed of Thought"
+          },
+          {
+            "n": 3,
+            "title": "Mãe",
+            "aired": "2021-03-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mother"
+          },
+          {
+            "n": 4,
+            "title": "Central City Forte",
+            "aired": "2021-03-23",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Central City Strong"
+          },
+          {
+            "n": 5,
+            "title": "Tenham Medo de Mim",
+            "aired": "2021-03-30",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Fear Me"
+          },
+          {
+            "n": 6,
+            "title": "Aquele com os Anos Noventa",
+            "aired": "2021-04-06",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The One with the Nineties"
+          },
+          {
+            "n": 7,
+            "title": "Dores em Crescimento",
+            "aired": "2021-04-13",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Growing Pains"
+          },
+          {
+            "n": 8,
+            "title": "O Povo vs. Nevasca",
+            "aired": "2021-05-04",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The People v. Killer Frost"
+          },
+          {
+            "n": 9,
+            "title": "Wells Atemporal",
+            "aired": "2021-05-11",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Timeless"
+          },
+          {
+            "n": 10,
+            "title": "Assuntos de Família, Parte 1",
+            "aired": "2021-05-18",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Family Matters, Part 1"
+          },
+          {
+            "n": 11,
+            "title": "Assuntos de Família, Parte 2",
+            "aired": "2021-05-25",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Family Matters, Part 2"
+          },
+          {
+            "n": 12,
+            "title": "Adeus Vibrações",
+            "aired": "2021-06-08",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Good-Bye Vibrations"
+          },
+          {
+            "n": 13,
+            "title": "Mascarada",
+            "aired": "2021-06-15",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Masquerade"
+          },
+          {
+            "n": 14,
+            "title": "Raio de Luz",
+            "aired": "2021-06-22",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rayo de Luz"
+          },
+          {
+            "n": 15,
+            "title": "Inimigos nos Portões",
+            "aired": "2021-06-29",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Enemy at the Gates"
+          },
+          {
+            "n": 16,
+            "title": "P.O.W.",
+            "aired": "2021-07-06",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "P.O.W."
+          },
+          {
+            "n": 17,
+            "title": "O Coração da Questão, Parte 1",
+            "aired": "2021-07-13",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Heart of the Matter, Part 1"
+          },
+          {
+            "n": 18,
+            "title": "O Coração da Questão, Parte 2",
+            "aired": "2021-07-20",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Heart of the Matter, Part 2"
+          }
+        ]
+      },
+      {
+        "id": "temporada-8",
+        "title": "Temporada 8",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Armagedom, Parte 1",
+            "aired": "2021-11-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Armageddon, Part 1"
+          },
+          {
+            "n": 2,
+            "title": "Armagedom, Parte 2",
+            "aired": "2021-11-23",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Armageddon, Part 2"
+          },
+          {
+            "n": 3,
+            "title": "Armagedom, Parte 3",
+            "aired": "2021-11-30",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Armageddon, Part 3"
+          },
+          {
+            "n": 4,
+            "title": "Armagedom, Parte 4",
+            "aired": "2021-12-07",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Armageddon, Part 4"
+          },
+          {
+            "n": 5,
+            "title": "Armagedom, Parte 5",
+            "aired": "2021-12-14",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Armageddon, Part 5"
+          },
+          {
+            "n": 6,
+            "title": "Transtorno Excessivo Impulsivo",
+            "aired": "2022-03-09",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Impulsive Excessive Disorder"
+          },
+          {
+            "n": 7,
+            "title": "Confinamento",
+            "aired": "2022-03-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Lockdown"
+          },
+          {
+            "n": 8,
+            "title": "O Fogo da Próxima Vez",
+            "aired": "2022-03-23",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Fire Next Time"
+          },
+          {
+            "n": 9,
+            "title": "Fantasmas",
+            "aired": "2022-03-30",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Phantoms"
+          },
+          {
+            "n": 10,
+            "title": "Irresponsável",
+            "aired": "2022-04-06",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Reckless"
+          },
+          {
+            "n": 11,
+            "title": "Ressurreição",
+            "aired": "2022-04-13",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Resurrection"
+          },
+          {
+            "n": 12,
+            "title": "A Morte Ressurge",
+            "aired": "2022-04-27",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Death Rises"
+          },
+          {
+            "n": 13,
+            "title": "A Morte Cai",
+            "aired": "2022-05-04",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Death Falls"
+          },
+          {
+            "n": 14,
+            "title": "Funeral Para Um Amigo",
+            "aired": "2022-05-11",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Funeral for a Friend"
+          },
+          {
+            "n": 15,
+            "title": "Dentro da Força Imóvel",
+            "aired": "2022-05-18",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Into the Still Force"
+          },
+          {
+            "n": 16,
+            "title": "O Curioso Caso de Bartholomew Allen",
+            "aired": "2022-05-25",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Curious Case of Bartholomew Allen"
+          },
+          {
+            "n": 17,
+            "title": "Mantenha as Escuras",
+            "aired": "2022-06-08",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Keep It Dark"
+          },
+          {
+            "n": 18,
+            "title": "O Homem da Gravata Amarela",
+            "aired": "2022-06-15",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Man in the Yellow Tie"
+          },
+          {
+            "n": 19,
+            "title": "Negativo, Parte 1",
+            "aired": "2022-06-22",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Negative, Part One"
+          },
+          {
+            "n": 20,
+            "title": "Negativo, Parte 2",
+            "aired": "2022-06-29",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Negative, Part Two"
+          }
+        ]
+      },
+      {
+        "id": "temporada-9",
+        "title": "Temporada 9",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Quarta-feira, sempre",
+            "aired": "2023-02-08",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wednesday Ever After"
+          },
+          {
+            "n": 2,
+            "title": "Não ouça mal algum",
+            "aired": "2023-02-15",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Hear No Evil"
+          },
+          {
+            "n": 3,
+            "title": "Vilões da Guerra",
+            "aired": "2023-02-22",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rogues of War"
+          },
+          {
+            "n": 4,
+            "title": "Máscara da Morte Vermelha - Parte 1",
+            "aired": "2023-03-01",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Mask of the Red Death, Part One"
+          },
+          {
+            "n": 5,
+            "title": "Máscara da Morte Vermelha - Parte 2",
+            "aired": "2023-03-08",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Mask of the Red Death, Part Two"
+          },
+          {
+            "n": 6,
+            "title": "Os bons, os maus e os sortudos",
+            "aired": "2023-03-15",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Good, the Bad, and the Lucky"
+          },
+          {
+            "n": 7,
+            "title": "Os sonhos mais loucos",
+            "aired": "2023-03-29",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wildest Dreams"
+          },
+          {
+            "n": 8,
+            "title": "Parceiros no crime",
+            "aired": "2023-04-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Partners in Time"
+          },
+          {
+            "n": 9,
+            "title": "A festa é minha, e eu morro se eu quiser",
+            "aired": "2023-04-26",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "It's My Party and I'll Die If I Want To"
+          },
+          {
+            "n": 10,
+            "title": "Um novo mundo - Parte 1",
+            "aired": "2023-05-03",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A New World, Part 1: Reunions"
+          },
+          {
+            "n": 11,
+            "title": "Um novo mundo - Parte 2",
+            "aired": "2023-05-10",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A New World, Part 2: The Blues"
+          },
+          {
+            "n": 12,
+            "title": "Um novo mundo - Parte 3",
+            "aired": "2023-05-17",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A New World, Part 3: Changes"
+          },
+          {
+            "n": 13,
+            "title": "Um novo mundo - Parte 4",
+            "aired": "2023-05-24",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A New World, Part 4: Finale"
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 184,
+    "totalSpecials": 0
+  }
+]

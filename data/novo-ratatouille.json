@@ -1,0 +1,78 @@
+[
+  {
+    "id": "ratatouille",
+    "title": "Ratatouille",
+    "titleOriginal": "Ratatouille",
+    "type": "filme",
+    "year": 2007,
+    "studio": "Pixar · Walt Disney Studios",
+    "creator": "Brad Bird",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Remy é um rato parisiense com olfato excepcional e o sonho de cozinhar como um grande chef, mesmo vivendo de restos com a família. Após se separar dos seus, ele chega ao restaurante Gusteau's e faz amizade com Linguini, um ajudante atrapalhado que não sabe cozinhar. Escondidos na cozinha, os dois formam uma parceria improvável para provar que talento não depende de onde você nasceu.",
+    "art": "blood",
+    "accent": "#c0392b",
+    "cover": "assets/covers/ratatouille.jpg",
+    "cast": [
+      {
+        "name": "Remy",
+        "va": "Patton Oswalt"
+      },
+      {
+        "name": "Alfredo Linguini",
+        "va": "Lou Romano"
+      },
+      {
+        "name": "Skinner",
+        "va": "Ian Holm"
+      },
+      {
+        "name": "Django",
+        "va": "Brian Dennehy"
+      },
+      {
+        "name": "Emile",
+        "va": "Peter Sohn"
+      },
+      {
+        "name": "Anton Ego",
+        "va": "Peter O'Toole"
+      },
+      {
+        "name": "Auguste Gusteau",
+        "va": "Brad Garrett"
+      },
+      {
+        "name": "Colette Tatou",
+        "va": "Janeane Garofalo"
+      },
+      {
+        "name": "Horst",
+        "va": "Will Arnett"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Ratatouille",
+            "titleOriginal": "Ratatouille",
+            "aired": "2007-06-29",
+            "watched": true,
+            "duration": 111
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0,
+    "runtime": 111
+  }
+]

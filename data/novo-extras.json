@@ -1,0 +1,227 @@
+[
+  {
+    "id": "gigante-de-aco",
+    "title": "Gigante de Aço",
+    "titleOriginal": "Real Steel",
+    "type": "filme",
+    "year": 2011,
+    "studio": "DreamWorks · Walt Disney Studios",
+    "creator": "Shawn Levy",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Charlie Kenton é um ex-boxeador que sobrevive com robôs de luta em um futuro onde máquinas substituíram os humanos no ringue. Endividado e sem rumo, ele é forçado a passar o verão com Max, o filho de onze anos que quase não conhece. Juntos, encontram um robô de treino descartado e passam a apostar todas as fichas em uma temporada improvável.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/gigante-de-aco.jpg",
+    "cast": [
+      {
+        "name": "Charlie Kenton",
+        "va": "Hugh Jackman"
+      },
+      {
+        "name": "Max Kenton",
+        "va": "Dakota Goyo"
+      },
+      {
+        "name": "Bailey Tallet",
+        "va": "Evangeline Lilly"
+      },
+      {
+        "name": "Finn",
+        "va": "Anthony Mackie"
+      },
+      {
+        "name": "Ricky",
+        "va": "Kevin Durand"
+      },
+      {
+        "name": "Tia Debra",
+        "va": "Hope Davis"
+      },
+      {
+        "name": "Marvin",
+        "va": "James Rebhorn"
+      },
+      {
+        "name": "Tak Mashido",
+        "va": "Karl Yune"
+      },
+      {
+        "name": "Farina",
+        "va": "Olga Fonda"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Gigante de Aço",
+            "titleOriginal": "Real Steel",
+            "aired": "2011-10-07",
+            "watched": true,
+            "duration": 127
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "motoqueiro-fantasma",
+    "title": "Motoqueiro Fantasma",
+    "titleOriginal": "Ghost Rider",
+    "type": "filme",
+    "year": 2007,
+    "studio": "Columbia Pictures",
+    "creator": "Mark Steven Johnson",
+    "genres": [
+      "Ação",
+      "Fantasia",
+      "Terror"
+    ],
+    "synopsis": "Johnny Blaze é um dublê de motocicleta que vende a alma para salvar o pai e passa anos fugindo do próprio destino. Ao reencontrar Roxanne, ele descobre que o pacto o transformou no Motoqueiro Fantasma, um caçador de demônios com a cabeça em chamas. Agora precisa controlar a maldição antes que ela consuma o que restou de sua vida.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/motoqueiro-fantasma.jpg",
+    "cast": [
+      {
+        "name": "Johnny Blaze / Ghost Rider",
+        "va": "Nicolas Cage"
+      },
+      {
+        "name": "Roxanne Simpson",
+        "va": "Eva Mendes"
+      },
+      {
+        "name": "Carter Slade / Phantom Rider",
+        "va": "Sam Elliott"
+      },
+      {
+        "name": "Blackheart",
+        "va": "Wes Bentley"
+      },
+      {
+        "name": "Mefistófeles",
+        "va": "Peter Fonda"
+      },
+      {
+        "name": "Johnny Blaze (jovem)",
+        "va": "Matt Long"
+      },
+      {
+        "name": "Barton Blaze",
+        "va": "Brett Cullen"
+      },
+      {
+        "name": "Roxanne Simpson (jovem)",
+        "va": "Raquel Alessi"
+      },
+      {
+        "name": "Mack",
+        "va": "Donal Logue"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Motoqueiro Fantasma",
+            "titleOriginal": "Ghost Rider",
+            "aired": "2007-02-16",
+            "watched": true,
+            "duration": 110
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  },
+  {
+    "id": "motoqueiro-fantasma-espirito-de-vinganca",
+    "title": "Motoqueiro Fantasma: Espírito de Vingança",
+    "titleOriginal": "Ghost Rider: Spirit of Vengeance",
+    "type": "filme",
+    "year": 2011,
+    "studio": "Columbia Pictures",
+    "creator": "Mark Neveldine · Brian Taylor",
+    "genres": [
+      "Ação",
+      "Fantasia",
+      "Terror"
+    ],
+    "synopsis": "Johnny Blaze vive escondido na Europa para manter o Motoqueiro Fantasma sob controle. Quando um culto tenta entregar um menino ao demônio Roarke, ele é convencido a usar a maldição mais uma vez. A missão o leva a enfrentar inimigos que querem o poder da criança e a chance de se livrar do espírito de uma vez.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/motoqueiro-fantasma-espirito-de-vinganca.jpg",
+    "cast": [
+      {
+        "name": "Johnny Blaze / Ghost Rider",
+        "va": "Nicolas Cage"
+      },
+      {
+        "name": "Danny",
+        "va": "Fergus Riordan"
+      },
+      {
+        "name": "Nadya",
+        "va": "Violante Placido"
+      },
+      {
+        "name": "Roarke",
+        "va": "Ciarán Hinds"
+      },
+      {
+        "name": "Ray Carrigan / Blackout",
+        "va": "Johnny Whitworth"
+      },
+      {
+        "name": "Moreau",
+        "va": "Idris Elba"
+      },
+      {
+        "name": "Grannik",
+        "va": "Spencer Wilding"
+      },
+      {
+        "name": "Methodius",
+        "va": "Christopher Lambert"
+      },
+      {
+        "name": "Terrokov",
+        "va": "Jacek Koman"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Motoqueiro Fantasma: Espírito de Vingança",
+            "titleOriginal": "Ghost Rider: Spirit of Vengeance",
+            "aired": "2011-12-10",
+            "watched": true,
+            "duration": 95
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1,
+    "totalSpecials": 0
+  }
+]

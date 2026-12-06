@@ -36,19 +36,19 @@ Números, estúdios, gêneros e anos do que já entrou no arquivo.
 
 | Item | Valor |
 | --- | --- |
-| Títulos | 2 (1 anime, 1 série) |
-| Episódios | 116 (112 lançados + 4 em breve) |
-| Temporadas | 9 |
-| Personagens | 24 |
-| Tempo de tela | 54 h 13 min |
-| Assistidos | 1 |
-| Estúdios | WIT Studio · MAPPA, Showtime · Paramount+ |
-| Gêneros | Ação, Crime, Drama, Fantasia sombria, Mistério, Suspense |
-| Anos | 2013–2026 |
+| Títulos | 145 (138 filmes, 6 séries, 1 anime) |
+| Episódios | 736 (734 + 2 especiais; 4 em breve) |
+| Temporadas | 173 |
+| Personagens | 1.383 |
+| Tempo de tela | 693 h 5 min |
+| Assistidos | 143 |
+| Estúdios | 38 |
+| Gêneros | 16 |
+| Anos | 1966–2026 |
 
 ## Sobre o arquivo
 
-O arquivo reúne 2 títulos (1 anime, 1 série), 116 episódios e 9 temporadas, com progresso salvo no navegador.
+O arquivo reúne 145 títulos (138 filmes, 6 séries e 1 anime), 736 episódios (734 + 2 especiais) e 173 temporadas, com progresso salvo no navegador.
 
 Os dados ficam em `data/animes.json`. O progresso e os títulos adicionados ficam neste navegador. O código do site fica no [repositório RamonMods](https://github.com/RamonMods/RamonMods).
 

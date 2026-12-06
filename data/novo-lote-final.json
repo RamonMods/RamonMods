@@ -1,0 +1,5158 @@
+[
+  {
+    "id": "frozen-uma-aventura-congelante",
+    "title": "Frozen: Uma Aventura Congelante",
+    "titleOriginal": "Frozen",
+    "type": "filme",
+    "year": 2013,
+    "runtime": 102,
+    "studio": "Walt Disney Animation Studios",
+    "creator": "Chris Buck e Jennifer Lee",
+    "genres": [
+      "Animação",
+      "Família",
+      "Fantasia",
+      "Música"
+    ],
+    "synopsis": "Após ser acusada de amaldiçoar o reino com um inverno eterno, a princesa Elsa foge para as montanhas. Anna e o montanhês Kristoff partem para encontrá-la e trazer o verão de volta.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/frozen-uma-aventura-congelante.jpg",
+    "cast": [
+      {
+        "name": "Elsa",
+        "va": "Idina Menzel"
+      },
+      {
+        "name": "Anna",
+        "va": "Kristen Bell"
+      },
+      {
+        "name": "Kristoff",
+        "va": "Jonathan Groff"
+      },
+      {
+        "name": "Olaf",
+        "va": "Josh Gad"
+      },
+      {
+        "name": "Hans",
+        "va": "Santino Fontana"
+      },
+      {
+        "name": "Duque de Weselton",
+        "va": "Alan Tudyk"
+      },
+      {
+        "name": "Pabbie",
+        "va": "Ciarán Hinds"
+      },
+      {
+        "name": "Sven",
+        "va": "Frank Welker"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Frozen: Uma Aventura Congelante",
+            "titleOriginal": "Frozen",
+            "aired": "2013-11-27",
+            "watched": true,
+            "duration": 102
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "frozen-2",
+    "title": "Frozen 2",
+    "titleOriginal": "Frozen II",
+    "type": "filme",
+    "year": 2019,
+    "runtime": 103,
+    "studio": "Walt Disney Animation Studios",
+    "creator": "Chris Buck e Jennifer Lee",
+    "genres": [
+      "Animação",
+      "Família",
+      "Fantasia",
+      "Música"
+    ],
+    "synopsis": "Elsa ouve uma voz misteriosa que a chama para o norte e descobre a origem dos poderes da família real. Anna, Kristoff, Olaf e Sven a acompanham em uma jornada pela floresta encantada.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/frozen-2.jpg",
+    "cast": [
+      {
+        "name": "Elsa",
+        "va": "Idina Menzel"
+      },
+      {
+        "name": "Anna",
+        "va": "Kristen Bell"
+      },
+      {
+        "name": "Kristoff",
+        "va": "Jonathan Groff"
+      },
+      {
+        "name": "Olaf",
+        "va": "Josh Gad"
+      },
+      {
+        "name": "Rainha Iduna",
+        "va": "Evan Rachel Wood"
+      },
+      {
+        "name": "Tenente Destin Mattias",
+        "va": "Sterling K. Brown"
+      },
+      {
+        "name": "Yelana",
+        "va": "Martha Plimpton"
+      },
+      {
+        "name": "Ryder",
+        "va": "Jason Ritter"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Frozen 2",
+            "titleOriginal": "Frozen II",
+            "aired": "2019-11-22",
+            "watched": true,
+            "duration": 103
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "zootopia-essa-cidade-e-o-bicho",
+    "title": "Zootopia: Essa Cidade é o Bicho",
+    "titleOriginal": "Zootopia",
+    "type": "filme",
+    "year": 2016,
+    "runtime": 108,
+    "studio": "Walt Disney Animation Studios",
+    "creator": "Byron Howard e Rich Moore",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "A coelha policial Judy Hopps chega a Zootopia decidida a provar seu valor. Ao lado do golpista Nick Wilde, ela investiga o misterioso desaparecimento de animais da cidade.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/zootopia-essa-cidade-e-o-bicho.jpg",
+    "cast": [
+      {
+        "name": "Judy Hopps",
+        "va": "Ginnifer Goodwin"
+      },
+      {
+        "name": "Nick Wilde",
+        "va": "Jason Bateman"
+      },
+      {
+        "name": "Chefe Bogo",
+        "va": "Idris Elba"
+      },
+      {
+        "name": "Bellwether",
+        "va": "Jenny Slate"
+      },
+      {
+        "name": "Clawhauser",
+        "va": "Nate Torrence"
+      },
+      {
+        "name": "Yax",
+        "va": "Tommy Chong"
+      },
+      {
+        "name": "Prefeito Lionheart",
+        "va": "J.K. Simmons"
+      },
+      {
+        "name": "Gazelle",
+        "va": "Shakira"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Zootopia: Essa Cidade é o Bicho",
+            "titleOriginal": "Zootopia",
+            "aired": "2016-03-04",
+            "watched": true,
+            "duration": 108
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "zootopia-2",
+    "title": "Zootopia 2",
+    "titleOriginal": "Zootopia 2",
+    "type": "filme",
+    "year": 2025,
+    "runtime": 108,
+    "studio": "Walt Disney Animation Studios",
+    "creator": "Jared Bush e Byron Howard",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Judy e Nick voltam à ativa para desvendar um caso que abala Zootopia. A dupla precisa lidar com novas espécies, velhos truques e uma conspiração que ameaça a cidade.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/zootopia-2.jpg",
+    "cast": [
+      {
+        "name": "Judy Hopps",
+        "va": "Ginnifer Goodwin"
+      },
+      {
+        "name": "Nick Wilde",
+        "va": "Jason Bateman"
+      },
+      {
+        "name": "Gary",
+        "va": "Ke Huy Quan"
+      },
+      {
+        "name": "Nibbles",
+        "va": "Fortune Feimster"
+      },
+      {
+        "name": "Chefe Bogo",
+        "va": "Idris Elba"
+      },
+      {
+        "name": "Gazelle",
+        "va": "Shakira"
+      },
+      {
+        "name": "Pawbert",
+        "va": "James Marsden"
+      },
+      {
+        "name": "Zebro",
+        "va": "Daniel Kim"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Zootopia 2",
+            "titleOriginal": "Zootopia 2",
+            "aired": "2025-11-26",
+            "watched": true,
+            "duration": 108
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "up-altas-aventuras",
+    "title": "Up: Altas Aventuras",
+    "titleOriginal": "Up",
+    "type": "filme",
+    "year": 2009,
+    "runtime": 96,
+    "studio": "Pixar · Walt Disney Studios",
+    "creator": "Pete Docter e Bob Peterson",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "O viúvo Carl Fredricksen amarra milhares de balões à própria casa e parte para a América do Sul. Sem querer, ele leva o escoteiro Russel e vive a aventura que sempre sonhou.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/up-altas-aventuras.jpg",
+    "cast": [
+      {
+        "name": "Carl Fredricksen",
+        "va": "Edward Asner"
+      },
+      {
+        "name": "Russell",
+        "va": "Jordan Nagai"
+      },
+      {
+        "name": "Charles Muntz",
+        "va": "Christopher Plummer"
+      },
+      {
+        "name": "Dug",
+        "va": "Bob Peterson"
+      },
+      {
+        "name": "Kevin",
+        "va": "Pete Docter"
+      },
+      {
+        "name": "Beta",
+        "va": "Delroy Lindo"
+      },
+      {
+        "name": "Gamma",
+        "va": "Jerome Ranft"
+      },
+      {
+        "name": "Tom",
+        "va": "John Ratzenberger"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Up: Altas Aventuras",
+            "titleOriginal": "Up",
+            "aired": "2009-05-29",
+            "watched": true,
+            "duration": 96
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "o-encontro-de-carl",
+    "title": "O Encontro de Carl",
+    "titleOriginal": "Carl's Date",
+    "type": "filme",
+    "year": 2023,
+    "runtime": 8,
+    "studio": "Pixar · Walt Disney Studios",
+    "creator": "Bob Peterson",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Dug tenta convencer Carl a voltar a se abrir para novas amizades. O curta acompanha o velho explorador em um encontro inesperado.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/o-encontro-de-carl.jpg",
+    "cast": [
+      {
+        "name": "Carl Fredricksen",
+        "va": "Ed Asner"
+      },
+      {
+        "name": "Dug",
+        "va": "Bob Peterson"
+      },
+      {
+        "name": "Russel",
+        "va": "Jordan Nagai"
+      },
+      {
+        "name": "Beta",
+        "va": "Delroy Lindo"
+      },
+      {
+        "name": "Gamma",
+        "va": "Jerome Ranft"
+      },
+      {
+        "name": "Gamma",
+        "va": "Jerome Ranft"
+      },
+      {
+        "name": "Tom",
+        "va": "John Ratzenberger"
+      },
+      {
+        "name": "Kevin",
+        "va": "Pete Docter"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Encontro de Carl",
+            "titleOriginal": "Carl's Date",
+            "aired": "2023-06-16",
+            "watched": true,
+            "duration": 8
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "o-rei-leao",
+    "title": "O Rei Leão",
+    "titleOriginal": "The Lion King",
+    "type": "filme",
+    "year": 1994,
+    "runtime": 88,
+    "studio": "Walt Disney Animation Studios",
+    "creator": "Roger Allers e Rob Minkoff",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Família",
+      "Música"
+    ],
+    "synopsis": "O filhote Simba é herdeiro do trono das Terras do Reino, mas a inveja do tio Scar o afasta de casa. Anos depois, ele precisa enfrentar o passado para retomar seu lugar.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/o-rei-leao.jpg",
+    "cast": [
+      {
+        "name": "Simba",
+        "va": "Matthew Broderick"
+      },
+      {
+        "name": "Mufasa",
+        "va": "James Earl Jones"
+      },
+      {
+        "name": "Scar",
+        "va": "Jeremy Irons"
+      },
+      {
+        "name": "Timão",
+        "va": "Nathan Lane"
+      },
+      {
+        "name": "Pumba",
+        "va": "Ernie Sabella"
+      },
+      {
+        "name": "Nala",
+        "va": "Moira Kelly"
+      },
+      {
+        "name": "Zazu",
+        "va": "Rowan Atkinson"
+      },
+      {
+        "name": "Rafiki",
+        "va": "Robert Guillaume"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Rei Leão",
+            "titleOriginal": "The Lion King",
+            "aired": "1994-06-15",
+            "watched": true,
+            "duration": 88
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "o-rei-leao-2-o-reino-de-simba",
+    "title": "O Rei Leão 2: O Reino de Simba",
+    "titleOriginal": "The Lion King II: Simba's Pride",
+    "type": "filme",
+    "year": 1998,
+    "runtime": 81,
+    "studio": "DisneyToon Studios",
+    "creator": "Darrell Rooney",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Família",
+      "Música"
+    ],
+    "synopsis": "Kiara, filha de Simba e Nala, conhece Kovu, herdeiro do grupo liderado por Zira. A amizade entre os dois pode unir os leões ou reacender a antiga rivalidade.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/o-rei-leao-2-o-reino-de-simba.jpg",
+    "cast": [
+      {
+        "name": "Kiara",
+        "va": "Neve Campbell"
+      },
+      {
+        "name": "Kovu",
+        "va": "Jason Marsden"
+      },
+      {
+        "name": "Simba",
+        "va": "Matthew Broderick"
+      },
+      {
+        "name": "Nala",
+        "va": "Moira Kelly"
+      },
+      {
+        "name": "Zira",
+        "va": "Suzanne Pleshette"
+      },
+      {
+        "name": "Vitani",
+        "va": "Jennifer Lien"
+      },
+      {
+        "name": "Rafiki",
+        "va": "Robert Guillaume"
+      },
+      {
+        "name": "Timão",
+        "va": "Nathan Lane"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Rei Leão 2: O Reino de Simba",
+            "titleOriginal": "The Lion King II: Simba's Pride",
+            "aired": "1998-10-27",
+            "watched": true,
+            "duration": 81
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "o-rei-leao-1-meio",
+    "title": "O Rei Leão 1½",
+    "titleOriginal": "The Lion King 1½",
+    "type": "filme",
+    "year": 2004,
+    "runtime": 77,
+    "studio": "DisneyToon Studios",
+    "creator": "Bradley Raymond",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Família",
+      "Comédia"
+    ],
+    "synopsis": "Timão conta a própria versão da história de O Rei Leão. Ele e Pumba aparecem por trás das cenas mais famosas do filme original.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/o-rei-leao-1-meio.jpg",
+    "cast": [
+      {
+        "name": "Timão",
+        "va": "Nathan Lane"
+      },
+      {
+        "name": "Pumba",
+        "va": "Ernie Sabella"
+      },
+      {
+        "name": "Simba",
+        "va": "Matthew Broderick"
+      },
+      {
+        "name": "Mufasa",
+        "va": "James Earl Jones"
+      },
+      {
+        "name": "Scar",
+        "va": "Jeremy Irons"
+      },
+      {
+        "name": "Rafiki",
+        "va": "Robert Guillaume"
+      },
+      {
+        "name": "Nala",
+        "va": "Moira Kelly"
+      },
+      {
+        "name": "Mãe do Timão",
+        "va": "Julie Kavner"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Rei Leão 1½",
+            "titleOriginal": "The Lion King 1½",
+            "aired": "2004-02-10",
+            "watched": true,
+            "duration": 77
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "o-rei-leao-2019",
+    "title": "O Rei Leão",
+    "titleOriginal": "The Lion King",
+    "type": "filme",
+    "year": 2019,
+    "runtime": 118,
+    "studio": "Walt Disney Pictures",
+    "creator": "Jon Favreau",
+    "genres": [
+      "Aventura",
+      "Família",
+      "Drama"
+    ],
+    "synopsis": "Uma nova versão fotorrealista da história de Simba. O filhote precisa superar a perda do pai e assumir o lugar que lhe pertence nas Terras do Reino.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/o-rei-leao-2019.jpg",
+    "cast": [
+      {
+        "name": "Simba",
+        "va": "Donald Glover"
+      },
+      {
+        "name": "Nala",
+        "va": "Beyoncé"
+      },
+      {
+        "name": "Scar",
+        "va": "Chiwetel Ejiofor"
+      },
+      {
+        "name": "Timão",
+        "va": "Billy Eichner"
+      },
+      {
+        "name": "Pumba",
+        "va": "Seth Rogen"
+      },
+      {
+        "name": "Mufasa",
+        "va": "James Earl Jones"
+      },
+      {
+        "name": "Zazu",
+        "va": "John Oliver"
+      },
+      {
+        "name": "Rafiki",
+        "va": "John Kani"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Rei Leão",
+            "titleOriginal": "The Lion King",
+            "aired": "2019-07-19",
+            "watched": true,
+            "duration": 118
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "mufasa-o-rei-leao",
+    "title": "Mufasa: O Rei Leão",
+    "titleOriginal": "Mufasa: The Lion King",
+    "type": "filme",
+    "year": 2024,
+    "runtime": 118,
+    "studio": "Walt Disney Pictures",
+    "creator": "Barry Jenkins",
+    "genres": [
+      "Aventura",
+      "Família",
+      "Drama",
+      "Música"
+    ],
+    "synopsis": "Rafiki conta a Kiara a história de Mufasa, de filhote perdido a rei. A jornada mostra como ele conheceu Taka e enfrentou os perigos que moldaram seu caráter.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/mufasa-o-rei-leao.jpg",
+    "cast": [
+      {
+        "name": "Mufasa",
+        "va": "Aaron Pierre"
+      },
+      {
+        "name": "Taka",
+        "va": "Kelvin Harrison Jr."
+      },
+      {
+        "name": "Sarabi",
+        "va": "Tiffany Boone"
+      },
+      {
+        "name": "Rafiki",
+        "va": "John Kani"
+      },
+      {
+        "name": "Timão",
+        "va": "Billy Eichner"
+      },
+      {
+        "name": "Pumba",
+        "va": "Seth Rogen"
+      },
+      {
+        "name": "Kiara",
+        "va": "Blue Ivy Carter"
+      },
+      {
+        "name": "Zazu",
+        "va": "Preston Nyman"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Mufasa: O Rei Leão",
+            "titleOriginal": "Mufasa: The Lion King",
+            "aired": "2024-12-20",
+            "watched": true,
+            "duration": 118
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "batman-o-filme-1966",
+    "title": "Batman: O Filme",
+    "titleOriginal": "Batman: The Movie",
+    "type": "filme",
+    "year": 1966,
+    "runtime": 105,
+    "studio": "20th Century Fox",
+    "creator": "Leslie H. Martinson",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Comédia"
+    ],
+    "synopsis": "Batman e Robin enfrentam a união dos maiores vilões de Gotham. O Coringa, o Pinguim, o Charada e a Mulher-Gato planejam dominar o mundo.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/batman-o-filme-1966.jpg",
+    "cast": [
+      {
+        "name": "Batman",
+        "va": "Adam West"
+      },
+      {
+        "name": "Robin",
+        "va": "Burt Ward"
+      },
+      {
+        "name": "Coringa",
+        "va": "Cesar Romero"
+      },
+      {
+        "name": "Pinguim",
+        "va": "Burgess Meredith"
+      },
+      {
+        "name": "Charada",
+        "va": "Frank Gorshin"
+      },
+      {
+        "name": "Mulher-Gato",
+        "va": "Lee Meriwether"
+      },
+      {
+        "name": "Alfred",
+        "va": "Alan Napier"
+      },
+      {
+        "name": "Comissário Gordon",
+        "va": "Neil Hamilton"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Batman: O Filme",
+            "titleOriginal": "Batman: The Movie",
+            "aired": "1966-07-30",
+            "watched": true,
+            "duration": 105
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "batman-1989",
+    "title": "Batman",
+    "titleOriginal": "Batman",
+    "type": "filme",
+    "year": 1989,
+    "runtime": 126,
+    "studio": "Warner Bros.",
+    "creator": "Tim Burton",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Crime"
+    ],
+    "synopsis": "Gotham vive sob o medo do Coringa, enquanto o misterioso Batman surge para enfrentá-lo. Bruce Wayne se aproxima da jornalista Vicki Vale em meio ao caos.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/batman-1989.jpg",
+    "cast": [
+      {
+        "name": "Batman",
+        "va": "Michael Keaton"
+      },
+      {
+        "name": "Coringa",
+        "va": "Jack Nicholson"
+      },
+      {
+        "name": "Vicki Vale",
+        "va": "Kim Basinger"
+      },
+      {
+        "name": "Alfred",
+        "va": "Michael Gough"
+      },
+      {
+        "name": "Comissário Gordon",
+        "va": "Pat Hingle"
+      },
+      {
+        "name": "Harvey Dent",
+        "va": "Billy Dee Williams"
+      },
+      {
+        "name": "Bob",
+        "va": "Tracey Walter"
+      },
+      {
+        "name": "Alicia",
+        "va": "Jerry Hall"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Batman",
+            "titleOriginal": "Batman",
+            "aired": "1989-06-23",
+            "watched": true,
+            "duration": 126
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "batman-o-retorno",
+    "title": "Batman: O Retorno",
+    "titleOriginal": "Batman Returns",
+    "type": "filme",
+    "year": 1992,
+    "runtime": 126,
+    "studio": "Warner Bros.",
+    "creator": "Tim Burton",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Crime"
+    ],
+    "synopsis": "O Pinguim e a Mulher-Gato entram em cena em Gotham. Batman precisa deter o plano dos vilões enquanto Max Shreck manipula a cidade.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/batman-o-retorno.jpg",
+    "cast": [
+      {
+        "name": "Batman",
+        "va": "Michael Keaton"
+      },
+      {
+        "name": "Mulher-Gato",
+        "va": "Michelle Pfeiffer"
+      },
+      {
+        "name": "Pinguim",
+        "va": "Danny DeVito"
+      },
+      {
+        "name": "Max Shreck",
+        "va": "Christopher Walken"
+      },
+      {
+        "name": "Alfred",
+        "va": "Michael Gough"
+      },
+      {
+        "name": "Comissário Gordon",
+        "va": "Pat Hingle"
+      },
+      {
+        "name": "Selina Kyle",
+        "va": "Michelle Pfeiffer"
+      },
+      {
+        "name": "Chip",
+        "va": "Paul Reubens"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Batman: O Retorno",
+            "titleOriginal": "Batman Returns",
+            "aired": "1992-06-19",
+            "watched": true,
+            "duration": 126
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "batman-eternamente",
+    "title": "Batman Eternamente",
+    "titleOriginal": "Batman Forever",
+    "type": "filme",
+    "year": 1995,
+    "runtime": 121,
+    "studio": "Warner Bros.",
+    "creator": "Joel Schumacher",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Crime"
+    ],
+    "synopsis": "Batman enfrenta o Duas-Caras e o Charada, que descobriram o segredo de Bruce Wayne. Dick Grayson entra em cena e se torna seu parceiro.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/batman-eternamente.jpg",
+    "cast": [
+      {
+        "name": "Batman",
+        "va": "Val Kilmer"
+      },
+      {
+        "name": "Robin",
+        "va": "Chris O'Donnell"
+      },
+      {
+        "name": "Duas-Caras",
+        "va": "Tommy Lee Jones"
+      },
+      {
+        "name": "Charada",
+        "va": "Jim Carrey"
+      },
+      {
+        "name": "Dra. Chase Meridian",
+        "va": "Nicole Kidman"
+      },
+      {
+        "name": "Alfred",
+        "va": "Michael Gough"
+      },
+      {
+        "name": "Comissário Gordon",
+        "va": "Pat Hingle"
+      },
+      {
+        "name": "Sugar",
+        "va": "Drew Barrymore"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Batman Eternamente",
+            "titleOriginal": "Batman Forever",
+            "aired": "1995-06-16",
+            "watched": true,
+            "duration": 121
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "batman-e-robin",
+    "title": "Batman & Robin",
+    "titleOriginal": "Batman & Robin",
+    "type": "filme",
+    "year": 1997,
+    "runtime": 125,
+    "studio": "Warner Bros.",
+    "creator": "Joel Schumacher",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Crime"
+    ],
+    "synopsis": "Batman e Robin precisam deter o Sr. Frio e a Hera Venenosa. A dupla ainda conta com a chegada de Batgirl para salvar Gotham.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/batman-e-robin.jpg",
+    "cast": [
+      {
+        "name": "Batman",
+        "va": "George Clooney"
+      },
+      {
+        "name": "Robin",
+        "va": "Chris O'Donnell"
+      },
+      {
+        "name": "Batgirl",
+        "va": "Alicia Silverstone"
+      },
+      {
+        "name": "Sr. Frio",
+        "va": "Arnold Schwarzenegger"
+      },
+      {
+        "name": "Hera Venenosa",
+        "va": "Uma Thurman"
+      },
+      {
+        "name": "Alfred",
+        "va": "Michael Gough"
+      },
+      {
+        "name": "Comissário Gordon",
+        "va": "Pat Hingle"
+      },
+      {
+        "name": "Bane",
+        "va": "Jeep Swenson"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Batman & Robin",
+            "titleOriginal": "Batman & Robin",
+            "aired": "1997-06-20",
+            "watched": true,
+            "duration": 125
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "batman-begins",
+    "title": "Batman Begins",
+    "titleOriginal": "Batman Begins",
+    "type": "filme",
+    "year": 2005,
+    "runtime": 140,
+    "studio": "Warner Bros.",
+    "creator": "Christopher Nolan",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Crime"
+    ],
+    "synopsis": "Após anos de treinamento e perda, Bruce Wayne volta a Gotham decidido a combater o crime. Ele assume a identidade de Batman e enfrenta a Liga das Sombras.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/batman-begins.jpg",
+    "cast": [
+      {
+        "name": "Batman",
+        "va": "Christian Bale"
+      },
+      {
+        "name": "Ra's al Ghul",
+        "va": "Liam Neeson"
+      },
+      {
+        "name": "Scarecrow",
+        "va": "Cillian Murphy"
+      },
+      {
+        "name": "Alfred",
+        "va": "Michael Caine"
+      },
+      {
+        "name": "Lucius Fox",
+        "va": "Morgan Freeman"
+      },
+      {
+        "name": "Rachel Dawes",
+        "va": "Katie Holmes"
+      },
+      {
+        "name": "Jim Gordon",
+        "va": "Gary Oldman"
+      },
+      {
+        "name": "Carmine Falcone",
+        "va": "Tom Wilkinson"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Batman Begins",
+            "titleOriginal": "Batman Begins",
+            "aired": "2005-06-15",
+            "watched": true,
+            "duration": 140
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "o-cavaleiro-das-trevas",
+    "title": "O Cavaleiro das Trevas",
+    "titleOriginal": "The Dark Knight",
+    "type": "filme",
+    "year": 2008,
+    "runtime": 152,
+    "studio": "Warner Bros.",
+    "creator": "Christopher Nolan",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Crime"
+    ],
+    "synopsis": "Batman enfrenta o Coringa, um criminoso que quer espalhar o caos em Gotham. A linha entre herói e vilão fica cada vez mais tênue.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/o-cavaleiro-das-trevas.jpg",
+    "cast": [
+      {
+        "name": "Batman",
+        "va": "Christian Bale"
+      },
+      {
+        "name": "Coringa",
+        "va": "Heath Ledger"
+      },
+      {
+        "name": "Harvey Dent",
+        "va": "Aaron Eckhart"
+      },
+      {
+        "name": "Alfred",
+        "va": "Michael Caine"
+      },
+      {
+        "name": "Lucius Fox",
+        "va": "Morgan Freeman"
+      },
+      {
+        "name": "Jim Gordon",
+        "va": "Gary Oldman"
+      },
+      {
+        "name": "Rachel Dawes",
+        "va": "Maggie Gyllenhaal"
+      },
+      {
+        "name": "Scarecrow",
+        "va": "Cillian Murphy"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Cavaleiro das Trevas",
+            "titleOriginal": "The Dark Knight",
+            "aired": "2008-07-18",
+            "watched": true,
+            "duration": 152
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "o-cavaleiro-das-trevas-ressurge",
+    "title": "O Cavaleiro das Trevas Ressurge",
+    "titleOriginal": "The Dark Knight Rises",
+    "type": "filme",
+    "year": 2012,
+    "runtime": 165,
+    "studio": "Warner Bros.",
+    "creator": "Christopher Nolan",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Crime"
+    ],
+    "synopsis": "Oito anos após os eventos do filme anterior, Batman volta a ativa para enfrentar Bane. O vilão ameaça destruir Gotham e expor a verdade sobre Harvey Dent.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/o-cavaleiro-das-trevas-ressurge.jpg",
+    "cast": [
+      {
+        "name": "Batman",
+        "va": "Christian Bale"
+      },
+      {
+        "name": "Bane",
+        "va": "Tom Hardy"
+      },
+      {
+        "name": "Selina Kyle",
+        "va": "Anne Hathaway"
+      },
+      {
+        "name": "Alfred",
+        "va": "Michael Caine"
+      },
+      {
+        "name": "Lucius Fox",
+        "va": "Morgan Freeman"
+      },
+      {
+        "name": "Jim Gordon",
+        "va": "Gary Oldman"
+      },
+      {
+        "name": "John Blake",
+        "va": "Joseph Gordon-Levitt"
+      },
+      {
+        "name": "Miranda Tate",
+        "va": "Marion Cotillard"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Cavaleiro das Trevas Ressurge",
+            "titleOriginal": "The Dark Knight Rises",
+            "aired": "2012-07-20",
+            "watched": true,
+            "duration": 165
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "batman-vs-superman-a-origem-da-justica",
+    "title": "Batman vs Superman: A Origem da Justiça",
+    "titleOriginal": "Batman v Superman: Dawn of Justice",
+    "type": "filme",
+    "year": 2016,
+    "runtime": 151,
+    "studio": "Warner Bros. · DC Films",
+    "creator": "Zack Snyder",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "synopsis": "Após a destruição causada em Metrópolis, Bruce Wayne desconfia do poder de Superman. A rivalidade entre os dois heróis abre espaço para uma ameaça maior.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/batman-vs-superman-a-origem-da-justica.jpg",
+    "cast": [
+      {
+        "name": "Batman",
+        "va": "Ben Affleck"
+      },
+      {
+        "name": "Superman",
+        "va": "Henry Cavill"
+      },
+      {
+        "name": "Lois Lane",
+        "va": "Amy Adams"
+      },
+      {
+        "name": "Lex Luthor",
+        "va": "Jesse Eisenberg"
+      },
+      {
+        "name": "Mulher Maravilha",
+        "va": "Gal Gadot"
+      },
+      {
+        "name": "Alfred",
+        "va": "Jeremy Irons"
+      },
+      {
+        "name": "Perry White",
+        "va": "Laurence Fishburne"
+      },
+      {
+        "name": "Senadora Finch",
+        "va": "Holly Hunter"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Batman vs Superman: A Origem da Justiça",
+            "titleOriginal": "Batman v Superman: Dawn of Justice",
+            "aired": "2016-03-25",
+            "watched": true,
+            "duration": 151
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "the-batman",
+    "title": "Batman",
+    "titleOriginal": "The Batman",
+    "type": "filme",
+    "year": 2022,
+    "runtime": 176,
+    "studio": "Warner Bros. · DC Films",
+    "creator": "Matt Reeves",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Crime",
+      "Mistério"
+    ],
+    "synopsis": "No segundo ano como Batman, Bruce Wayne investiga uma série de assassinatos cometidos pelo Charada. A busca revela corrupção que atravessa gerações em Gotham.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/the-batman.jpg",
+    "cast": [
+      {
+        "name": "Batman",
+        "va": "Robert Pattinson"
+      },
+      {
+        "name": "Selina Kyle",
+        "va": "Zoë Kravitz"
+      },
+      {
+        "name": "Charada",
+        "va": "Paul Dano"
+      },
+      {
+        "name": "Pinguim",
+        "va": "Colin Farrell"
+      },
+      {
+        "name": "Jim Gordon",
+        "va": "Jeffrey Wright"
+      },
+      {
+        "name": "Alfred",
+        "va": "Andy Serkis"
+      },
+      {
+        "name": "Carmine Falcone",
+        "va": "John Turturro"
+      },
+      {
+        "name": "Bella Reál",
+        "va": "Peter Sarsgaard"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Batman",
+            "titleOriginal": "The Batman",
+            "aired": "2022-03-04",
+            "watched": true,
+            "duration": 176
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "coringa",
+    "title": "Coringa",
+    "titleOriginal": "Joker",
+    "type": "filme",
+    "year": 2019,
+    "runtime": 122,
+    "studio": "Warner Bros. · DC Films",
+    "creator": "Todd Phillips",
+    "genres": [
+      "Drama",
+      "Crime",
+      "Suspense"
+    ],
+    "synopsis": "Arthur Fleck é um comediante fracassado que vive à margem da sociedade. A violência e o abandono o levam a se transformar no Coringa.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/coringa.jpg",
+    "cast": [
+      {
+        "name": "Arthur Fleck",
+        "va": "Joaquin Phoenix"
+      },
+      {
+        "name": "Murray Franklin",
+        "va": "Robert De Niro"
+      },
+      {
+        "name": "Sophie Dumond",
+        "va": "Zazie Beetz"
+      },
+      {
+        "name": "Penny Fleck",
+        "va": "Frances Conroy"
+      },
+      {
+        "name": "Detetive Garrity",
+        "va": "Bill Camp"
+      },
+      {
+        "name": "Detetive Burke",
+        "va": "Shea Whigham"
+      },
+      {
+        "name": "Randall",
+        "va": "Glenn Fleshler"
+      },
+      {
+        "name": "Gary",
+        "va": "Leigh Gill"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Coringa",
+            "titleOriginal": "Joker",
+            "aired": "2019-10-04",
+            "watched": true,
+            "duration": 122
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "esquadrao-suicida",
+    "title": "Esquadrão Suicida",
+    "titleOriginal": "Suicide Squad",
+    "type": "filme",
+    "year": 2016,
+    "runtime": 123,
+    "studio": "Warner Bros. · DC Films",
+    "creator": "David Ayer",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Crime"
+    ],
+    "synopsis": "Uma equipe de criminosos é recrutada pelo governo para uma missão perigosa. Em troca, eles ganham redução de pena — se sobreviverem.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/esquadrao-suicida.jpg",
+    "cast": [
+      {
+        "name": "Arlequina",
+        "va": "Margot Robbie"
+      },
+      {
+        "name": "Deadshot",
+        "va": "Will Smith"
+      },
+      {
+        "name": "Pistoleiro",
+        "va": "Will Smith"
+      },
+      {
+        "name": "Amanda Waller",
+        "va": "Viola Davis"
+      },
+      {
+        "name": "Rick Flag",
+        "va": "Joel Kinnaman"
+      },
+      {
+        "name": "Capitão Boomerang",
+        "va": "Jai Courtney"
+      },
+      {
+        "name": "Croc",
+        "va": "Adewale Akinnuoye-Agbaje"
+      },
+      {
+        "name": "Encantadora",
+        "va": "Cara Delevingne"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Esquadrão Suicida",
+            "titleOriginal": "Suicide Squad",
+            "aired": "2016-08-05",
+            "watched": true,
+            "duration": 123
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "o-esquadrao-suicida",
+    "title": "O Esquadrão Suicida",
+    "titleOriginal": "The Suicide Squad",
+    "type": "filme",
+    "year": 2021,
+    "runtime": 132,
+    "studio": "Warner Bros. · DC Films · HBO Max",
+    "creator": "James Gunn",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Comédia"
+    ],
+    "synopsis": "Amanda Waller envia uma nova equipe de vilões à ilha de Corto Maltese. A missão secreta coloca o grupo diante de escolhas impossíveis.",
+    "art": "blood",
+    "accent": "#3a3a3a",
+    "cover": "assets/covers/o-esquadrao-suicida.jpg",
+    "cast": [
+      {
+        "name": "Arlequina",
+        "va": "Margot Robbie"
+      },
+      {
+        "name": "Bloodsport",
+        "va": "Idris Elba"
+      },
+      {
+        "name": "Pacificador",
+        "va": "John Cena"
+      },
+      {
+        "name": "Rick Flag",
+        "va": "Joel Kinnaman"
+      },
+      {
+        "name": "Amanda Waller",
+        "va": "Viola Davis"
+      },
+      {
+        "name": "Rei Tubarão",
+        "va": "Sylvester Stallone"
+      },
+      {
+        "name": "Polka-Dot Man",
+        "va": "David Dastmalchian"
+      },
+      {
+        "name": "Ratto",
+        "va": "Daniela Melchior"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Esquadrão Suicida",
+            "titleOriginal": "The Suicide Squad",
+            "aired": "2021-08-05",
+            "watched": true,
+            "duration": 132
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "mulher-maravilha",
+    "title": "Mulher Maravilha",
+    "titleOriginal": "Wonder Woman",
+    "type": "filme",
+    "year": 2017,
+    "runtime": 141,
+    "studio": "Warner Bros. · DC Films",
+    "creator": "Patty Jenkins",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "synopsis": "Diana, princesa das amazonas, deixa Themyscira para ajudar durante a Primeira Guerra Mundial. Ela descobre o verdadeiro custo de sua missão ao lado de Steve Trevor.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/mulher-maravilha.jpg",
+    "cast": [
+      {
+        "name": "Diana Prince",
+        "va": "Gal Gadot"
+      },
+      {
+        "name": "Steve Trevor",
+        "va": "Chris Pine"
+      },
+      {
+        "name": "Hipólita",
+        "va": "Connie Nielsen"
+      },
+      {
+        "name": "Antíope",
+        "va": "Robin Wright"
+      },
+      {
+        "name": "Ares",
+        "va": "David Thewlis"
+      },
+      {
+        "name": "Dr. Maru",
+        "va": "Elena Anaya"
+      },
+      {
+        "name": "General Ludendorff",
+        "va": "Danny Huston"
+      },
+      {
+        "name": "Etta Candy",
+        "va": "Lucy Davis"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Mulher Maravilha",
+            "titleOriginal": "Wonder Woman",
+            "aired": "2017-06-02",
+            "watched": true,
+            "duration": 141
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "mulher-maravilha-1984",
+    "title": "Mulher Maravilha 1984",
+    "titleOriginal": "Wonder Woman 1984",
+    "type": "filme",
+    "year": 2020,
+    "runtime": 151,
+    "studio": "Warner Bros. · DC Films · HBO Max",
+    "creator": "Patty Jenkins",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia"
+    ],
+    "synopsis": "Diana vive nos anos 1980 e enfrenta o empresário Maxwell Lord e a Cheetah. Um artefato mágico ameaça realizar desejos com consequências perigosas.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/mulher-maravilha-1984.jpg",
+    "cast": [
+      {
+        "name": "Diana Prince",
+        "va": "Gal Gadot"
+      },
+      {
+        "name": "Steve Trevor",
+        "va": "Chris Pine"
+      },
+      {
+        "name": "Maxwell Lord",
+        "va": "Pedro Pascal"
+      },
+      {
+        "name": "Cheetah",
+        "va": "Kristen Wiig"
+      },
+      {
+        "name": "Antíope",
+        "va": "Robin Wright"
+      },
+      {
+        "name": "Hipólita",
+        "va": "Connie Nielsen"
+      },
+      {
+        "name": "Bárbara Minerva",
+        "va": "Kristen Wiig"
+      },
+      {
+        "name": "Emir Said Bin Abydos",
+        "va": "Amr Waked"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Mulher Maravilha 1984",
+            "titleOriginal": "Wonder Woman 1984",
+            "aired": "2020-12-25",
+            "watched": true,
+            "duration": 151
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "dc-liga-dos-superpets",
+    "title": "DC Liga dos Superpets",
+    "titleOriginal": "DC League of Super-Pets",
+    "type": "filme",
+    "year": 2022,
+    "runtime": 105,
+    "studio": "Warner Bros. Animation · DC",
+    "creator": "Jared Stern",
+    "genres": [
+      "Animação",
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Krypto, o cão de Superman, precisa formar uma equipe de animais com superpoderes. Eles partem para resgatar a Liga da Justiça das mãos de Lex Luthor.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/dc-liga-dos-superpets.jpg",
+    "cast": [
+      {
+        "name": "Krypto",
+        "va": "Dwayne Johnson"
+      },
+      {
+        "name": "Ace",
+        "va": "Kevin Hart"
+      },
+      {
+        "name": "Lulu",
+        "va": "Kate McKinnon"
+      },
+      {
+        "name": "Superman",
+        "va": "John Krasinski"
+      },
+      {
+        "name": "PB",
+        "va": "Vanessa Bayer"
+      },
+      {
+        "name": "Merton",
+        "va": "Natasha Lyonne"
+      },
+      {
+        "name": "Chip",
+        "va": "Diego Luna"
+      },
+      {
+        "name": "Lex Luthor",
+        "va": "Marc Maron"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "DC Liga dos Superpets",
+            "titleOriginal": "DC League of Super-Pets",
+            "aired": "2022-07-29",
+            "watched": true,
+            "duration": 105
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "homem-aranha",
+    "title": "Homem-Aranha",
+    "titleOriginal": "Spider-Man",
+    "type": "filme",
+    "year": 2002,
+    "runtime": 121,
+    "studio": "Columbia Pictures",
+    "creator": "Sam Raimi",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Peter Parker é picado por uma aranha modificada e ganha poderes. Ele precisa conciliar a vida de estudante com a responsabilidade de ser o Homem-Aranha.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/homem-aranha.jpg",
+    "cast": [
+      {
+        "name": "Peter Parker",
+        "va": "Tobey Maguire"
+      },
+      {
+        "name": "Mary Jane",
+        "va": "Kirsten Dunst"
+      },
+      {
+        "name": "Norman Osborn",
+        "va": "Willem Dafoe"
+      },
+      {
+        "name": "Harry Osborn",
+        "va": "James Franco"
+      },
+      {
+        "name": "Tia May",
+        "va": "Rosemary Harris"
+      },
+      {
+        "name": "Ben Parker",
+        "va": "Cliff Robertson"
+      },
+      {
+        "name": "J. Jonah Jameson",
+        "va": "J.K. Simmons"
+      },
+      {
+        "name": "Flash Thompson",
+        "va": "Joe Manganiello"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Homem-Aranha",
+            "titleOriginal": "Spider-Man",
+            "aired": "2002-05-03",
+            "watched": true,
+            "duration": 121
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "homem-aranha-2",
+    "title": "Homem-Aranha 2",
+    "titleOriginal": "Spider-Man 2",
+    "type": "filme",
+    "year": 2004,
+    "runtime": 127,
+    "studio": "Columbia Pictures",
+    "creator": "Sam Raimi",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Peter luta para equilibrar estudos, trabalho e o relacionamento com Mary Jane. O Dr. Octopus surge como nova ameaça e coloca a cidade em perigo.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/homem-aranha-2.jpg",
+    "cast": [
+      {
+        "name": "Peter Parker",
+        "va": "Tobey Maguire"
+      },
+      {
+        "name": "Mary Jane",
+        "va": "Kirsten Dunst"
+      },
+      {
+        "name": "Otto Octavius",
+        "va": "Alfred Molina"
+      },
+      {
+        "name": "Harry Osborn",
+        "va": "James Franco"
+      },
+      {
+        "name": "Tia May",
+        "va": "Rosemary Harris"
+      },
+      {
+        "name": "J. Jonah Jameson",
+        "va": "J.K. Simmons"
+      },
+      {
+        "name": "Rosie Octavius",
+        "va": "Donna Murphy"
+      },
+      {
+        "name": "Aunt May",
+        "va": "Rosemary Harris"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Homem-Aranha 2",
+            "titleOriginal": "Spider-Man 2",
+            "aired": "2004-06-30",
+            "watched": true,
+            "duration": 127
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "homem-aranha-3",
+    "title": "Homem-Aranha 3",
+    "titleOriginal": "Spider-Man 3",
+    "type": "filme",
+    "year": 2007,
+    "runtime": 139,
+    "studio": "Columbia Pictures",
+    "creator": "Sam Raimi",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Peter é tomado pelo simbionte Venom e muda de personalidade. Ele enfrenta o Homem-Areia, o Duende Verde e o próprio lado sombrio.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/homem-aranha-3.jpg",
+    "cast": [
+      {
+        "name": "Peter Parker",
+        "va": "Tobey Maguire"
+      },
+      {
+        "name": "Mary Jane",
+        "va": "Kirsten Dunst"
+      },
+      {
+        "name": "Harry Osborn",
+        "va": "James Franco"
+      },
+      {
+        "name": "Flint Marko",
+        "va": "Thomas Haden Church"
+      },
+      {
+        "name": "Eddie Brock",
+        "va": "Topher Grace"
+      },
+      {
+        "name": "Gwen Stacy",
+        "va": "Bryce Dallas Howard"
+      },
+      {
+        "name": "Tia May",
+        "va": "Rosemary Harris"
+      },
+      {
+        "name": "J. Jonah Jameson",
+        "va": "J.K. Simmons"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Homem-Aranha 3",
+            "titleOriginal": "Spider-Man 3",
+            "aired": "2007-05-04",
+            "watched": true,
+            "duration": 139
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "o-espetacular-homem-aranha",
+    "title": "O Espetacular Homem-Aranha",
+    "titleOriginal": "The Amazing Spider-Man",
+    "type": "filme",
+    "year": 2012,
+    "runtime": 136,
+    "studio": "Columbia Pictures",
+    "creator": "Marc Webb",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Peter Parker investiga a verdade sobre o desaparecimento dos pais. Ao mesmo tempo, precisa deter o Lagarto, que quer transformar a cidade.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/o-espetacular-homem-aranha.jpg",
+    "cast": [
+      {
+        "name": "Peter Parker",
+        "va": "Andrew Garfield"
+      },
+      {
+        "name": "Gwen Stacy",
+        "va": "Emma Stone"
+      },
+      {
+        "name": "Dr. Curt Connors",
+        "va": "Rhys Ifans"
+      },
+      {
+        "name": "Tia May",
+        "va": "Sally Field"
+      },
+      {
+        "name": "Tio Ben",
+        "va": "Martin Sheen"
+      },
+      {
+        "name": "Capitão Stacy",
+        "va": "Denis Leary"
+      },
+      {
+        "name": "Flash Thompson",
+        "va": "Chris Zylka"
+      },
+      {
+        "name": "Dr. Ratha",
+        "va": "Irrfan Khan"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Espetacular Homem-Aranha",
+            "titleOriginal": "The Amazing Spider-Man",
+            "aired": "2012-07-03",
+            "watched": true,
+            "duration": 136
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "o-espetacular-homem-aranha-2",
+    "title": "O Espetacular Homem-Aranha 2: A Ameaça de Electro",
+    "titleOriginal": "The Amazing Spider-Man 2",
+    "type": "filme",
+    "year": 2014,
+    "runtime": 142,
+    "studio": "Columbia Pictures",
+    "creator": "Marc Webb",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Peter enfrenta Electro e o Duende Verde enquanto tenta manter a promessa feita a Gwen. O passado dos Parker volta à tona.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/o-espetacular-homem-aranha-2.jpg",
+    "cast": [
+      {
+        "name": "Peter Parker",
+        "va": "Andrew Garfield"
+      },
+      {
+        "name": "Gwen Stacy",
+        "va": "Emma Stone"
+      },
+      {
+        "name": "Electro",
+        "va": "Jamie Foxx"
+      },
+      {
+        "name": "Harry Osborn",
+        "va": "Dane DeHaan"
+      },
+      {
+        "name": "Tia May",
+        "va": "Sally Field"
+      },
+      {
+        "name": "Norman Osborn",
+        "va": "Chris Cooper"
+      },
+      {
+        "name": "Aleksei Sytsevich",
+        "va": "Paul Giamatti"
+      },
+      {
+        "name": "Felicia Hardy",
+        "va": "Felicity Jones"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Espetacular Homem-Aranha 2: A Ameaça de Electro",
+            "titleOriginal": "The Amazing Spider-Man 2",
+            "aired": "2014-05-02",
+            "watched": true,
+            "duration": 142
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "homem-aranha-de-volta-ao-lar",
+    "title": "Homem-Aranha: De Volta ao Lar",
+    "titleOriginal": "Spider-Man: Homecoming",
+    "type": "filme",
+    "year": 2017,
+    "runtime": 133,
+    "studio": "Columbia Pictures · Marvel Studios",
+    "creator": "Jon Watts",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Peter tenta provar seu valor aos Vingadores depois de lutar em Berlim. Ele descobre o Abutre e decide agir por conta própria.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/homem-aranha-de-volta-ao-lar.jpg",
+    "cast": [
+      {
+        "name": "Peter Parker",
+        "va": "Tom Holland"
+      },
+      {
+        "name": "Abutre",
+        "va": "Michael Keaton"
+      },
+      {
+        "name": "Tony Stark",
+        "va": "Robert Downey Jr."
+      },
+      {
+        "name": "Ned",
+        "va": "Jacob Batalon"
+      },
+      {
+        "name": "MJ",
+        "va": "Zendaya"
+      },
+      {
+        "name": "Tia May",
+        "va": "Marisa Tomei"
+      },
+      {
+        "name": "Happy Hogan",
+        "va": "Jon Favreau"
+      },
+      {
+        "name": "Liz",
+        "va": "Laura Harrier"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Homem-Aranha: De Volta ao Lar",
+            "titleOriginal": "Spider-Man: Homecoming",
+            "aired": "2017-07-07",
+            "watched": true,
+            "duration": 133
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "homem-aranha-longe-de-casa",
+    "title": "Homem-Aranha: Longe de Casa",
+    "titleOriginal": "Spider-Man: Far From Home",
+    "type": "filme",
+    "year": 2019,
+    "runtime": 129,
+    "studio": "Columbia Pictures · Marvel Studios",
+    "creator": "Jon Watts",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Peter viaja à Europa em uma excursão escolar e é recrutado por Nick Fury. Mysterio surge como aliado, mas suas intenções não são o que parecem.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/homem-aranha-longe-de-casa.jpg",
+    "cast": [
+      {
+        "name": "Peter Parker",
+        "va": "Tom Holland"
+      },
+      {
+        "name": "Mysterio",
+        "va": "Jake Gyllenhaal"
+      },
+      {
+        "name": "MJ",
+        "va": "Zendaya"
+      },
+      {
+        "name": "Nick Fury",
+        "va": "Samuel L. Jackson"
+      },
+      {
+        "name": "Ned",
+        "va": "Jacob Batalon"
+      },
+      {
+        "name": "Happy Hogan",
+        "va": "Jon Favreau"
+      },
+      {
+        "name": "Tia May",
+        "va": "Marisa Tomei"
+      },
+      {
+        "name": "Maria Hill",
+        "va": "Cobie Smulders"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Homem-Aranha: Longe de Casa",
+            "titleOriginal": "Spider-Man: Far From Home",
+            "aired": "2019-07-02",
+            "watched": true,
+            "duration": 129
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "homem-aranha-sem-volta-para-casa",
+    "title": "Homem-Aranha: Sem Volta Para Casa",
+    "titleOriginal": "Spider-Man: No Way Home",
+    "type": "filme",
+    "year": 2021,
+    "runtime": 148,
+    "studio": "Columbia Pictures · Marvel Studios",
+    "creator": "Jon Watts",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Depois que sua identidade é revelada, Peter pede ajuda ao Doutor Estranho. O feitiço abre o multiverso e traz vilões de outras realidades.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/homem-aranha-sem-volta-para-casa.jpg",
+    "cast": [
+      {
+        "name": "Peter Parker",
+        "va": "Tom Holland"
+      },
+      {
+        "name": "MJ",
+        "va": "Zendaya"
+      },
+      {
+        "name": "Doutor Estranho",
+        "va": "Benedict Cumberbatch"
+      },
+      {
+        "name": "Ned",
+        "va": "Jacob Batalon"
+      },
+      {
+        "name": "Abutre",
+        "va": "Michael Keaton"
+      },
+      {
+        "name": "Otto Octavius",
+        "va": "Alfred Molina"
+      },
+      {
+        "name": "Norman Osborn",
+        "va": "Willem Dafoe"
+      },
+      {
+        "name": "Max Dillon",
+        "va": "Jamie Foxx"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Homem-Aranha: Sem Volta Para Casa",
+            "titleOriginal": "Spider-Man: No Way Home",
+            "aired": "2021-12-17",
+            "watched": true,
+            "duration": 148
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "homem-aranha-no-aranhaverso",
+    "title": "Homem-Aranha no Aranhaverso",
+    "titleOriginal": "Spider-Man: Into the Spider-Verse",
+    "type": "filme",
+    "year": 2018,
+    "runtime": 117,
+    "studio": "Sony Pictures Animation",
+    "creator": "Bob Persichetti, Peter Ramsey e Rodney Rothman",
+    "genres": [
+      "Animação",
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Miles Morales ganha poderes de aranha e conhece versões alternativas do Homem-Aranha. Juntos, eles tentam salvar o multiverso.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/homem-aranha-no-aranhaverso.jpg",
+    "cast": [
+      {
+        "name": "Miles Morales",
+        "va": "Shameik Moore"
+      },
+      {
+        "name": "Gwen Stacy",
+        "va": "Hailee Steinfeld"
+      },
+      {
+        "name": "Peter B. Parker",
+        "va": "Jake Johnson"
+      },
+      {
+        "name": "May Parker",
+        "va": "Lily Tomlin"
+      },
+      {
+        "name": "Wilson Fisk",
+        "va": "Liev Schreiber"
+      },
+      {
+        "name": "Prowler",
+        "va": "Mahershala Ali"
+      },
+      {
+        "name": "Spider-Ham",
+        "va": "John Mulaney"
+      },
+      {
+        "name": "Spider-Noir",
+        "va": "Nicolas Cage"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Homem-Aranha no Aranhaverso",
+            "titleOriginal": "Spider-Man: Into the Spider-Verse",
+            "aired": "2018-12-14",
+            "watched": true,
+            "duration": 117
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "homem-aranha-atraves-do-aranhaverso",
+    "title": "Homem-Aranha: Através do Aranhaverso",
+    "titleOriginal": "Spider-Man: Across the Spider-Verse",
+    "type": "filme",
+    "year": 2023,
+    "runtime": 140,
+    "studio": "Sony Pictures Animation",
+    "creator": "Joaquim Dos Santos, Kemp Powers e Justin K. Thompson",
+    "genres": [
+      "Animação",
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Miles reencontra Gwen e viaja pelo multiverso. Ele entra em conflito com a Sociedade Aranha sobre como lidar com as ameaças.",
+    "art": "blood",
+    "accent": "#b3212b",
+    "cover": "assets/covers/homem-aranha-atraves-do-aranhaverso.jpg",
+    "cast": [
+      {
+        "name": "Miles Morales",
+        "va": "Shameik Moore"
+      },
+      {
+        "name": "Gwen Stacy",
+        "va": "Hailee Steinfeld"
+      },
+      {
+        "name": "Miguel O'Hara",
+        "va": "Oscar Isaac"
+      },
+      {
+        "name": "Peter B. Parker",
+        "va": "Jake Johnson"
+      },
+      {
+        "name": "Jessica Drew",
+        "va": "Issa Rae"
+      },
+      {
+        "name": "Hobie Brown",
+        "va": "Daniel Kaluuya"
+      },
+      {
+        "name": "Spot",
+        "va": "Jason Schwartzman"
+      },
+      {
+        "name": "Pavitr Prabhakar",
+        "va": "Karan Soni"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Homem-Aranha: Através do Aranhaverso",
+            "titleOriginal": "Spider-Man: Across the Spider-Verse",
+            "aired": "2023-06-02",
+            "watched": true,
+            "duration": 140
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "divergente",
+    "title": "Divergente",
+    "titleOriginal": "Divergent",
+    "type": "filme",
+    "year": 2014,
+    "runtime": 139,
+    "studio": "Summit Entertainment · Lionsgate",
+    "creator": "Neil Burger",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Em uma Chicago futurista, Beatrice Prior não se encaixa em uma única facção. Ela descobre ser Divergente e precisa esconder o segredo.",
+    "art": "blood",
+    "accent": "#5b5b5b",
+    "cover": "assets/covers/divergente.jpg",
+    "cast": [
+      {
+        "name": "Beatrice Prior",
+        "va": "Shailene Woodley"
+      },
+      {
+        "name": "Quatro",
+        "va": "Theo James"
+      },
+      {
+        "name": "Jeanine",
+        "va": "Kate Winslet"
+      },
+      {
+        "name": "Eric",
+        "va": "Jai Courtney"
+      },
+      {
+        "name": "Peter",
+        "va": "Miles Teller"
+      },
+      {
+        "name": "Caleb",
+        "va": "Ansel Elgort"
+      },
+      {
+        "name": "Christina",
+        "va": "Zoë Kravitz"
+      },
+      {
+        "name": "Tori",
+        "va": "Maggie Q"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Divergente",
+            "titleOriginal": "Divergent",
+            "aired": "2014-03-21",
+            "watched": true,
+            "duration": 139
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "a-serie-divergente-insurgente",
+    "title": "A Série Divergente: Insurgente",
+    "titleOriginal": "The Divergent Series: Insurgent",
+    "type": "filme",
+    "year": 2015,
+    "runtime": 119,
+    "studio": "Summit Entertainment · Lionsgate",
+    "creator": "Robert Schwentke",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Tris e Quatro fogem após a destruição da Abnegação. Eles precisam reunir aliados para deter Jeanine e descobrir o que há além da cerca.",
+    "art": "blood",
+    "accent": "#5b5b5b",
+    "cover": "assets/covers/a-serie-divergente-insurgente.jpg",
+    "cast": [
+      {
+        "name": "Beatrice Prior",
+        "va": "Shailene Woodley"
+      },
+      {
+        "name": "Quatro",
+        "va": "Theo James"
+      },
+      {
+        "name": "Jeanine",
+        "va": "Kate Winslet"
+      },
+      {
+        "name": "Peter",
+        "va": "Miles Teller"
+      },
+      {
+        "name": "Caleb",
+        "va": "Ansel Elgort"
+      },
+      {
+        "name": "Christina",
+        "va": "Zoë Kravitz"
+      },
+      {
+        "name": "Evelyn",
+        "va": "Naomi Watts"
+      },
+      {
+        "name": "Johanna",
+        "va": "Octavia Spencer"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "A Série Divergente: Insurgente",
+            "titleOriginal": "The Divergent Series: Insurgent",
+            "aired": "2015-03-20",
+            "watched": true,
+            "duration": 119
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "a-serie-divergente-convergente",
+    "title": "A Série Divergente: Convergente",
+    "titleOriginal": "The Divergent Series: Allegiant",
+    "type": "filme",
+    "year": 2016,
+    "runtime": 121,
+    "studio": "Summit Entertainment · Lionsgate",
+    "creator": "Robert Schwentke",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Tris e Quatro atravessam a cerca de Chicago. Do lado de fora, descobrem uma organização que pode mudar tudo o que sabiam sobre a sociedade.",
+    "art": "blood",
+    "accent": "#5b5b5b",
+    "cover": "assets/covers/a-serie-divergente-convergente.jpg",
+    "cast": [
+      {
+        "name": "Beatrice Prior",
+        "va": "Shailene Woodley"
+      },
+      {
+        "name": "Quatro",
+        "va": "Theo James"
+      },
+      {
+        "name": "David",
+        "va": "Jeff Daniels"
+      },
+      {
+        "name": "Caleb",
+        "va": "Ansel Elgort"
+      },
+      {
+        "name": "Christina",
+        "va": "Zoë Kravitz"
+      },
+      {
+        "name": "Peter",
+        "va": "Miles Teller"
+      },
+      {
+        "name": "Evelyn",
+        "va": "Naomi Watts"
+      },
+      {
+        "name": "Johanna",
+        "va": "Octavia Spencer"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "A Série Divergente: Convergente",
+            "titleOriginal": "The Divergent Series: Allegiant",
+            "aired": "2016-03-18",
+            "watched": true,
+            "duration": 121
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "a-serie-divergente-ascendente",
+    "title": "A Série Divergente: Ascendente",
+    "titleOriginal": "The Divergent Series: Ascendant",
+    "type": "filme",
+    "year": 2016,
+    "runtime": 120,
+    "studio": "Lionsgate Television",
+    "creator": "Lee Toland Krieger",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "O capítulo final da franquia acompanha Tris e Quatro na luta contra o sistema que controla Chicago. A produção foi lançada como telefilme após o cancelamento do projeto para os cinemas.",
+    "art": "blood",
+    "accent": "#5b5b5b",
+    "cover": "assets/covers/a-serie-divergente-ascendente.jpg",
+    "cast": [
+      {
+        "name": "Beatrice Prior",
+        "va": "Shailene Woodley"
+      },
+      {
+        "name": "Quatro",
+        "va": "Theo James"
+      },
+      {
+        "name": "David",
+        "va": "Jeff Daniels"
+      },
+      {
+        "name": "Caleb",
+        "va": "Ansel Então"
+      },
+      {
+        "name": "Christina",
+        "va": "Zoë Kravitz"
+      },
+      {
+        "name": "Peter",
+        "va": "Miles Teller"
+      },
+      {
+        "name": "Evelyn",
+        "va": "Naomi Watts"
+      },
+      {
+        "name": "Johanna",
+        "va": "Octavia Spencer"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "A Série Divergente: Ascendente",
+            "titleOriginal": "The Divergent Series: Ascendant",
+            "aired": "2016-07-24",
+            "watched": true,
+            "duration": 120
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "a-freira-2",
+    "title": "A Freira 2",
+    "titleOriginal": "The Nun II",
+    "type": "filme",
+    "year": 2023,
+    "runtime": 110,
+    "studio": "New Line Cinema · Warner Bros.",
+    "creator": "Michael Chaves",
+    "genres": [
+      "Terror",
+      "Mistério",
+      "Suspense"
+    ],
+    "synopsis": "Quatro anos após os eventos do primeiro filme, acontecem mortes misteriosas na Europa. Irmã Irene volta a enfrentar a entidade demoníaca Valak.",
+    "art": "blood",
+    "accent": "#5b2b2b",
+    "cover": "assets/covers/a-freira-2.jpg",
+    "cast": [
+      {
+        "name": "Irmã Irene",
+        "va": "Taissa Farmiga"
+      },
+      {
+        "name": "Maurice",
+        "va": "Jonas Bloquet"
+      },
+      {
+        "name": "Irmã Debra",
+        "va": "Storm Reid"
+      },
+      {
+        "name": "Kate",
+        "va": "Anna Popplewell"
+      },
+      {
+        "name": "Sr. Burke",
+        "va": "Ben Cross"
+      },
+      {
+        "name": "Irmã Monica",
+        "va": "Bonnie Aarons"
+      },
+      {
+        "name": "Valak",
+        "va": "Bonnie Aarons"
+      },
+      {
+        "name": "Cardeal",
+        "va": "David Horovitch"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "A Freira 2",
+            "titleOriginal": "The Nun II",
+            "aired": "2023-09-08",
+            "watched": false,
+            "duration": 110
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "dracula-a-ultima-viagem-de-demeter",
+    "title": "Drácula: A Última Viagem de Demeter",
+    "titleOriginal": "The Last Voyage of the Demeter",
+    "type": "filme",
+    "year": 2023,
+    "runtime": 118,
+    "studio": "Universal Pictures · Amblin Entertainment",
+    "creator": "André Øvredal",
+    "genres": [
+      "Terror",
+      "Fantasia",
+      "Suspense"
+    ],
+    "synopsis": "O navio Demeter transporta carga misteriosa da Romênia para Londres. Durante a travessia, a tripulação é caçada por uma presença sobrenatural.",
+    "art": "blood",
+    "accent": "#5b2b2b",
+    "cover": "assets/covers/dracula-a-ultima-viagem-de-demeter.jpg",
+    "cast": [
+      {
+        "name": "Capitão Elliot",
+        "va": "Liam Cunningham"
+      },
+      {
+        "name": "Clemens",
+        "va": "Corey Hawkins"
+      },
+      {
+        "name": "Anna",
+        "va": "Aisling Franciosi"
+      },
+      {
+        "name": "Conde Orlok",
+        "va": "Javier Botet"
+      },
+      {
+        "name": "Wojchek",
+        "va": "David Dastmalchian"
+      },
+      {
+        "name": "Abrams",
+        "va": "Stefan Kapicic"
+      },
+      {
+        "name": "Olga",
+        "va": "Nicolo Pasetti"
+      },
+      {
+        "name": "Petrofsky",
+        "va": "Nikolai Nikolaeff"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Drácula: A Última Viagem de Demeter",
+            "titleOriginal": "The Last Voyage of the Demeter",
+            "aired": "2023-08-11",
+            "watched": true,
+            "duration": 118
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "it-a-coisa",
+    "title": "It: A Coisa",
+    "titleOriginal": "It",
+    "type": "filme",
+    "year": 2017,
+    "runtime": 135,
+    "studio": "New Line Cinema · Warner Bros.",
+    "creator": "Andrés Muschietti",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Suspense"
+    ],
+    "synopsis": "Em Derry, um grupo de crianças conhecido como Losers Club enfrenta uma entidade que assume a forma do palhaço Pennywise. O medo de cada um vira arma contra eles.",
+    "art": "blood",
+    "accent": "#5b2b2b",
+    "cover": "assets/covers/it-a-coisa.jpg",
+    "cast": [
+      {
+        "name": "Bill Denbrough",
+        "va": "Jaeden Martell"
+      },
+      {
+        "name": "Pennywise",
+        "va": "Bill Skarsgård"
+      },
+      {
+        "name": "Beverly Marsh",
+        "va": "Sophia Lillis"
+      },
+      {
+        "name": "Richie Tozier",
+        "va": "Finn Wolfhard"
+      },
+      {
+        "name": "Eddie Kaspbrak",
+        "va": "Jack Dylan Grazer"
+      },
+      {
+        "name": "Ben Hanscom",
+        "va": "Jeremy Ray Taylor"
+      },
+      {
+        "name": "Mike Hanlon",
+        "va": "Chosen Jacobs"
+      },
+      {
+        "name": "Stanley Uris",
+        "va": "Wyatt Oleff"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "It: A Coisa",
+            "titleOriginal": "It",
+            "aired": "2017-09-08",
+            "watched": true,
+            "duration": 135
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "it-capitulo-2",
+    "title": "It: Capítulo 2",
+    "titleOriginal": "It Chapter Two",
+    "type": "filme",
+    "year": 2019,
+    "runtime": 169,
+    "studio": "New Line Cinema · Warner Bros.",
+    "creator": "Andrés Muschietti",
+    "genres": [
+      "Terror",
+      "Drama",
+      "Suspense"
+    ],
+    "synopsis": "Vinte e sete anos depois, os membros do Losers Club retornam a Derry. Eles precisam cumprir a promessa e enfrentar Pennywise mais uma vez.",
+    "art": "blood",
+    "accent": "#5b2b2b",
+    "cover": "assets/covers/it-capitulo-2.jpg",
+    "cast": [
+      {
+        "name": "Bill Denbrough",
+        "va": "James McAvoy"
+      },
+      {
+        "name": "Pennywise",
+        "va": "Bill Skarsgård"
+      },
+      {
+        "name": "Beverly Marsh",
+        "va": "Jessica Chastain"
+      },
+      {
+        "name": "Richie Tozier",
+        "va": "Bill Hader"
+      },
+      {
+        "name": "Eddie Kaspbrak",
+        "va": "James Ransone"
+      },
+      {
+        "name": "Ben Hanscom",
+        "va": "Jay Ryan"
+      },
+      {
+        "name": "Mike Hanlon",
+        "va": "Isaiah Mustafa"
+      },
+      {
+        "name": "Stanley Uris",
+        "va": "Andy Bean"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "It: Capítulo 2",
+            "titleOriginal": "It Chapter Two",
+            "aired": "2019-09-06",
+            "watched": true,
+            "duration": 169
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "a-era-do-gelo",
+    "title": "A Era do Gelo",
+    "titleOriginal": "Ice Age",
+    "type": "filme",
+    "year": 2002,
+    "runtime": 81,
+    "studio": "Blue Sky Studios · 20th Century Fox",
+    "creator": "Chris Wedge e Carlos Saldanha",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Manny, Sid e Diego encontram um bebê humano e decidem devolvê-lo à família. A jornada pela era glacial aproxima o trio improvável.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/a-era-do-gelo.jpg",
+    "cast": [
+      {
+        "name": "Manny",
+        "va": "Ray Romano"
+      },
+      {
+        "name": "Sid",
+        "va": "John Leguizamo"
+      },
+      {
+        "name": "Diego",
+        "va": "Denis Leary"
+      },
+      {
+        "name": "Scrat",
+        "va": "Chris Wedge"
+      },
+      {
+        "name": "Soto",
+        "va": "Goran Visnjic"
+      },
+      {
+        "name": "Zeke",
+        "va": "Jack Black"
+      },
+      {
+        "name": "Roshan",
+        "va": "Tara Strong"
+      },
+      {
+        "name": "Runari",
+        "va": "Dian Bachar"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "A Era do Gelo",
+            "titleOriginal": "Ice Age",
+            "aired": "2002-03-15",
+            "watched": true,
+            "duration": 81
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "a-era-do-gelo-2-o-derretimento",
+    "title": "A Era do Gelo 2: O Derretimento",
+    "titleOriginal": "Ice Age: The Meltdown",
+    "type": "filme",
+    "year": 2006,
+    "runtime": 91,
+    "studio": "Blue Sky Studios · 20th Century Fox",
+    "creator": "Carlos Saldanha",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "O gelo começa a derreter e ameaça o vale onde os animais vivem. Manny, Sid e Diego partem em busca de um lugar seguro e encontram Ellie.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/a-era-do-gelo-2-o-derretimento.jpg",
+    "cast": [
+      {
+        "name": "Manny",
+        "va": "Ray Romano"
+      },
+      {
+        "name": "Sid",
+        "va": "John Leguizamo"
+      },
+      {
+        "name": "Diego",
+        "va": "Denis Leary"
+      },
+      {
+        "name": "Ellie",
+        "va": "Queen Latifah"
+      },
+      {
+        "name": "Scrat",
+        "va": "Chris Wedge"
+      },
+      {
+        "name": "Crash",
+        "va": "Seann William Scott"
+      },
+      {
+        "name": "Eddie",
+        "va": "Josh Peck"
+      },
+      {
+        "name": "Rápido",
+        "va": "Jay Leno"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "A Era do Gelo 2: O Derretimento",
+            "titleOriginal": "Ice Age: The Meltdown",
+            "aired": "2006-03-31",
+            "watched": true,
+            "duration": 91
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "a-era-do-gelo-3-a-era-dos-dinossauros",
+    "title": "A Era do Gelo 3: A Era dos Dinossauros",
+    "titleOriginal": "Ice Age: Dawn of the Dinosaurs",
+    "type": "filme",
+    "year": 2009,
+    "runtime": 94,
+    "studio": "Blue Sky Studios · 20th Century Fox",
+    "creator": "Carlos Saldanha",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Sid adota três ovos de dinossauro e acaba levado para um mundo subterrâneo. Manny, Diego e Ellie partem para resgatá-lo.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/a-era-do-gelo-3-a-era-dos-dinossauros.jpg",
+    "cast": [
+      {
+        "name": "Manny",
+        "va": "Ray Romano"
+      },
+      {
+        "name": "Sid",
+        "va": "John Leguizamo"
+      },
+      {
+        "name": "Diego",
+        "va": "Denis Leary"
+      },
+      {
+        "name": "Ellie",
+        "va": "Queen Latifah"
+      },
+      {
+        "name": "Buck",
+        "va": "Simon Pegg"
+      },
+      {
+        "name": "Scrat",
+        "va": "Chris Wedge"
+      },
+      {
+        "name": "Crash",
+        "va": "Seann William Scott"
+      },
+      {
+        "name": "Eddie",
+        "va": "Josh Peck"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "A Era do Gelo 3: A Era dos Dinossauros",
+            "titleOriginal": "Ice Age: Dawn of the Dinosaurs",
+            "aired": "2009-07-01",
+            "watched": true,
+            "duration": 94
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "a-era-do-gelo-4-deriva-continental",
+    "title": "A Era do Gelo 4: Deriva Continental",
+    "titleOriginal": "Ice Age: Continental Drift",
+    "type": "filme",
+    "year": 2012,
+    "runtime": 88,
+    "studio": "Blue Sky Studios · 20th Century Fox",
+    "creator": "Steve Martino e Mike Thurmeier",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "A separação dos continentes afasta Manny de Ellie e Peaches. Ele cruza o oceano com Sid e Diego para reencontrar a família.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/a-era-do-gelo-4-deriva-continental.jpg",
+    "cast": [
+      {
+        "name": "Manny",
+        "va": "Ray Romano"
+      },
+      {
+        "name": "Sid",
+        "va": "John Leguizamo"
+      },
+      {
+        "name": "Diego",
+        "va": "Denis Leary"
+      },
+      {
+        "name": "Ellie",
+        "va": "Queen Latifah"
+      },
+      {
+        "name": "Peaches",
+        "va": "Keke Palmer"
+      },
+      {
+        "name": "Scrat",
+        "va": "Chris Wedge"
+      },
+      {
+        "name": "Capitão Gutt",
+        "va": "Peter Dinklage"
+      },
+      {
+        "name": "Shira",
+        "va": "Jennifer Lopez"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "A Era do Gelo 4: Deriva Continental",
+            "titleOriginal": "Ice Age: Continental Drift",
+            "aired": "2012-07-13",
+            "watched": true,
+            "duration": 88
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "a-era-do-gelo-colisao-de-mundos",
+    "title": "A Era do Gelo: O Big Bang",
+    "titleOriginal": "Ice Age: Collision Course",
+    "type": "filme",
+    "year": 2016,
+    "runtime": 94,
+    "studio": "Blue Sky Studios · 20th Century Fox",
+    "creator": "Mike Thurmeier e Galen T. Chu",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Scrat provoca uma chuva de meteoros que ameaça a Terra. Manny, Sid e Diego partem em uma missão para salvar o planeta.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/a-era-do-gelo-colisao-de-mundos.jpg",
+    "cast": [
+      {
+        "name": "Manny",
+        "va": "Ray Romano"
+      },
+      {
+        "name": "Sid",
+        "va": "John Leguizamo"
+      },
+      {
+        "name": "Diego",
+        "va": "Denis Leary"
+      },
+      {
+        "name": "Ellie",
+        "va": "Queen Latifah"
+      },
+      {
+        "name": "Peaches",
+        "va": "Keke Palmer"
+      },
+      {
+        "name": "Buck",
+        "va": "Simon Pegg"
+      },
+      {
+        "name": "Scrat",
+        "va": "Chris Wedge"
+      },
+      {
+        "name": "Julian",
+        "va": "Adam DeVine"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "A Era do Gelo: O Big Bang",
+            "titleOriginal": "Ice Age: Collision Course",
+            "aired": "2016-07-22",
+            "watched": true,
+            "duration": 94
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "madagascar",
+    "title": "Madagascar",
+    "titleOriginal": "Madagascar",
+    "type": "filme",
+    "year": 2005,
+    "runtime": 86,
+    "studio": "DreamWorks Animation",
+    "creator": "Eric Darnell e Tom McGrath",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Alex, Marty, Melman e Gloria vivem no zoológico de Nova York. Uma fuga leva o grupo à ilha de Madagascar, onde precisam aprender a sobreviver na selva.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/madagascar.jpg",
+    "cast": [
+      {
+        "name": "Alex",
+        "va": "Ben Stiller"
+      },
+      {
+        "name": "Marty",
+        "va": "Chris Rock"
+      },
+      {
+        "name": "Melman",
+        "va": "David Schwimmer"
+      },
+      {
+        "name": "Gloria",
+        "va": "Jada Pinkett Smith"
+      },
+      {
+        "name": "Rei Julien",
+        "va": "Sacha Baron Cohen"
+      },
+      {
+        "name": "Maurice",
+        "va": "Cedric the Entertainer"
+      },
+      {
+        "name": "Skipper",
+        "va": "Tom McGrath"
+      },
+      {
+        "name": "Kowalski",
+        "va": "Chris Miller"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Madagascar",
+            "titleOriginal": "Madagascar",
+            "aired": "2005-05-27",
+            "watched": true,
+            "duration": 86
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "madagascar-2-a-grande-fuga",
+    "title": "Madagascar 2: A Grande Fuga",
+    "titleOriginal": "Madagascar: Escape 2 Africa",
+    "type": "filme",
+    "year": 2008,
+    "runtime": 89,
+    "studio": "DreamWorks Animation",
+    "creator": "Eric Darnell e Tom McGrath",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Os quatro amigos deixam Madagascar em um avião improvisado. Eles caem na África, onde Alex reencontra a família e o grupo descobre suas origens.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/madagascar-2-a-grande-fuga.jpg",
+    "cast": [
+      {
+        "name": "Alex",
+        "va": "Ben Stiller"
+      },
+      {
+        "name": "Marty",
+        "va": "Chris Rock"
+      },
+      {
+        "name": "Melman",
+        "va": "David Schwimmer"
+      },
+      {
+        "name": "Gloria",
+        "va": "Jada Pinkett Smith"
+      },
+      {
+        "name": "Rei Julien",
+        "va": "Sacha Baron Cohen"
+      },
+      {
+        "name": "Zuba",
+        "va": "Bernie Mac"
+      },
+      {
+        "name": "Makunga",
+        "va": "Alec Baldwin"
+      },
+      {
+        "name": "Skipper",
+        "va": "Tom McGrath"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Madagascar 2: A Grande Fuga",
+            "titleOriginal": "Madagascar: Escape 2 Africa",
+            "aired": "2008-11-07",
+            "watched": true,
+            "duration": 89
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "madagascar-3-os-procurados",
+    "title": "Madagascar 3: Os Procurados",
+    "titleOriginal": "Madagascar 3: Europe's Most Wanted",
+    "type": "filme",
+    "year": 2012,
+    "runtime": 93,
+    "studio": "DreamWorks Animation",
+    "creator": "Eric Darnell, Tom McGrath e Conrad Vernon",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "O grupo viaja pela Europa e entra em um circo para escapar da polícia. Eles ajudam os artistas a recuperar o sucesso enquanto tentam voltar para casa.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/madagascar-3-os-procurados.jpg",
+    "cast": [
+      {
+        "name": "Alex",
+        "va": "Ben Stiller"
+      },
+      {
+        "name": "Marty",
+        "va": "Chris Rock"
+      },
+      {
+        "name": "Melman",
+        "va": "David Schwimmer"
+      },
+      {
+        "name": "Gloria",
+        "va": "Jada Pinkett Smith"
+      },
+      {
+        "name": "Rei Julien",
+        "va": "Sacha Baron Cohen"
+      },
+      {
+        "name": "DuBois",
+        "va": "Frances McDormand"
+      },
+      {
+        "name": "Stefano",
+        "va": "Martin Short"
+      },
+      {
+        "name": "Vitaly",
+        "va": "Bryan Cranston"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Madagascar 3: Os Procurados",
+            "titleOriginal": "Madagascar 3: Europe's Most Wanted",
+            "aired": "2012-06-08",
+            "watched": true,
+            "duration": 93
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "pinguins-de-madagascar",
+    "title": "Pinguins de Madagascar",
+    "titleOriginal": "Penguins of Madagascar",
+    "type": "filme",
+    "year": 2014,
+    "runtime": 92,
+    "studio": "DreamWorks Animation",
+    "creator": "Eric Darnell e Simon J. Smith",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Os pinguins Skipper, Kowalski, Rico e Private formam uma equipe de espionagem. Eles precisam impedir o polvo Dave de eliminar os pinguins do mundo.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/pinguins-de-madagascar.jpg",
+    "cast": [
+      {
+        "name": "Skipper",
+        "va": "Tom McGrath"
+      },
+      {
+        "name": "Kowalski",
+        "va": "Chris Miller"
+      },
+      {
+        "name": "Rico",
+        "va": "Conrad Vernon"
+      },
+      {
+        "name": "Private",
+        "va": "Christopher Knights"
+      },
+      {
+        "name": "Dave",
+        "va": "John Malkovich"
+      },
+      {
+        "name": "Classified",
+        "va": "Benedict Cumberbatch"
+      },
+      {
+        "name": "Short Fuse",
+        "va": "Ken Jeong"
+      },
+      {
+        "name": "Corporal",
+        "va": "Peter Stormare"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Pinguins de Madagascar",
+            "titleOriginal": "Penguins of Madagascar",
+            "aired": "2014-11-26",
+            "watched": true,
+            "duration": 92
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "como-treinar-o-dragao",
+    "title": "Como Treinar o Dragão",
+    "titleOriginal": "How to Train Your Dragon",
+    "type": "filme",
+    "year": 2010,
+    "runtime": 98,
+    "studio": "DreamWorks Animation",
+    "creator": "Chris Sanders e Dean DeBlois",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Soluço é um viking que não se encaixa nas tradições de seu povo. Ao fazer amizade com o dragão Banguela, ele descobre uma nova forma de ver o mundo.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/como-treinar-o-dragao.jpg",
+    "cast": [
+      {
+        "name": "Soluço",
+        "va": "Jay Baruchel"
+      },
+      {
+        "name": "Astrid",
+        "va": "America Ferrera"
+      },
+      {
+        "name": "Stoico",
+        "va": "Gerard Butler"
+      },
+      {
+        "name": "Gobber",
+        "va": "Craig Ferguson"
+      },
+      {
+        "name": "Valka",
+        "va": "Cate Blanchett"
+      },
+      {
+        "name": "Boca-de-Peixe",
+        "va": "Jonah Hill"
+      },
+      {
+        "name": "Ruffnut",
+        "va": "Kristen Wiig"
+      },
+      {
+        "name": "Tuffnut",
+        "va": "T.J. Miller"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Como Treinar o Dragão",
+            "titleOriginal": "How to Train Your Dragon",
+            "aired": "2010-03-26",
+            "watched": true,
+            "duration": 98
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "como-treinar-o-dragao-2",
+    "title": "Como Treinar o Dragão 2",
+    "titleOriginal": "How to Train Your Dragon 2",
+    "type": "filme",
+    "year": 2014,
+    "runtime": 102,
+    "studio": "DreamWorks Animation",
+    "creator": "Dean DeBlois",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Cinco anos depois, Soluço e Banguela exploram novos territórios. Eles encontram Valka e precisam deter Drago Bludvist.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/como-treinar-o-dragao-2.jpg",
+    "cast": [
+      {
+        "name": "Soluço",
+        "va": "Jay Baruchel"
+      },
+      {
+        "name": "Astrid",
+        "va": "America Ferrera"
+      },
+      {
+        "name": "Stoico",
+        "va": "Gerard Butler"
+      },
+      {
+        "name": "Valka",
+        "va": "Cate Blanchett"
+      },
+      {
+        "name": "Banguela",
+        "va": "voz de efeitos"
+      },
+      {
+        "name": "Drago",
+        "va": "Djimon Hounsou"
+      },
+      {
+        "name": "Eret",
+        "va": "Kit Harington"
+      },
+      {
+        "name": "Gobber",
+        "va": "Craig Ferguson"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Como Treinar o Dragão 2",
+            "titleOriginal": "How to Train Your Dragon 2",
+            "aired": "2014-06-13",
+            "watched": true,
+            "duration": 102
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "como-treinar-o-dragao-o-mundo-oculto",
+    "title": "Como Treinar o Dragão: O Mundo Oculto",
+    "titleOriginal": "How to Train Your Dragon: The Hidden World",
+    "type": "filme",
+    "year": 2019,
+    "runtime": 104,
+    "studio": "DreamWorks Animation",
+    "creator": "Dean DeBlois",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Soluço busca o Mundo Oculto, lar dos dragões. A ameaça de Grimmel força o grupo a tomar decisões sobre o futuro da convivência entre humanos e dragões.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/como-treinar-o-dragao-o-mundo-oculto.jpg",
+    "cast": [
+      {
+        "name": "Soluço",
+        "va": "Jay Baruchel"
+      },
+      {
+        "name": "Astrid",
+        "va": "America Ferrera"
+      },
+      {
+        "name": "Stoico",
+        "va": "Gerard Butler"
+      },
+      {
+        "name": "Valka",
+        "va": "Cate Blanchett"
+      },
+      {
+        "name": "Grimmel",
+        "va": "F. Murray Abraham"
+      },
+      {
+        "name": "Eret",
+        "va": "Kit Harington"
+      },
+      {
+        "name": "Gobber",
+        "va": "Craig Ferguson"
+      },
+      {
+        "name": "Banguela",
+        "va": "voz de efeitos"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Como Treinar o Dragão: O Mundo Oculto",
+            "titleOriginal": "How to Train Your Dragon: The Hidden World",
+            "aired": "2019-02-22",
+            "watched": true,
+            "duration": 104
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "como-treinar-o-dragao-2025",
+    "title": "Como Treinar o Dragão",
+    "titleOriginal": "How to Train Your Dragon",
+    "type": "filme",
+    "year": 2025,
+    "runtime": 125,
+    "studio": "Universal Pictures · DreamWorks Animation",
+    "creator": "Dean DeBlois",
+    "genres": [
+      "Aventura",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "A versão live-action reconta a amizade entre Soluço e Banguela. O jovem viking desafia as tradições de sua vila ao descobrir que os dragões não são monstros.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/como-treinar-o-dragao-2025.jpg",
+    "cast": [
+      {
+        "name": "Soluço",
+        "va": "Mason Thames"
+      },
+      {
+        "name": "Astrid",
+        "va": "Nico Parker"
+      },
+      {
+        "name": "Stoico",
+        "va": "Gerard Butler"
+      },
+      {
+        "name": "Gobber",
+        "va": "Nick Frost"
+      },
+      {
+        "name": "Valka",
+        "va": "Cate Blanchett"
+      },
+      {
+        "name": "Boca-de-Peixe",
+        "va": "Julian Dennison"
+      },
+      {
+        "name": "Ruffnut",
+        "va": "Bronwyn James"
+      },
+      {
+        "name": "Tuffnut",
+        "va": "Harry Trevaldwyn"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Como Treinar o Dragão",
+            "titleOriginal": "How to Train Your Dragon",
+            "aired": "2025-06-13",
+            "watched": true,
+            "duration": 125
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "os-croods",
+    "title": "Os Croods",
+    "titleOriginal": "The Croods",
+    "type": "filme",
+    "year": 2013,
+    "runtime": 98,
+    "studio": "DreamWorks Animation",
+    "creator": "Kirk DeMicco e Chris Sanders",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "A família Croods vive isolada em uma caverna e segue regras rígidas de sobrevivência. Uma mudança no mundo os obriga a explorar o desconhecido com o jovem Guy.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/os-croods.jpg",
+    "cast": [
+      {
+        "name": "Grug",
+        "va": "Nicolas Cage"
+      },
+      {
+        "name": "Eep",
+        "va": "Emma Stone"
+      },
+      {
+        "name": "Guy",
+        "va": "Ryan Reynolds"
+      },
+      {
+        "name": "Ugga",
+        "va": "Catherine Keener"
+      },
+      {
+        "name": "Thunk",
+        "va": "Clark Duke"
+      },
+      {
+        "name": "Gran",
+        "va": "Cloris Leachman"
+      },
+      {
+        "name": "Belt",
+        "va": "Chris Sanders"
+      },
+      {
+        "name": "Hope",
+        "va": "Leslie Mann"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Os Croods",
+            "titleOriginal": "The Croods",
+            "aired": "2013-03-22",
+            "watched": true,
+            "duration": 98
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "os-croods-2-uma-nova-era",
+    "title": "Os Croods 2: Uma Nova Era",
+    "titleOriginal": "The Croods: A New Age",
+    "type": "filme",
+    "year": 2020,
+    "runtime": 95,
+    "studio": "DreamWorks Animation",
+    "creator": "Joel Crawford",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Os Croods encontram uma família que vive cercada por tecnologia e conforto. As diferenças entre os dois grupos geram conflitos e uma ameaça em comum.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/os-croods-2-uma-nova-era.jpg",
+    "cast": [
+      {
+        "name": "Grug",
+        "va": "Nicolas Cage"
+      },
+      {
+        "name": "Eep",
+        "va": "Emma Stone"
+      },
+      {
+        "name": "Guy",
+        "va": "Ryan Reynolds"
+      },
+      {
+        "name": "Ugga",
+        "va": "Catherine Keener"
+      },
+      {
+        "name": "Thunk",
+        "va": "Clark Duke"
+      },
+      {
+        "name": "Gran",
+        "va": "Cloris Leachman"
+      },
+      {
+        "name": "Hope",
+        "va": "Leslie Mann"
+      },
+      {
+        "name": "Phil",
+        "va": "Peter Dinklage"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Os Croods 2: Uma Nova Era",
+            "titleOriginal": "The Croods: A New Age",
+            "aired": "2020-11-25",
+            "watched": true,
+            "duration": 95
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "os-incriveis",
+    "title": "Os Incríveis",
+    "titleOriginal": "The Incredibles",
+    "type": "filme",
+    "year": 2004,
+    "runtime": 115,
+    "studio": "Pixar · Walt Disney Studios",
+    "creator": "Brad Bird",
+    "genres": [
+      "Animação",
+      "Ação",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "Bob Parr, o antigo Sr. Incrível, vive uma vida comum com a família. Uma missão secreta o faz voltar à ativa e coloca todos em perigo.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/os-incriveis.jpg",
+    "cast": [
+      {
+        "name": "Bob Parr",
+        "va": "Craig T. Nelson"
+      },
+      {
+        "name": "Helen Parr",
+        "va": "Holly Hunter"
+      },
+      {
+        "name": "Violeta",
+        "va": "Sarah Vowell"
+      },
+      {
+        "name": "Dash",
+        "va": "Spencer Fox"
+      },
+      {
+        "name": "Edna Moda",
+        "va": "Brad Bird"
+      },
+      {
+        "name": "Lucius Best",
+        "va": "Samuel L. Jackson"
+      },
+      {
+        "name": "Síndrome",
+        "va": "Jason Lee"
+      },
+      {
+        "name": "Mirage",
+        "va": "Elizabeth Peña"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Os Incríveis",
+            "titleOriginal": "The Incredibles",
+            "aired": "2004-11-05",
+            "watched": true,
+            "duration": 115
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "os-incriveis-2",
+    "title": "Os Incríveis 2",
+    "titleOriginal": "Incredibles 2",
+    "type": "filme",
+    "year": 2018,
+    "runtime": 118,
+    "studio": "Pixar · Walt Disney Studios",
+    "creator": "Brad Bird",
+    "genres": [
+      "Animação",
+      "Ação",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "Helen assume o papel de heroína principal enquanto Bob cuida dos filhos. A família descobre uma conspiração para tornar os super-heróis ilegais outra vez.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/os-incriveis-2.jpg",
+    "cast": [
+      {
+        "name": "Bob Parr",
+        "va": "Craig T. Nelson"
+      },
+      {
+        "name": "Helen Parr",
+        "va": "Holly Hunter"
+      },
+      {
+        "name": "Violeta",
+        "va": "Sarah Vowell"
+      },
+      {
+        "name": "Dash",
+        "va": "Huck Milner"
+      },
+      {
+        "name": "Edna Moda",
+        "va": "Brad Bird"
+      },
+      {
+        "name": "Lucius Best",
+        "va": "Samuel L. Jackson"
+      },
+      {
+        "name": "Evelyn Deavor",
+        "va": "Catherine Keener"
+      },
+      {
+        "name": "Winston Deavor",
+        "va": "Bob Odenkirk"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Os Incríveis 2",
+            "titleOriginal": "Incredibles 2",
+            "aired": "2018-06-15",
+            "watched": true,
+            "duration": 118
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "gato-de-botas",
+    "title": "Gato de Botas",
+    "titleOriginal": "Puss in Boots",
+    "type": "filme",
+    "year": 2011,
+    "runtime": 90,
+    "studio": "DreamWorks Animation",
+    "creator": "Chris Miller",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "O Gato de Botas busca o fabuloso feijão mágico para chegar ao castelo do Gigante. Ele conta com Kitty e Humpty para enfrentar os perigos.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/gato-de-botas.jpg",
+    "cast": [
+      {
+        "name": "Gato de Botas",
+        "va": "Antonio Banderas"
+      },
+      {
+        "name": "Kitty Patas de Veludo",
+        "va": "Salma Hayek"
+      },
+      {
+        "name": "Humpty Dumpty",
+        "va": "Zach Galifianakis"
+      },
+      {
+        "name": "Jack",
+        "va": "Billy Bob Thornton"
+      },
+      {
+        "name": "Jill",
+        "va": "Amy Sedaris"
+      },
+      {
+        "name": "Comandante",
+        "va": "Guillermo del Toro"
+      },
+      {
+        "name": "Imelda",
+        "va": "Constance Marie"
+      },
+      {
+        "name": "Bebê",
+        "va": "Mike Mitchell"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Gato de Botas",
+            "titleOriginal": "Puss in Boots",
+            "aired": "2011-10-28",
+            "watched": true,
+            "duration": 90
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "gato-de-botas-2-o-ultimo-pedido",
+    "title": "Gato de Botas 2: O Último Pedido",
+    "titleOriginal": "Puss in Boots: The Last Wish",
+    "type": "filme",
+    "year": 2022,
+    "runtime": 102,
+    "studio": "DreamWorks Animation",
+    "creator": "Joel Crawford",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Depois de perder oito das nove vidas, o Gato de Botas parte em busca do último desejo. Ele enfrenta a Morte e reencontra Kitty e Perrito.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/gato-de-botas-2-o-ultimo-pedido.jpg",
+    "cast": [
+      {
+        "name": "Gato de Botas",
+        "va": "Antonio Banderas"
+      },
+      {
+        "name": "Kitty",
+        "va": "Salma Hayek"
+      },
+      {
+        "name": "Perrito",
+        "va": "Harvey Guillén"
+      },
+      {
+        "name": "Morte",
+        "va": "Wagner Moura"
+      },
+      {
+        "name": "Goldi",
+        "va": "Florence Pugh"
+      },
+      {
+        "name": "Ursinho",
+        "va": "Ray Winstone"
+      },
+      {
+        "name": "Jack Horner",
+        "va": "John Mulaney"
+      },
+      {
+        "name": "Mama Ursa",
+        "va": "Olivia Colman"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Gato de Botas 2: O Último Pedido",
+            "titleOriginal": "Puss in Boots: The Last Wish",
+            "aired": "2022-12-21",
+            "watched": true,
+            "duration": 102
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "kung-fu-panda",
+    "title": "Kung Fu Panda",
+    "titleOriginal": "Kung Fu Panda",
+    "type": "filme",
+    "year": 2008,
+    "runtime": 92,
+    "studio": "DreamWorks Animation",
+    "creator": "John Stevenson e Mark Osborne",
+    "genres": [
+      "Animação",
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Po é um panda que sonha em ser mestre de kung fu. Escolhido como o Dragão Guerreiro, ele precisa provar seu valor diante de Tai Lung.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/kung-fu-panda.jpg",
+    "cast": [
+      {
+        "name": "Po",
+        "va": "Jack Black"
+      },
+      {
+        "name": "Tigresa",
+        "va": "Angelina Jolie"
+      },
+      {
+        "name": "Shifu",
+        "va": "Dustin Hoffman"
+      },
+      {
+        "name": "Viper",
+        "va": "Lucy Liu"
+      },
+      {
+        "name": "Macaco",
+        "va": "Jackie Chan"
+      },
+      {
+        "name": "Garça",
+        "va": "David Cross"
+      },
+      {
+        "name": "Louva-a-Deus",
+        "va": "Seth Rogen"
+      },
+      {
+        "name": "Tai Lung",
+        "va": "Ian McShane"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Kung Fu Panda",
+            "titleOriginal": "Kung Fu Panda",
+            "aired": "2008-06-06",
+            "watched": true,
+            "duration": 92
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "kung-fu-panda-2",
+    "title": "Kung Fu Panda 2",
+    "titleOriginal": "Kung Fu Panda 2",
+    "type": "filme",
+    "year": 2011,
+    "runtime": 90,
+    "studio": "DreamWorks Animation",
+    "creator": "Jennifer Yuh Nelson",
+    "genres": [
+      "Animação",
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Po descobre a verdade sobre seu passado enquanto enfrenta o pavão Lorde Shen. O vilão quer dominar a China com uma arma devastadora.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/kung-fu-panda-2.jpg",
+    "cast": [
+      {
+        "name": "Po",
+        "va": "Jack Black"
+      },
+      {
+        "name": "Tigresa",
+        "va": "Angelina Jolie"
+      },
+      {
+        "name": "Shifu",
+        "va": "Dustin Hoffman"
+      },
+      {
+        "name": "Viper",
+        "va": "Lucy Liu"
+      },
+      {
+        "name": "Macaco",
+        "va": "Jackie Chan"
+      },
+      {
+        "name": "Garça",
+        "va": "David Cross"
+      },
+      {
+        "name": "Louva-a-Deus",
+        "va": "Seth Rogen"
+      },
+      {
+        "name": "Lorde Shen",
+        "va": "Gary Oldman"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Kung Fu Panda 2",
+            "titleOriginal": "Kung Fu Panda 2",
+            "aired": "2011-05-26",
+            "watched": true,
+            "duration": 90
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "kung-fu-panda-3",
+    "title": "Kung Fu Panda 3",
+    "titleOriginal": "Kung Fu Panda 3",
+    "type": "filme",
+    "year": 2016,
+    "runtime": 95,
+    "studio": "DreamWorks Animation",
+    "creator": "Jennifer Yuh Nelson e Alessandro Carloni",
+    "genres": [
+      "Animação",
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Po reencontra o pai biológico e conhece uma vila secreta de pandas. Ele precisa treinar os moradores para enfrentar o espírito Kai.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/kung-fu-panda-3.jpg",
+    "cast": [
+      {
+        "name": "Po",
+        "va": "Jack Black"
+      },
+      {
+        "name": "Tigresa",
+        "va": "Angelina Jolie"
+      },
+      {
+        "name": "Shifu",
+        "va": "Dustin Hoffman"
+      },
+      {
+        "name": "Viper",
+        "va": "Lucy Liu"
+      },
+      {
+        "name": "Macaco",
+        "va": "Jackie Chan"
+      },
+      {
+        "name": "Garça",
+        "va": "David Cross"
+      },
+      {
+        "name": "Louva-a-Deus",
+        "va": "Seth Rogen"
+      },
+      {
+        "name": "Kai",
+        "va": "J.K. Simmons"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Kung Fu Panda 3",
+            "titleOriginal": "Kung Fu Panda 3",
+            "aired": "2016-01-29",
+            "watched": true,
+            "duration": 95
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "kung-fu-panda-4",
+    "title": "Kung Fu Panda 4",
+    "titleOriginal": "Kung Fu Panda 4",
+    "type": "filme",
+    "year": 2024,
+    "runtime": 94,
+    "studio": "DreamWorks Animation",
+    "creator": "Mike Mitchell",
+    "genres": [
+      "Animação",
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Po é convidado a se tornar líder espiritual do Vale da Paz. Antes, ele precisa treinar um novo Dragão Guerreiro e deter a Camaleoa.",
+    "art": "blood",
+    "accent": "#c9962b",
+    "cover": "assets/covers/kung-fu-panda-4.jpg",
+    "cast": [
+      {
+        "name": "Po",
+        "va": "Jack Black"
+      },
+      {
+        "name": "Zhen",
+        "va": "Awkwafina"
+      },
+      {
+        "name": "Camaleoa",
+        "va": "Viola Davis"
+      },
+      {
+        "name": "Shifu",
+        "va": "Dustin Hoffman"
+      },
+      {
+        "name": "Tigresa",
+        "va": "Angelina Jolie"
+      },
+      {
+        "name": "Viper",
+        "va": "Lucy Liu"
+      },
+      {
+        "name": "Macaco",
+        "va": "Jackie Chan"
+      },
+      {
+        "name": "Garça",
+        "va": "David Cross"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Kung Fu Panda 4",
+            "titleOriginal": "Kung Fu Panda 4",
+            "aired": "2024-03-08",
+            "watched": true,
+            "duration": 94
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "procurando-nemo",
+    "title": "Procurando Nemo",
+    "titleOriginal": "Finding Nemo",
+    "type": "filme",
+    "year": 2003,
+    "runtime": 100,
+    "studio": "Pixar · Walt Disney Studios",
+    "creator": "Andrew Stanton",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "O peixe-palhaço Marlin perde o filho Nemo e atravessa o oceano para encontrá-lo. No caminho, ele conta com a ajuda da esquecida Dory.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/procurando-nemo.jpg",
+    "cast": [
+      {
+        "name": "Marlin",
+        "va": "Albert Brooks"
+      },
+      {
+        "name": "Dory",
+        "va": "Ellen DeGeneres"
+      },
+      {
+        "name": "Nemo",
+        "va": "Alexander Gould"
+      },
+      {
+        "name": "Gill",
+        "va": "Willem Dafoe"
+      },
+      {
+        "name": "Bloat",
+        "va": "Brad Garrett"
+      },
+      {
+        "name": "Peach",
+        "va": "Allison Janney"
+      },
+      {
+        "name": "Crush",
+        "va": "Andrew Stanton"
+      },
+      {
+        "name": "Nigel",
+        "va": "Geoffrey Rush"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Procurando Nemo",
+            "titleOriginal": "Finding Nemo",
+            "aired": "2003-05-30",
+            "watched": true,
+            "duration": 100
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "procurando-dory",
+    "title": "Procurando Dory",
+    "titleOriginal": "Finding Dory",
+    "type": "filme",
+    "year": 2016,
+    "runtime": 97,
+    "studio": "Pixar · Walt Disney Studios",
+    "creator": "Andrew Stanton",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Dory parte em busca da família que perdeu na infância. Com a ajuda de Marlin e Nemo, ela enfrenta a própria perda de memória.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/procurando-dory.jpg",
+    "cast": [
+      {
+        "name": "Dory",
+        "va": "Ellen DeGeneres"
+      },
+      {
+        "name": "Marlin",
+        "va": "Albert Brooks"
+      },
+      {
+        "name": "Nemo",
+        "va": "Hayden Rolence"
+      },
+      {
+        "name": "Hank",
+        "va": "Ed O'Neill"
+      },
+      {
+        "name": "Destiny",
+        "va": "Kaitlin Olson"
+      },
+      {
+        "name": "Bailey",
+        "va": "Ty Burrell"
+      },
+      {
+        "name": "Jenny",
+        "va": "Diane Keaton"
+      },
+      {
+        "name": "Charlie",
+        "va": "Eugene Levy"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Procurando Dory",
+            "titleOriginal": "Finding Dory",
+            "aired": "2016-06-17",
+            "watched": true,
+            "duration": 97
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "ta-dando-onda",
+    "title": "Tá Dando Onda",
+    "titleOriginal": "Surf's Up",
+    "type": "filme",
+    "year": 2007,
+    "runtime": 85,
+    "studio": "Sony Pictures Animation",
+    "creator": "Ash Brannon e Chris Buck",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Esporte"
+    ],
+    "synopsis": "O pinguim Cody Maverick deixa a Antártida para competir no campeonato de surfe da Ilha de Pen-Gu. Ele aprende com o lendário Big Z o verdadeiro sentido do esporte.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/ta-dando-onda.jpg",
+    "cast": [
+      {
+        "name": "Cody Maverick",
+        "va": "Shia LaBeouf"
+      },
+      {
+        "name": "Big Z",
+        "va": "Jeff Bridges"
+      },
+      {
+        "name": "Lani Aliikai",
+        "va": "Melissa Leo"
+      },
+      {
+        "name": "Tank Evans",
+        "va": "Diedrich Bader"
+      },
+      {
+        "name": "Reggie Belafonte",
+        "va": "James Woods"
+      },
+      {
+        "name": "Glen Maverick",
+        "va": "Brian Posehn"
+      },
+      {
+        "name": "Mikey Abromowitz",
+        "va": "Mario Cantone"
+      },
+      {
+        "name": "Arnold",
+        "va": "Zachary Knighton"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Tá Dando Onda",
+            "titleOriginal": "Surf's Up",
+            "aired": "2007-06-08",
+            "watched": true,
+            "duration": 85
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "ta-dando-onda-2",
+    "title": "Tá Dando Onda 2",
+    "titleOriginal": "Surf's Up 2: WaveMania",
+    "type": "filme",
+    "year": 2017,
+    "runtime": 84,
+    "studio": "Sony Pictures Animation · WWE Studios",
+    "creator": "Henry Yu",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Esporte"
+    ],
+    "synopsis": "Cody e o grupo Hang Five treinam com a equipe WWE para enfrentar um desafio de surfe. A aventura mistura ondas gigantes e estrelas do wrestling.",
+    "art": "blood",
+    "accent": "#4aa3df",
+    "cover": "assets/covers/ta-dando-onda-2.jpg",
+    "cast": [
+      {
+        "name": "Cody Maverick",
+        "va": "Jeremy Shada"
+      },
+      {
+        "name": "Big Z",
+        "va": "Jeff Bridges"
+      },
+      {
+        "name": "Lani Aliikai",
+        "va": "Melissa Sturm"
+      },
+      {
+        "name": "Tank Evans",
+        "va": "John Cena"
+      },
+      {
+        "name": "Undertaker",
+        "va": "The Undertaker"
+      },
+      {
+        "name": "Triple H",
+        "va": "Triple H"
+      },
+      {
+        "name": "Paige",
+        "va": "Saraya-Jade Bevis"
+      },
+      {
+        "name": "Mikey",
+        "va": "Mario Cantone"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Tá Dando Onda 2",
+            "titleOriginal": "Surf's Up 2: WaveMania",
+            "aired": "2017-01-17",
+            "watched": true,
+            "duration": 84
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

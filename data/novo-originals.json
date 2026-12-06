@@ -1,0 +1,843 @@
+[
+  {
+    "id": "the-originals",
+    "title": "The Originals",
+    "titleOriginal": "The Originals",
+    "type": "serie",
+    "year": 2013,
+    "yearEnd": 2018,
+    "studio": "The CW",
+    "creator": "Julie Plec",
+    "genres": [
+      "Drama",
+      "Fantasia",
+      "Terror",
+      "Romance"
+    ],
+    "synopsis": "Longe de Nova Orleans há um século, Klaus Mikaelson volta à cidade que ajudou a construir e encontra o antigo protegido Marcel no comando. Com Elijah e Rebekah ao lado, ele tenta recuperar o poder da família enquanto bruxas, lobisomens e vampiros disputam o Bairro Francês. No centro do conflito está Hayley, uma lobisomem grávida do filho de Klaus, cujo nascimento muda o equilíbrio entre as facções. Ao longo de cinco temporadas, os Mikaelson enfrentam inimigos antigos e os próprios laços de sangue em uma luta constante para manter a família unida.",
+    "art": "blood",
+    "accent": "#8e1b2a",
+    "cover": "assets/covers/the-originals.jpg",
+    "cast": [
+      {
+        "name": "Klaus Mikaelson",
+        "va": "Joseph Morgan"
+      },
+      {
+        "name": "Elijah Mikaelson",
+        "va": "Daniel Gillies"
+      },
+      {
+        "name": "Rebekah Mikaelson",
+        "va": "Claire Holt"
+      },
+      {
+        "name": "Hayley Marshall",
+        "va": "Phoebe Tonkin"
+      },
+      {
+        "name": "Marcel Gerard",
+        "va": "Charles Michael Davis"
+      },
+      {
+        "name": "Davina Claire",
+        "va": "Danielle Campbell"
+      },
+      {
+        "name": "Camille O'Connell",
+        "va": "Leah Pipes"
+      },
+      {
+        "name": "Sophie Deveraux",
+        "va": "Daniella Pineda"
+      },
+      {
+        "name": "Vincent Griffith",
+        "va": "Yusuf Gatewood"
+      },
+      {
+        "name": "Freya Mikaelson",
+        "va": "Riley Voelkel"
+      },
+      {
+        "name": "Josh Rosza",
+        "va": "Steven Krueger"
+      },
+      {
+        "name": "Hope Mikaelson",
+        "va": "Summer Fontana"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "temporada-1",
+        "title": "Temporada 1",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Sempre e Para Sempre",
+            "aired": "2013-10-03",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Always and Forever"
+          },
+          {
+            "n": 2,
+            "title": "Casa do Filho Crescente",
+            "aired": "2013-10-08",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "House of the Rising Son"
+          },
+          {
+            "n": 3,
+            "title": "Enroscado em Azul",
+            "aired": "2013-10-15",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Tangled Up in Blue"
+          },
+          {
+            "n": 4,
+            "title": "Garota em Nova Orleans",
+            "aired": "2013-10-22",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Girl in New Orleans"
+          },
+          {
+            "n": 5,
+            "title": "Pecadores e Santos",
+            "aired": "2013-10-29",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Sinners and Saints"
+          },
+          {
+            "n": 6,
+            "title": "Fruto da Árvore Envenenada",
+            "aired": "2013-11-05",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Fruit of the Poisoned Tree"
+          },
+          {
+            "n": 7,
+            "title": "Sangria",
+            "aired": "2013-11-12",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Bloodletting"
+          },
+          {
+            "n": 8,
+            "title": "O Rio em Reverso",
+            "aired": "2013-11-26",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The River in Reverse"
+          },
+          {
+            "n": 9,
+            "title": "Reinando em Nova Orleans",
+            "aired": "2013-12-03",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Reigning Pain in New Orleans"
+          },
+          {
+            "n": 10,
+            "title": "As Garotas Caixão",
+            "aired": "2014-01-14",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Casket Girls"
+          },
+          {
+            "n": 11,
+            "title": "Depois de Mim, o Dilúvio",
+            "aired": "2014-01-21",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Après Moi, Le Déluge"
+          },
+          {
+            "n": 12,
+            "title": "Dançar de Volta ao Túmulo",
+            "aired": "2014-01-28",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Dance Back from the Grave"
+          },
+          {
+            "n": 13,
+            "title": "Cidade Crescente",
+            "aired": "2014-02-04",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Crescent City"
+          },
+          {
+            "n": 14,
+            "title": "Longo Caminho de Volta do Inferno",
+            "aired": "2014-02-25",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Long Way Back from Hell"
+          },
+          {
+            "n": 15,
+            "title": "O Grande Guignol",
+            "aired": "2014-03-04",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Le Grand Guignol"
+          },
+          {
+            "n": 16,
+            "title": "Adeus à Storyville",
+            "aired": "2014-03-11",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Farewell to Storyville"
+          },
+          {
+            "n": 17,
+            "title": "Lua Sobre a Rua Bourbon",
+            "aired": "2014-03-18",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Moon Over Bourbon Street"
+          },
+          {
+            "n": 18,
+            "title": "O Grande Inquieto",
+            "aired": "2014-04-15",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Big Uneasy"
+          },
+          {
+            "n": 19,
+            "title": "Uma Morte Impassível",
+            "aired": "2014-04-22",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "An Unblinking Death"
+          },
+          {
+            "n": 20,
+            "title": "Um Andar Mais Próximo de Ti",
+            "aired": "2014-04-29",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "A Closer Walk with Thee"
+          },
+          {
+            "n": 21,
+            "title": "A Batalha de Nova Orleans",
+            "aired": "2014-05-06",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Battle of New Orleans"
+          },
+          {
+            "n": 22,
+            "title": "Do Berço Para a Sepultura",
+            "aired": "2014-05-13",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "From a Cradle to a Grave"
+          }
+        ]
+      },
+      {
+        "id": "temporada-2",
+        "title": "Temporada 2",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Renascimento",
+            "aired": "2014-10-06",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Rebirth"
+          },
+          {
+            "n": 2,
+            "title": "Bem Vivo",
+            "aired": "2014-10-13",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Alive and Kicking"
+          },
+          {
+            "n": 3,
+            "title": "Filho de Toda Mãe",
+            "aired": "2014-10-20",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Every Mother's Son"
+          },
+          {
+            "n": 4,
+            "title": "Viva e Deixe Morrer",
+            "aired": "2014-10-27",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Live and Let Die"
+          },
+          {
+            "n": 5,
+            "title": "Porta Vermelha",
+            "aired": "2014-11-03",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Red Door"
+          },
+          {
+            "n": 6,
+            "title": "Roda Dentro de Roda",
+            "aired": "2014-11-10",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Wheel Inside the Wheel"
+          },
+          {
+            "n": 7,
+            "title": "Perseguindo a Cauda do Diabo",
+            "aired": "2014-11-17",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Chasing the Devil's Tail"
+          },
+          {
+            "n": 8,
+            "title": "Os Irmãos Esquecidos",
+            "aired": "2014-11-24",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Brothers That Care Forgot"
+          },
+          {
+            "n": 9,
+            "title": "Mapa dos Momentos",
+            "aired": "2014-12-08",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Map of Moments"
+          },
+          {
+            "n": 10,
+            "title": "Atear Fogo a Sua Bandeira",
+            "aired": "2015-01-19",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Gonna Set Your Flag on Fire"
+          },
+          {
+            "n": 11,
+            "title": "Irmandade dos Condenados",
+            "aired": "2015-01-26",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Brotherhood of the Damned"
+          },
+          {
+            "n": 12,
+            "title": "Santuário",
+            "aired": "2015-02-02",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Sanctuary"
+          },
+          {
+            "n": 13,
+            "title": "O Diabo Está Condenado",
+            "aired": "2015-02-09",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Devil Is Damned"
+          },
+          {
+            "n": 14,
+            "title": "Eu Te Amo, Adeus",
+            "aired": "2015-02-16",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "I Love You, Goodbye"
+          },
+          {
+            "n": 15,
+            "title": "Todos Perguntaram por Você",
+            "aired": "2015-03-09",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "They All Asked for You"
+          },
+          {
+            "n": 16,
+            "title": "Salve Minha Alma",
+            "aired": "2015-03-16",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Save My Soul"
+          },
+          {
+            "n": 17,
+            "title": "Corpo Extraordinário",
+            "aired": "2015-04-06",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Exquisite Corpse"
+          },
+          {
+            "n": 18,
+            "title": "A Noite Tem Mil Olhos",
+            "aired": "2015-04-13",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Night Has a Thousand Eyes"
+          },
+          {
+            "n": 19,
+            "title": "Quando as Barreiras São Rompidas",
+            "aired": "2015-04-20",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "When the Levee Breaks"
+          },
+          {
+            "n": 20,
+            "title": "Cidade sob o Mar",
+            "aired": "2015-04-27",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "City Beneath the Sea"
+          },
+          {
+            "n": 21,
+            "title": "Fogo com Fogo",
+            "aired": "2015-05-04",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Fire with Fire"
+          },
+          {
+            "n": 22,
+            "title": "Cinzas às Cinzas",
+            "aired": "2015-05-11",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Ashes to Ashes"
+          }
+        ]
+      },
+      {
+        "id": "temporada-3",
+        "title": "Temporada 3",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Para o Próximo Milênio",
+            "aired": "2015-10-08",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "For the Next Millennium"
+          },
+          {
+            "n": 2,
+            "title": "Você Pendurou a Lua",
+            "aired": "2015-10-15",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "You Hung the Moon"
+          },
+          {
+            "n": 3,
+            "title": "Vou Te Ver no Inferno ou em Nova Orleans",
+            "aired": "2015-10-22",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "I'll See You in Hell or New Orleans"
+          },
+          {
+            "n": 4,
+            "title": "Uma Caminhada no Lado Selvagem",
+            "aired": "2015-10-29",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "A Walk on the Wild Side"
+          },
+          {
+            "n": 5,
+            "title": "A Carta do Machadeiro",
+            "aired": "2015-11-05",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Axeman's Letter"
+          },
+          {
+            "n": 6,
+            "title": "Belo Erro",
+            "aired": "2015-11-12",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Beautiful Mistake"
+          },
+          {
+            "n": 7,
+            "title": "Sem Facilidade",
+            "aired": "2015-11-19",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Out of the Easy"
+          },
+          {
+            "n": 8,
+            "title": "A Outra Garota em Nova Orleans",
+            "aired": "2015-12-03",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Other Girl in New Orleans"
+          },
+          {
+            "n": 9,
+            "title": "Salvadora",
+            "aired": "2015-12-10",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Savior"
+          },
+          {
+            "n": 10,
+            "title": "Um Fantasma ao Longo do Mississippi",
+            "aired": "2016-01-29",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "A Ghost Along the Mississippi"
+          },
+          {
+            "n": 11,
+            "title": "Coração Selvagem",
+            "aired": "2016-02-05",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Wild at Heart"
+          },
+          {
+            "n": 12,
+            "title": "Anjos Mortos",
+            "aired": "2016-02-12",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Dead Angels"
+          },
+          {
+            "n": 13,
+            "title": "Caixa em Forma de Coração",
+            "aired": "2016-02-19",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Heart Shaped Box"
+          },
+          {
+            "n": 14,
+            "title": "Um Bonde Chamado Desejo",
+            "aired": "2016-02-26",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "A Streetcar Named Desire"
+          },
+          {
+            "n": 15,
+            "title": "Um Velho Amigo Chama",
+            "aired": "2016-03-04",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "An Old Friend Calls"
+          },
+          {
+            "n": 16,
+            "title": "Sozinho com Todos",
+            "aired": "2016-04-01",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Alone with Everybody"
+          },
+          {
+            "n": 17,
+            "title": "Por Trás do Horizonte Negro",
+            "aired": "2016-04-08",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Behind the Black Horizon"
+          },
+          {
+            "n": 18,
+            "title": "O Diabo Vem Aqui e Suspira",
+            "aired": "2016-04-15",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Devil Comes Here and Sighs"
+          },
+          {
+            "n": 19,
+            "title": "Sem Mais Desgostos",
+            "aired": "2016-04-29",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "No More Heartbreaks"
+          },
+          {
+            "n": 20,
+            "title": "Onde Nada Fica Enterrado",
+            "aired": "2016-05-06",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Where Nothing Stays Buried"
+          },
+          {
+            "n": 21,
+            "title": "Dê o Inferno a Eles, Garoto",
+            "aired": "2016-05-13",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Give 'Em Hell, Kid"
+          },
+          {
+            "n": 22,
+            "title": "A Coroa de Sangue",
+            "aired": "2016-05-20",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Bloody Crown"
+          }
+        ]
+      },
+      {
+        "id": "temporada-4",
+        "title": "Temporada 4",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Reúna os Assassinos",
+            "aired": "2017-03-17",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Gather Up the Killers"
+          },
+          {
+            "n": 2,
+            "title": "Sem Clemência",
+            "aired": "2017-03-24",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "No Quarter"
+          },
+          {
+            "n": 3,
+            "title": "Frequentador de Ruínas",
+            "aired": "2017-03-31",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Haunter of Ruins"
+          },
+          {
+            "n": 4,
+            "title": "Guardiões da Casa",
+            "aired": "2017-04-07",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Keepers of the House"
+          },
+          {
+            "n": 5,
+            "title": "Eu Ouço Você Batendo",
+            "aired": "2017-04-14",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "I Hear You Knocking"
+          },
+          {
+            "n": 6,
+            "title": "Saco de Cobras",
+            "aired": "2017-04-28",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Bag of Cobras"
+          },
+          {
+            "n": 7,
+            "title": "Que Venham as Águas e a Filha do Diabo",
+            "aired": "2017-05-05",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "High Water and a Devil's Daughter"
+          },
+          {
+            "n": 8,
+            "title": "Vodu em Meu Sangue",
+            "aired": "2017-05-12",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Voodoo in My Blood"
+          },
+          {
+            "n": 9,
+            "title": "A Rainha Morte",
+            "aired": "2017-05-19",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Queen Death"
+          },
+          {
+            "n": 10,
+            "title": "Fantasmagórica",
+            "aired": "2017-06-02",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Phantomesque"
+          },
+          {
+            "n": 11,
+            "title": "Um Espírito Aqui Que Não Será Quebrado",
+            "aired": "2017-06-09",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "A Spirit Here That Won't Be Broken"
+          },
+          {
+            "n": 12,
+            "title": "Criança Vodu",
+            "aired": "2017-06-16",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Voodoo Child"
+          },
+          {
+            "n": 13,
+            "title": "O Festim de Todos os Pecadores",
+            "aired": "2017-06-23",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Feast of All Sinners"
+          }
+        ]
+      },
+      {
+        "id": "temporada-5",
+        "title": "Temporada 5",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Onde Você Deixou Seu Coração",
+            "aired": "2018-04-18",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Where You Left Your Heart"
+          },
+          {
+            "n": 2,
+            "title": "Uma Curva Errada na Bourbon",
+            "aired": "2018-04-25",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "One Wrong Turn on Bourbon"
+          },
+          {
+            "n": 3,
+            "title": "Não Me Deixe",
+            "aired": "2018-05-02",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Ne Me Quitte Pas"
+          },
+          {
+            "n": 4,
+            "title": "Entre o Diabo e o Mar Azul Profundo",
+            "aired": "2018-05-09",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Between the Devil and the Deep Blue Sea"
+          },
+          {
+            "n": 5,
+            "title": "Isso Não Parte Seu Coração?",
+            "aired": "2018-05-16",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "Don't It Just Break Your Heart"
+          },
+          {
+            "n": 6,
+            "title": "O Que Me Restou",
+            "aired": "2018-05-30",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "What, Will, I, Have, Left"
+          },
+          {
+            "n": 7,
+            "title": "Deus Vai Agitar as Águas",
+            "aired": "2018-06-06",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "God's Gonna Trouble the Water"
+          },
+          {
+            "n": 8,
+            "title": "A Bondade dos Estranhos",
+            "aired": "2018-06-13",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Kindness of Strangers"
+          },
+          {
+            "n": 9,
+            "title": "Não Temos Muito Tempo Para Amar",
+            "aired": "2018-06-20",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "We Have Not Long to Love"
+          },
+          {
+            "n": 10,
+            "title": "Lá na Luz Que Desaparece",
+            "aired": "2018-07-11",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "There in the Disappearing Light"
+          },
+          {
+            "n": 11,
+            "title": "Até o Dia em Que Eu Morrer",
+            "aired": "2018-07-18",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "'Til the Day I Die"
+          },
+          {
+            "n": 12,
+            "title": "O Conto dos Dois Lobos",
+            "aired": "2018-07-25",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "The Tale of Two Wolves"
+          },
+          {
+            "n": 13,
+            "title": "Quando os Santos Marcharem",
+            "aired": "2018-08-01",
+            "watched": true,
+            "duration": 42,
+            "titleOriginal": "When the Saints Go Marching In"
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 92,
+    "totalSpecials": 0
+  }
+]

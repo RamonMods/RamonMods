@@ -1,0 +1,891 @@
+[
+  {
+    "id": "gotham",
+    "title": "Gotham",
+    "titleOriginal": "Gotham",
+    "type": "serie",
+    "year": 2014,
+    "yearEnd": 2019,
+    "studio": "Fox",
+    "creator": "Bruno Heller",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Ação",
+      "Mistério"
+    ],
+    "synopsis": "Antes de Batman existir, o detetive James Gordon tenta sobreviver à corrupção de Gotham City. A série acompanha a ascensão de Gordon na polícia e o surgimento dos vilões que marcaram a cidade, enquanto o jovem Bruce Wayne lida com a morte dos pais e dá os primeiros passos rumo ao seu destino.",
+    "art": "noir",
+    "accent": "#1f2933",
+    "cover": "assets/covers/gotham.jpg",
+    "cast": [
+      {
+        "name": "James Gordon",
+        "va": "Ben McKenzie"
+      },
+      {
+        "name": "Bruce Wayne",
+        "va": "David Mazouz"
+      },
+      {
+        "name": "Oswald Cobblepot",
+        "va": "Robin Lord Taylor"
+      },
+      {
+        "name": "Selina Kyle",
+        "va": "Camren Bicondova"
+      },
+      {
+        "name": "Fish Mooney",
+        "va": "Jada Pinkett Smith"
+      },
+      {
+        "name": "Barbara Kean",
+        "va": "Erin Richards"
+      },
+      {
+        "name": "Alfred Pennyworth",
+        "va": "Sean Pertwee"
+      },
+      {
+        "name": "Edward Nygma",
+        "va": "Cory Michael Smith"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "temporada-1",
+        "title": "Temporada 1",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Piloto",
+            "aired": "2014-09-22",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Pilot"
+          },
+          {
+            "n": 2,
+            "title": "Selina Kyle",
+            "aired": "2014-09-29",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Selina Kyle"
+          },
+          {
+            "n": 3,
+            "title": "Boloeiro",
+            "aired": "2014-10-06",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Balloonman"
+          },
+          {
+            "n": 4,
+            "title": "Arkham",
+            "aired": "2014-10-13",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Arkham"
+          },
+          {
+            "n": 5,
+            "title": "Víbora",
+            "aired": "2014-10-20",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Viper"
+          },
+          {
+            "n": 6,
+            "title": "Espírito do Bode",
+            "aired": "2014-10-27",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Spirit of the Goat"
+          },
+          {
+            "n": 7,
+            "title": "O Guarda-chuva do Pinguim",
+            "aired": "2014-11-03",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Penguin's Umbrella"
+          },
+          {
+            "n": 8,
+            "title": "O Máscara",
+            "aired": "2014-11-10",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Mask"
+          },
+          {
+            "n": 9,
+            "title": "Harvey Dent",
+            "aired": "2014-11-17",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Harvey Dent"
+          },
+          {
+            "n": 10,
+            "title": "Lovecraft",
+            "aired": "2014-11-24",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "LoveCraft"
+          },
+          {
+            "n": 11,
+            "title": "Antro de Delinquentes",
+            "aired": "2015-01-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rogues' Gallery"
+          },
+          {
+            "n": 12,
+            "title": "Um Passarinho Contou",
+            "aired": "2015-01-19",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "What the Little Bird Told Him"
+          },
+          {
+            "n": 13,
+            "title": "Bem-vindo de Volta, Jim Gordon",
+            "aired": "2015-01-26",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Welcome Back, Jim Gordon"
+          },
+          {
+            "n": 14,
+            "title": "O Terrível Dr. Crane",
+            "aired": "2015-02-02",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Fearsome Dr. Crane"
+          },
+          {
+            "n": 15,
+            "title": "O Espantalho",
+            "aired": "2015-02-09",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Scarecrow"
+          },
+          {
+            "n": 16,
+            "title": "O Vidente Cego",
+            "aired": "2015-02-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Blind Fortune Teller"
+          },
+          {
+            "n": 17,
+            "title": "Capuz Vermelho",
+            "aired": "2015-02-23",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Red Hood"
+          },
+          {
+            "n": 18,
+            "title": "Cada Um Tem o Seu Cobblepot",
+            "aired": "2015-03-02",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Everyone Has a Cobblepot"
+          },
+          {
+            "n": 19,
+            "title": "Predadores",
+            "aired": "2015-04-13",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Beasts of Prey"
+          },
+          {
+            "n": 20,
+            "title": "Golpe de Faca",
+            "aired": "2015-04-20",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Under the Knife"
+          },
+          {
+            "n": 21,
+            "title": "Entre a Cruz e a Espada",
+            "aired": "2015-04-27",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Anvil or the Hammer"
+          },
+          {
+            "n": 22,
+            "title": "Família Felizes São Parecidas",
+            "aired": "2015-05-04",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "All Happy Families Are Alike"
+          }
+        ]
+      },
+      {
+        "id": "temporada-2",
+        "title": "Temporada 2",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Se Correr o Bicho Pega",
+            "aired": "2015-09-21",
+            "watched": true,
+            "duration": 45,
+            "titleOriginal": "Rise of the Villains: Damned If You Do"
+          },
+          {
+            "n": 2,
+            "title": "Toc, toc, toc",
+            "aired": "2015-09-28",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rise of the Villains: Knock Knock"
+          },
+          {
+            "n": 3,
+            "title": "A Última Risada",
+            "aired": "2015-10-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rise of the Villains: The Last Laugh"
+          },
+          {
+            "n": 4,
+            "title": "Força de Ataque",
+            "aired": "2015-10-12",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rise of the Villains: Strike Force"
+          },
+          {
+            "n": 5,
+            "title": "Cicatrizes",
+            "aired": "2015-10-19",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rise of the Villains: Scarification"
+          },
+          {
+            "n": 6,
+            "title": "Pelo Fogo",
+            "aired": "2015-10-26",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rise of the Villains: By Fire"
+          },
+          {
+            "n": 7,
+            "title": "Monstrinho da Mamãe",
+            "aired": "2015-11-02",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rise of the Villains: Mommy's Little Monster"
+          },
+          {
+            "n": 8,
+            "title": "Essa é a Noite",
+            "aired": "2015-11-09",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rise of the Villains: Tonight's the Night"
+          },
+          {
+            "n": 9,
+            "title": "Difícil de Engolir",
+            "aired": "2015-11-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rise of the Villains: A Bitter Pill to Swallow"
+          },
+          {
+            "n": 10,
+            "title": "O Filho de Gotham",
+            "aired": "2015-11-23",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rise of the Villains: The Son of Gotham"
+          },
+          {
+            "n": 11,
+            "title": "Mais Que Um Crime",
+            "aired": "2015-11-30",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Rise of the Villains: Worse Than a Crime"
+          },
+          {
+            "n": 12,
+            "title": "Senhor Frio",
+            "aired": "2016-02-29",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wrath of the Villains: Mr. Freeze"
+          },
+          {
+            "n": 13,
+            "title": "Morto Não Sente Frio",
+            "aired": "2016-03-07",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wrath of the Villains: A Dead Man Feels No Cold"
+          },
+          {
+            "n": 14,
+            "title": "Imundice e Crueldade",
+            "aired": "2016-03-14",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wrath of the Villains: This Ball of Mud and Meanness"
+          },
+          {
+            "n": 15,
+            "title": "Louco Amanhecer Cinzento",
+            "aired": "2016-03-21",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wrath of the Villains: Mad Grey Dawn"
+          },
+          {
+            "n": 16,
+            "title": "Prisioneiros",
+            "aired": "2016-03-28",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wrath of the Villains: Prisoners"
+          },
+          {
+            "n": 17,
+            "title": "Floresta",
+            "aired": "2016-04-11",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wrath of the Villains: Into the Woods"
+          },
+          {
+            "n": 18,
+            "title": "Fazendo Pinowood",
+            "aired": "2016-04-18",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wrath of the Villains: Pinewood"
+          },
+          {
+            "n": 19,
+            "title": "Azrael",
+            "aired": "2016-05-02",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wrath of the Villains: Azrael"
+          },
+          {
+            "n": 20,
+            "title": "Separado",
+            "aired": "2016-05-09",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wrath of the Villains: Unleashed"
+          },
+          {
+            "n": 21,
+            "title": "Uma Legião de Horrores",
+            "aired": "2016-05-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wrath of the Villains: A Legion of Horribles"
+          },
+          {
+            "n": 22,
+            "title": "Transferência",
+            "aired": "2016-05-23",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Wrath of the Villains: Transference"
+          }
+        ]
+      },
+      {
+        "id": "temporada-3",
+        "title": "Temporada 3",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Melhor Reinar no Inferno",
+            "aired": "2016-09-19",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: Better to Reign in Hell..."
+          },
+          {
+            "n": 2,
+            "title": "Queimem a Bruxa",
+            "aired": "2016-09-26",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: Burn the Witch"
+          },
+          {
+            "n": 3,
+            "title": "Olhe Nos Meus Olhos",
+            "aired": "2016-10-03",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: Look Into My Eyes"
+          },
+          {
+            "n": 4,
+            "title": "O Nascer de Um Novo Dia",
+            "aired": "2016-10-10",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: New Day Rising"
+          },
+          {
+            "n": 5,
+            "title": "Qualquer Coisa Por Você",
+            "aired": "2016-10-17",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: Anything for You"
+          },
+          {
+            "n": 6,
+            "title": "Siga o Coelho Branco",
+            "aired": "2016-10-24",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: Follow the White Rabbit"
+          },
+          {
+            "n": 7,
+            "title": "A Rainha Vermelha",
+            "aired": "2016-10-31",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: Red Queen"
+          },
+          {
+            "n": 8,
+            "title": "Rastro de Sangue",
+            "aired": "2016-11-07",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: Blood Rush"
+          },
+          {
+            "n": 9,
+            "title": "O Executor",
+            "aired": "2016-11-14",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: The Executioner"
+          },
+          {
+            "n": 10,
+            "title": "Bomba-relógio",
+            "aired": "2016-11-21",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: Time Bomb"
+          },
+          {
+            "n": 11,
+            "title": "O Monstro do Ciúme",
+            "aired": "2016-11-28",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: Beware the Green-Eyed Monster"
+          },
+          {
+            "n": 12,
+            "title": "Fantasmas",
+            "aired": "2017-01-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: Ghosts"
+          },
+          {
+            "n": 13,
+            "title": "Sorria Para a Câmera",
+            "aired": "2017-01-23",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: Smile Like You Mean It"
+          },
+          {
+            "n": 14,
+            "title": "A Sensível Arte de Fazer Inimigos",
+            "aired": "2017-01-30",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Mad City: The Gentle Art of Making Enemies"
+          },
+          {
+            "n": 15,
+            "title": "Como Nasceu o Charada",
+            "aired": "2017-04-24",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Heroes Rise: How the Riddler Got His Name"
+          },
+          {
+            "n": 16,
+            "title": "Delicadas e Sombrias Obsessões",
+            "aired": "2017-05-01",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Heroes Rise: These Delicate and Dark Obsessions"
+          },
+          {
+            "n": 17,
+            "title": "A Charada Filosofal",
+            "aired": "2017-05-08",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Heroes Rise: The Primal Riddle"
+          },
+          {
+            "n": 18,
+            "title": "Pavio Curto",
+            "aired": "2017-05-15",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Heroes Rise: Light the Wick"
+          },
+          {
+            "n": 19,
+            "title": "Todos Serão Julgados",
+            "aired": "2017-05-22",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Heroes Rise: All Will Be Judged"
+          },
+          {
+            "n": 20,
+            "title": "Relação de Amor",
+            "aired": "2017-05-29",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Heroes Rise: Pretty Hate Machine"
+          },
+          {
+            "n": 21,
+            "title": "Chamado do Destino",
+            "aired": "2017-06-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Heroes Rise: Destiny Calling"
+          },
+          {
+            "n": 22,
+            "title": "Alma Pesada",
+            "aired": "2017-06-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Heroes Rise: Heavydirtysoul"
+          }
+        ]
+      },
+      {
+        "id": "temporada-4",
+        "title": "Temporada 4",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Pax Penguina",
+            "aired": "2017-09-21",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: Pax Penguina"
+          },
+          {
+            "n": 2,
+            "title": "O Ceifador de Medo",
+            "aired": "2017-09-28",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: The Fear Reaper"
+          },
+          {
+            "n": 3,
+            "title": "Por Trás das Máscaras",
+            "aired": "2017-10-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: They Who Hide Behind Masks"
+          },
+          {
+            "n": 4,
+            "title": "A Cabeça do Demônio",
+            "aired": "2017-10-12",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: The Demon's Head"
+          },
+          {
+            "n": 5,
+            "title": "O Caminho da Lâmina",
+            "aired": "2017-10-19",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: The Blade's Path"
+          },
+          {
+            "n": 6,
+            "title": "Tarde Com os Porcos",
+            "aired": "2017-10-26",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: Hog Day Afternoon"
+          },
+          {
+            "n": 7,
+            "title": "Um Dia na Narrows",
+            "aired": "2017-11-02",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: A Day in the Narrows"
+          },
+          {
+            "n": 8,
+            "title": "Não Bata em Você",
+            "aired": "2017-11-09",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: Stop Hitting Yourself"
+          },
+          {
+            "n": 9,
+            "title": "Deixe-os Comer Torta",
+            "aired": "2017-11-16",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: Let Them Eat Pie"
+          },
+          {
+            "n": 10,
+            "title": "Coisas que Explodem",
+            "aired": "2017-11-30",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: Things That Go Boom"
+          },
+          {
+            "n": 11,
+            "title": "A Rainha Derruba o Cavalo",
+            "aired": "2017-12-07",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: Queen Takes Knight"
+          },
+          {
+            "n": 12,
+            "title": "Pedaços de Um Espelho Quebrado",
+            "aired": "2018-03-01",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: Pieces of a Broken Mirror"
+          },
+          {
+            "n": 13,
+            "title": "Uma Linda Escuridão",
+            "aired": "2018-03-08",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: A Beautiful Darkness"
+          },
+          {
+            "n": 14,
+            "title": "Reencontro",
+            "aired": "2018-03-15",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: Reunion"
+          },
+          {
+            "n": 15,
+            "title": "O Barco Afundado e o Grande Aplauso",
+            "aired": "2018-03-22",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: The Sinking Ship the Grand Applause"
+          },
+          {
+            "n": 16,
+            "title": "Uma das Minhas Três Sopas",
+            "aired": "2018-03-29",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: One of My Three Soups"
+          },
+          {
+            "n": 17,
+            "title": "Reunião de Negócios Obrigatória",
+            "aired": "2018-04-05",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: Mandatory Brunch Meeting"
+          },
+          {
+            "n": 18,
+            "title": "Isso é Entretenimento",
+            "aired": "2018-04-12",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: That's Entertainment"
+          },
+          {
+            "n": 19,
+            "title": "Até a Morte e Além",
+            "aired": "2018-04-19",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: To Our Deaths and Beyond"
+          },
+          {
+            "n": 20,
+            "title": "Aquele Velho Cadáver",
+            "aired": "2018-05-03",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: That Old Corpse"
+          },
+          {
+            "n": 21,
+            "title": "Um Dia Ruim",
+            "aired": "2018-05-10",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: One Bad Day"
+          },
+          {
+            "n": 22,
+            "title": "Terra de Ninguém",
+            "aired": "2018-05-17",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "A Dark Knight: No Man's Land"
+          }
+        ]
+      },
+      {
+        "id": "temporada-5",
+        "title": "Temporada 5",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Ano Zero",
+            "aired": "2019-01-03",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Year Zero"
+          },
+          {
+            "n": 2,
+            "title": "Invasores",
+            "aired": "2019-01-10",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Trespassers"
+          },
+          {
+            "n": 3,
+            "title": "Pinguim, Nosso Herói",
+            "aired": "2019-01-17",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Penguin, Our Hero"
+          },
+          {
+            "n": 4,
+            "title": "Ruínas",
+            "aired": "2019-01-24",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Ruin"
+          },
+          {
+            "n": 5,
+            "title": "Primeiro, a Ordem",
+            "aired": "2019-01-31",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Pena Dura"
+          },
+          {
+            "n": 6,
+            "title": "13 Pontos",
+            "aired": "2019-02-14",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "13 Stitches"
+          },
+          {
+            "n": 7,
+            "title": "Perigo no Ar",
+            "aired": "2019-02-21",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Ace Chemicals"
+          },
+          {
+            "n": 8,
+            "title": "Nada Mais Surpreende",
+            "aired": "2019-02-28",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "Nothing's Shocking"
+          },
+          {
+            "n": 9,
+            "title": "O Julgamento de Jim Gordon",
+            "aired": "2019-03-07",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Trial of Jim Gordon"
+          },
+          {
+            "n": 10,
+            "title": "Virei Bane",
+            "aired": "2019-03-21",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "I Am Bane"
+          },
+          {
+            "n": 11,
+            "title": "Fizeram o Quê?",
+            "aired": "2019-04-18",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "They Did What?"
+          },
+          {
+            "n": 12,
+            "title": "O Começo",
+            "aired": "2019-04-25",
+            "watched": true,
+            "duration": 60,
+            "titleOriginal": "The Beginning..."
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 100,
+    "totalSpecials": 0
+  }
+]

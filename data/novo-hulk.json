@@ -1,0 +1,154 @@
+[
+  {
+    "id": "hulk",
+    "title": "Hulk",
+    "titleOriginal": "Hulk",
+    "type": "filme",
+    "year": 2003,
+    "runtime": 138,
+    "aired": "2003-06-20",
+    "studio": "Universal Pictures",
+    "creator": "Ang Lee",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "O geneticista Bruce Banner trabalha em Berkeley tentando entender a mutação que carrega no próprio DNA, resultado dos experimentos do pai. Um acidente com radiação muda tudo: sempre que a raiva toma conta, ele se transforma em uma criatura verde de força descomunal. Caçado pelo Exército e por um pai que volta do passado, Bruce precisa proteger Betty e encontrar uma forma de controlar a fera que vive dentro dele.",
+    "art": "blood",
+    "accent": "#4c8c2b",
+    "cover": "assets/covers/hulk.jpg",
+    "cast": [
+      {
+        "name": "Bruce Banner",
+        "va": "Eric Bana"
+      },
+      {
+        "name": "Betty Ross",
+        "va": "Jennifer Connelly"
+      },
+      {
+        "name": "General Thaddeus \"Thunderbolt\" Ross",
+        "va": "Sam Elliott"
+      },
+      {
+        "name": "Glenn Talbot",
+        "va": "Josh Lucas"
+      },
+      {
+        "name": "David Banner",
+        "va": "Nick Nolte"
+      },
+      {
+        "name": "Edith Banner",
+        "va": "Cara Buono"
+      },
+      {
+        "name": "Harper",
+        "va": "Kevin Rankin"
+      },
+      {
+        "name": "David Banner (jovem)",
+        "va": "Paul Kersey"
+      },
+      {
+        "name": "Ross (jovem)",
+        "va": "Todd Tesen"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Hulk",
+            "titleOriginal": "Hulk",
+            "aired": "2003-06-20",
+            "watched": true,
+            "duration": 138
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "o-incrivel-hulk",
+    "title": "O Incrível Hulk",
+    "titleOriginal": "The Incredible Hulk",
+    "type": "filme",
+    "year": 2008,
+    "runtime": 112,
+    "aired": "2008-06-13",
+    "studio": "Universal Pictures · Marvel Studios",
+    "creator": "Louis Leterrier",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Bruce Banner vive escondido em favelas e fábricas, aprendendo a controlar a raiva enquanto procura a cura para a mutação que o transforma no Hulk. A rotina muda quando o Exército descobre seu paradeiro e envia uma equipe liderada pelo implacável Emil Blonsky. Bruce foge de volta aos Estados Unidos em busca de Betty Ross e do cientista que pode ajudá-lo. Encurralado, ele terá de decidir se o monstro é uma maldição ou a única arma capaz de enfrentar uma ameaça ainda maior.",
+    "art": "blood",
+    "accent": "#2f7d32",
+    "cover": "assets/covers/o-incrivel-hulk.jpg",
+    "cast": [
+      {
+        "name": "Bruce Banner",
+        "va": "Edward Norton"
+      },
+      {
+        "name": "Betty Ross",
+        "va": "Liv Tyler"
+      },
+      {
+        "name": "Emil Blonsky",
+        "va": "Tim Roth"
+      },
+      {
+        "name": "General Thaddeus \"Thunderbolt\" Ross",
+        "va": "William Hurt"
+      },
+      {
+        "name": "Samuel Sterns",
+        "va": "Tim Blake Nelson"
+      },
+      {
+        "name": "Leonard",
+        "va": "Ty Burrell"
+      },
+      {
+        "name": "Major Kathleen Sparr",
+        "va": "Christina Cabot"
+      },
+      {
+        "name": "General Joe Greller",
+        "va": "Peter Mensah"
+      },
+      {
+        "name": "Voz do Hulk",
+        "va": "Lou Ferrigno"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "O Incrível Hulk",
+            "titleOriginal": "The Incredible Hulk",
+            "aired": "2008-06-13",
+            "watched": true,
+            "duration": 112
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

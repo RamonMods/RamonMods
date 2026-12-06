@@ -170,6 +170,12 @@
     return (anime.genres || []).map(slug).filter(Boolean);
   }
 
+  const GENEROS_INFANTIS = new Set(["animacao", "infantil", "familia"]);
+
+  function ehInfantil(anime) {
+    return generoSlugs(anime).some((g) => GENEROS_INFANTIS.has(g));
+  }
+
   function duracaoTotal(anime) {
     return episodiosDe(anime)
       .filter((ep) => !ep.upcoming)
@@ -460,7 +466,7 @@
     const genero = params.get("genero");
     const q = params.get("q");
     if (status && (status === "all" || Object.hasOwn(STATUS, status))) estado.status = status;
-    if (tipo && (tipo === "all" || Object.hasOwn(TIPOS, tipo))) estado.tipo = tipo;
+    if (tipo && (tipo === "all" || tipo === "infantil" || Object.hasOwn(TIPOS, tipo))) estado.tipo = tipo;
     if (genero) estado.genero = genero === "all" ? "all" : slug(genero);
     if (q !== null) {
       estado.q = q;
@@ -568,6 +574,7 @@
         anime.studio,
         anime.creator,
         TIPOS[tipoDe(anime)],
+        ehInfantil(anime) ? "Infantil" : "",
         ...(anime.genres || []),
         ...(anime.cast || []).map((p) => `${p.name} ${p.va || ""} ${p.role || ""}`)
       ].join(" ")
@@ -581,7 +588,13 @@
   function filtrar() {
     return estado.animes.filter((anime) => {
       if (estado.status !== "all" && statusDe(anime) !== estado.status) return false;
-      if (estado.tipo !== "all" && tipoDe(anime) !== estado.tipo) return false;
+      if (estado.tipo !== "all") {
+        if (estado.tipo === "infantil") {
+          if (!ehInfantil(anime)) return false;
+        } else if (tipoDe(anime) !== estado.tipo) {
+          return false;
+        }
+      }
       if (estado.genero !== "all" && !generoSlugs(anime).includes(estado.genero)) return false;
       return buscar(anime, estado.q);
     });
@@ -724,7 +737,8 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
       "tipo-all": lista.length,
       "tipo-anime": lista.filter((a) => tipoDe(a) === "anime").length,
       "tipo-serie": lista.filter((a) => tipoDe(a) === "serie").length,
-      "tipo-filme": lista.filter((a) => tipoDe(a) === "filme").length
+      "tipo-filme": lista.filter((a) => tipoDe(a) === "filme").length,
+      "tipo-infantil": lista.filter(ehInfantil).length
     };
     $$("[data-count]").forEach((el) => {
       const chave = el.dataset.count;
@@ -962,7 +976,7 @@ ${capa}
       : `<div class="detail-poster-fallback" aria-hidden="true"><span class="detail-poster-year">${escapar(anoLabel(anime))}</span><span class="detail-poster-num">${p.total}</span><span class="detail-poster-label">${ehFilme ? "minutos" : "episódios"}</span><span class="detail-poster-mark">${escapar(iniciais(anime.title))}</span></div>`;
     const primeiroEp = (anime.seasons[0]?.episodes || [])[0] || { n: 1, title: anime.title, watched: false, aired: null };
     const listaTemporadas = ehFilme
-      ? `<div class="movie-box">${episodioHTML("filme", primeiroEp, { filme: true })}</div>`
+      ? ""
       : `<div class="season-list">${temporadas.map((season, i) => temporadaHTML(season, i === 0)).join("")}</div>`;
     const meta = ehFilme
       ? `<div><dt>Tipo</dt><dd>${TIPOS[tipo]}</dd></div>${anime.year ? `<div><dt>Ano</dt><dd>${escapar(anoLabel(anime))}</dd></div>` : ""}${anime.studio ? `<div><dt>Estúdio</dt><dd>${escapar(anime.studio)}</dd></div>` : ""}${Number(anime.runtime) ? `<div><dt>Duração</dt><dd>${anime.runtime} min</dd></div>` : ""}<div><dt>Progresso</dt><dd id="detail-progress-text">${p.vistos} de ${p.total} · ${p.pct}%</dd></div>`
@@ -1001,10 +1015,10 @@ ${capa}
 
 ${elenco ? `<section class="detail-cast"><h2>Elenco principal</h2><ul class="detail-cast-list">${elenco}</ul></section>` : ""}
 
-<section class="detail-seasons">
-  <div class="detail-seasons-head"><h2>${ehFilme ? "Filme" : "Temporadas e episódios"}</h2><span class="js-season-hint">${p.vistos}/${p.total} marcados</span></div>
+${ehFilme ? "" : `<section class="detail-seasons">
+  <div class="detail-seasons-head"><h2>Temporadas e episódios</h2><span class="js-season-hint">${p.vistos}/${p.total} marcados</span></div>
   ${listaTemporadas}
-</section>
+</section>`}
 </div>`;
   }
 
