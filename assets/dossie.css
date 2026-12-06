@@ -421,6 +421,8 @@
   .detail-hero { grid-template-columns: 1fr; gap: 1.25rem; }
   .detail-poster { max-width: 16rem; }
   .detail-title { font-size: clamp(1.6rem, 7vw, 2.4rem); }
+  .season-title { white-space: nowrap; }
+  .season-count { display: none; }
   .ep-row { grid-template-columns: 1.25rem 1.75rem 3.25rem minmax(0, 1fr); gap: .5rem; }
   .ep-row.sem-thumb { grid-template-columns: 1.25rem 1.75rem minmax(0, 1fr); }
   .ep-thumb { width: 3.25rem; }
