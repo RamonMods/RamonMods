@@ -616,17 +616,12 @@ fieldset.catalog-filters {
   [data-site] .catalog-search input { font-size: max(var(--fs-small, .875rem), 1rem); }
   .catalog-kbd { display: none; }
 
-  /* filtros: uma linha rolável por grupo, alvo de toque maior */
+  /* filtros: quebram em linhas, sem corte nas bordas */
   .catalog-filters {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scrollbar-width: none;
-    margin-inline: -.125rem;
-    padding: 0 .125rem .125rem;
-    -webkit-overflow-scrolling: touch;
+    flex-wrap: wrap;
+    overflow: visible;
+    gap: .375rem;
   }
-  .catalog-filters::-webkit-scrollbar { display: none; }
   .catalog-filters button {
     flex: 0 0 auto;
     min-height: 2.25rem;
