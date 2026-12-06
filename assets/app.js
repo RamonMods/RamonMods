@@ -152,7 +152,7 @@
   }
 
   function progresso(anime) {
-    const eps = episodiosDe(anime).filter((ep) => !ep.upcoming);
+    const eps = episodiosDe(anime);
     const total = eps.length;
     const vistos = eps.filter((ep) => ep.watched).length;
     const pct = total ? Math.round((vistos / total) * 100) : 0;
@@ -182,12 +182,14 @@
   function estatisticas() {
     const itens = estado.animes;
     let eps = 0;
+    let emBreve = 0;
     let temporadas = 0;
     let minutos = 0;
     let personagens = 0;
     for (const anime of itens) {
       const lista = episodiosDe(anime);
-      eps += lista.filter((ep) => !ep.upcoming).length;
+      eps += lista.length;
+      emBreve += lista.filter((ep) => ep.upcoming).length;
       temporadas += (anime.seasons || []).length;
       minutos += duracaoTotal(anime);
       personagens += (anime.cast || []).length;
@@ -195,6 +197,7 @@
     return {
       itens: itens.length,
       eps,
+      emBreve,
       temporadas,
       minutos,
       personagens,
@@ -734,7 +737,7 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
     const el = $("#hero-stats");
     if (!el) return;
     const s = estatisticas();
-    el.textContent = `${s.itens} ${s.itens === 1 ? "título" : "títulos"}, ${s.eps} ${s.eps === 1 ? "episódio" : "episódios"}, ${s.temporadas} ${s.temporadas === 1 ? "temporada" : "temporadas"} e ${s.personagens} ${s.personagens === 1 ? "personagem" : "personagens"}.`;
+    el.textContent = `${s.itens} ${s.itens === 1 ? "título" : "títulos"}, ${s.eps} ${s.eps === 1 ? "episódio" : "episódios"}${s.emBreve ? ` (${s.emBreve} em breve)` : ""}, ${s.temporadas} ${s.temporadas === 1 ? "temporada" : "temporadas"} e ${s.personagens} ${s.personagens === 1 ? "personagem" : "personagens"}.`;
   }
 
   const ARTES_STATUS = {
@@ -920,7 +923,7 @@ ${capa}
 <summary>
 <span class="season-title">${escapar(season.title)}</span>
 <span class="season-count">${lancados.length} eps${emBreve ? ` · ${emBreve} em breve` : ""}</span>
-<span class="season-progress js-season-progress">${vistos}/${lancados.length}</span>
+<span class="season-progress js-season-progress">${vistos}/${eps.length}</span>
 </summary>
 <div class="season-body">${eps.map((ep, i) => episodioHTML(season.id, ep, { especial: especiais, numeroEspecial: i + 1 })).join("")}</div>
 </details>`;
