@@ -345,6 +345,13 @@
   .guia { padding-bottom: 2rem; }
   .guia-sec { padding-top: 1.75rem; }
   .guia-card { padding: .75rem; }
+  .detail-guide-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+    padding-bottom: 0;
+  }
+  .guia-busca input { font-size: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .detail-guide-link { transition: none; }

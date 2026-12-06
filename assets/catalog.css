@@ -361,12 +361,9 @@ fieldset.catalog-filters {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(1, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   border-top: 1px solid var(--border);
   border-left: 1px solid var(--border);
-}
-@media (min-width: 40.0625rem) {
-  .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 60.0625rem) {
   .catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -607,12 +604,100 @@ fieldset.catalog-filters {
 
 /* ---------- mobile ---------- */
 @media (max-width: 40rem) {
-  [data-site][data-page="home"] [data-component="hero"] h1 { line-height: 1.1; }
+  [data-site][data-page="home"] [data-component="hero"] h1 {
+    font-size: clamp(1.875rem, 8.2vw, 2.4rem);
+    line-height: 1.08;
+    letter-spacing: -.045em;
+  }
+  [data-site][data-page="home"] [data-component="hero"] p {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
   [data-site] .catalog-search input { font-size: max(var(--fs-small, .875rem), 1rem); }
-  .catalog-filters button { padding: .5rem; }
-  [data-site] [data-component="tools"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .catalog-kbd { display: none; }
+
+  /* filtros: uma linha rolável por grupo, alvo de toque maior */
+  .catalog-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    margin-inline: -.125rem;
+    padding: 0 .125rem .125rem;
+    -webkit-overflow-scrolling: touch;
+  }
+  .catalog-filters::-webkit-scrollbar { display: none; }
+  .catalog-filters button {
+    flex: 0 0 auto;
+    min-height: 2.25rem;
+    padding: .625rem .75rem;
+    font-size: .75rem;
+  }
+  .catalog-filter-title { margin-bottom: .25rem; }
+  [data-site] .catalog-clear-filters {
+    height: 2.25rem;
+    padding: 0 .875rem 0 .75rem;
+    font-size: .75rem;
+  }
+
+  /* cards do catálogo: grade 2 colunas, texto enxuto */
+  .anime-card-body { padding: .625rem; gap: .3rem; }
+  .anime-card h3 {
+    font-size: .875rem;
+    line-height: 1.25;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .anime-card p,
+  .anime-card .catalog-card-tags { display: none; }
+  .anime-card .catalog-card-head { font-size: .5625rem; gap: .25rem; }
+  .anime-card .catalog-card-tipo,
+  .anime-card .catalog-card-origem { font-size: .5625rem; }
+  .anime-card .catalog-card-tipo { padding: .1875rem .3125rem; }
+  .anime-card .catalog-card-origem { padding: 0; border: 0; }
+  .anime-card-progress { font-size: .5625rem; gap: .375rem; }
+  .anime-card .catalog-card-meta { font-size: .5625rem; gap: .25rem; padding-top: .375rem; }
+  .anime-card .catalog-card-meta .catalog-card-cat {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    line-height: 1.2;
+  }
+  .anime-card .catalog-card-arrow { width: 1.25rem; height: 1.25rem; }
+  .anime-status {
+    left: .375rem;
+    bottom: .375rem;
+    font-size: .5625rem;
+    padding: .25rem .375rem .25rem .3125rem;
+  }
+  .anime-status-icon { width: .6875rem; height: .6875rem; }
+
+  /* carrossel: setas maiores e card com espiada do próximo */
+  [data-site] [data-component="carousel-arrows"] button { width: 2.5rem; height: 2.5rem; }
   [data-site] [data-component="products"] [data-slot="media"] {
     aspect-ratio: 16 / 10;
+  }
+  [data-site][data-page="home"] [data-slot="grid"] [data-component="tools"][data-tiles="icon"] {
+    display: flex !important;
+    flex-wrap: wrap;
+  }
+  [data-site][data-page="home"] [data-slot="grid"] [data-component="tools"][data-tiles="icon"] > li {
+    flex: 1 1 45%;
+    grid-column: auto !important;
+    min-width: 0;
+    width: auto !important;
+    height: auto !important;
+    min-height: 3.5rem;
+    padding: .75rem .625rem;
+  }
+  [data-site] [data-component="tools"] [data-slot="name"] { font-size: .75rem; overflow-wrap: anywhere; }
+  [data-site][data-page="home"] [data-slot="grid"] [data-component="tools"][data-tiles="icon"] [data-slot="name"] {
+    white-space: normal;
+    max-width: 100%;
+    line-height: 1.25;
+    text-align: center;
   }
 }
 
