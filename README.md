@@ -28,7 +28,7 @@ O arquivo é local: fica salvo neste navegador. Nenhuma conta, nenhum servidor, 
 2. **Marque os episódios** — cada checkbox salva o progresso no `localStorage` deste navegador. Pode marcar tudo, desmarcar ou voltar episódio por episódio.
 3. **Veja o status** — o cartão e o dossiê mudam de cor sozinhos: verde para 100%, laranja para parcial e vermelho para zero episódios vistos.
 
-Episódios ainda não lançados entram na conta como pendentes. Por isso uma temporada com episódios futuros não fica verde: ela continua em andamento até o último episódio ir ao ar e ser marcado.
+Episódios ainda não lançados aparecem com data, imagem e selo "EM BREVE", mas não entram na conta do progresso: a temporada fica verde quando todos os episódios lançados forem marcados.
 
 ## Ficha técnica
 
@@ -37,18 +37,18 @@ Números, estúdios, gêneros e anos do que já entrou no arquivo.
 | Item | Valor |
 | --- | --- |
 | Títulos | 2 (1 anime, 1 série) |
-| Episódios | 116 (112 lançados + 4 em breve) |
+| Episódios | 112 lançados (+ 4 em breve) |
 | Temporadas | 9 |
 | Personagens | 24 |
 | Tempo de tela | 54 h 13 min |
-| Assistidos | 1 |
+| Assistidos | 2 |
 | Estúdios | WIT Studio · MAPPA, Showtime · Paramount+ |
 | Gêneros | Ação, Crime, Drama, Fantasia sombria, Mistério, Suspense |
 | Anos | 2013–2026 |
 
 ## Sobre o arquivo
 
-O arquivo reúne 2 títulos (1 anime, 1 série), 116 episódios e 9 temporadas, com progresso salvo no navegador.
+O arquivo reúne 2 títulos (1 anime, 1 série), 112 episódios e 9 temporadas, com progresso salvo no navegador.
 
 Os dados ficam em `data/animes.json`. O progresso e os títulos adicionados ficam neste navegador. O código do site fica no [repositório RamonMods](https://github.com/RamonMods/RamonMods).
 
