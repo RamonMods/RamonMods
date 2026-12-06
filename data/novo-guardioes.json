@@ -1,0 +1,74 @@
+[
+  {
+    "id": "a-origem-dos-guardioes",
+    "title": "A Origem dos Guardiões",
+    "titleOriginal": "Rise of the Guardians",
+    "type": "filme",
+    "year": 2012,
+    "runtime": 97,
+    "studio": "DreamWorks Animation",
+    "creator": "Peter Ramsey",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Jack Frost, um espírito do inverno invisível aos olhos das crianças, é recrutado pelos Guardiões — Papai Noel, Coelhinho da Páscoa, Fada do Dente e Sandman — para deter o Pesadelo, que quer espalhar medo pelo mundo.",
+    "art": "moon",
+    "accent": "#3f6f8f",
+    "cover": "assets/covers/a-origem-dos-guardioes.jpg",
+    "cast": [
+      {
+        "name": "Jack Frost",
+        "va": "Chris Pine"
+      },
+      {
+        "name": "Pitch",
+        "va": "Jude Law"
+      },
+      {
+        "name": "North",
+        "va": "Alec Baldwin"
+      },
+      {
+        "name": "Bunny",
+        "va": "Hugh Jackman"
+      },
+      {
+        "name": "Tooth",
+        "va": "Isla Fisher"
+      },
+      {
+        "name": "Jamie",
+        "va": "Dakota Goyo"
+      },
+      {
+        "name": "Sandy",
+        "va": "Sem voz"
+      },
+      {
+        "name": "Sophie",
+        "va": "Georgie Grieve"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "A Origem dos Guardiões",
+            "titleOriginal": "Rise of the Guardians",
+            "aired": "2012-11-21",
+            "watched": true,
+            "duration": 97
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "id": "meu-malvado-favorito",
+    "title": "Meu Malvado Favorito",
+    "titleOriginal": "Despicable Me",
+    "type": "filme",
+    "year": 2010,
+    "runtime": 95,
+    "studio": "Illumination Entertainment · Universal Pictures",
+    "creator": "Pierre Coffin e Chris Renaud",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Aventura"
+    ],
+    "synopsis": "Gru, um supervilão orgulhoso, planeja roubar a Lua para provar seu valor. Para isso, adota três órfãs — Margo, Edith e Agnes — e descobre que elas podem mudar seus planos e seu coração.",
+    "art": "city",
+    "accent": "#d4a017",
+    "cover": "assets/covers/meu-malvado-favorito.jpg",
+    "cast": [
+      {
+        "name": "Gru",
+        "va": "Steve Carell"
+      },
+      {
+        "name": "Vector",
+        "va": "Jason Segel"
+      },
+      {
+        "name": "Dr. Nefario",
+        "va": "Russell Brand"
+      },
+      {
+        "name": "Margo",
+        "va": "Miranda Cosgrove"
+      },
+      {
+        "name": "Edith",
+        "va": "Dana Gaier"
+      },
+      {
+        "name": "Agnes",
+        "va": "Elsie Fisher"
+      },
+      {
+        "name": "Mãe do Gru",
+        "va": "Julie Andrews"
+      },
+      {
+        "name": "Sr. Perkins",
+        "va": "Will Arnett"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Meu Malvado Favorito",
+            "titleOriginal": "Despicable Me",
+            "aired": "2010-07-09",
+            "watched": true,
+            "duration": 95
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "meu-malvado-favorito-2",
+    "title": "Meu Malvado Favorito 2",
+    "titleOriginal": "Despicable Me 2",
+    "type": "filme",
+    "year": 2013,
+    "runtime": 98,
+    "studio": "Illumination Entertainment · Universal Pictures",
+    "creator": "Pierre Coffin e Chris Renaud",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Aventura"
+    ],
+    "synopsis": "Gru deixa a vida de vilão e é recrutado pela Liga Antivilões para investigar um cientista misterioso. Ao lado da agente Lucy Wilde, ele enfrenta o vilão El Macho e os Minions viram alvos.",
+    "art": "city",
+    "accent": "#d4a017",
+    "cover": "assets/covers/meu-malvado-favorito-2.jpg",
+    "cast": [
+      {
+        "name": "Gru",
+        "va": "Steve Carell"
+      },
+      {
+        "name": "Lucy Wilde",
+        "va": "Kristen Wiig"
+      },
+      {
+        "name": "El Macho",
+        "va": "Benjamin Bratt"
+      },
+      {
+        "name": "Dr. Nefario",
+        "va": "Russell Brand"
+      },
+      {
+        "name": "Margo",
+        "va": "Miranda Cosgrove"
+      },
+      {
+        "name": "Edith",
+        "va": "Dana Gaier"
+      },
+      {
+        "name": "Agnes",
+        "va": "Elsie Fisher"
+      },
+      {
+        "name": "Silas Ramsbottom",
+        "va": "Steve Coogan"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Meu Malvado Favorito 2",
+            "titleOriginal": "Despicable Me 2",
+            "aired": "2013-07-03",
+            "watched": true,
+            "duration": 98
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "meu-malvado-favorito-3",
+    "title": "Meu Malvado Favorito 3",
+    "titleOriginal": "Despicable Me 3",
+    "type": "filme",
+    "year": 2017,
+    "runtime": 90,
+    "studio": "Illumination Entertainment · Universal Pictures",
+    "creator": "Kyle Balda e Pierre Coffin",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Aventura"
+    ],
+    "synopsis": "Gru é demitido da Liga Antivilões e descobre que tem um irmão gêmeo, Dru, que quer seguir os passos do pai vilão. Juntos, eles enfrentam Balthazar Bratt, um ex-astro infantil dos anos 80.",
+    "art": "city",
+    "accent": "#d4a017",
+    "cover": "assets/covers/meu-malvado-favorito-3.jpg",
+    "cast": [
+      {
+        "name": "Gru",
+        "va": "Steve Carell"
+      },
+      {
+        "name": "Dru",
+        "va": "Steve Carell"
+      },
+      {
+        "name": "Lucy Wilde",
+        "va": "Kristen Wiig"
+      },
+      {
+        "name": "Balthazar Bratt",
+        "va": "Trey Parker"
+      },
+      {
+        "name": "Margo",
+        "va": "Miranda Cosgrove"
+      },
+      {
+        "name": "Edith",
+        "va": "Dana Gaier"
+      },
+      {
+        "name": "Agnes",
+        "va": "Elsie Fisher"
+      },
+      {
+        "name": "Valerie Da Vinci",
+        "va": "Jenny Slate"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Meu Malvado Favorito 3",
+            "titleOriginal": "Despicable Me 3",
+            "aired": "2017-06-30",
+            "watched": true,
+            "duration": 90
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "meu-malvado-favorito-4",
+    "title": "Meu Malvado Favorito 4",
+    "titleOriginal": "Despicable Me 4",
+    "type": "filme",
+    "year": 2024,
+    "runtime": 94,
+    "studio": "Illumination Entertainment · Universal Pictures",
+    "creator": "Chris Renaud",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Aventura"
+    ],
+    "synopsis": "Gru e Lucy têm um novo filho, Gru Jr., e precisam se esconder de Maxime Le Mal, um vilão obcecado por insetos que escapou da prisão. A família se muda para uma cidade pacata, mas o passado os encontra.",
+    "art": "city",
+    "accent": "#d4a017",
+    "cover": "assets/covers/meu-malvado-favorito-4.jpg",
+    "cast": [
+      {
+        "name": "Gru",
+        "va": "Steve Carell"
+      },
+      {
+        "name": "Lucy Wilde",
+        "va": "Kristen Wiig"
+      },
+      {
+        "name": "Maxime Le Mal",
+        "va": "Will Ferrell"
+      },
+      {
+        "name": "Poppy Prescott",
+        "va": "Joey King"
+      },
+      {
+        "name": "Valentina",
+        "va": "Sofía Vergara"
+      },
+      {
+        "name": "Margo",
+        "va": "Miranda Cosgrove"
+      },
+      {
+        "name": "Edith",
+        "va": "Dana Gaier"
+      },
+      {
+        "name": "Agnes",
+        "va": "Madison Polan"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Meu Malvado Favorito 4",
+            "titleOriginal": "Despicable Me 4",
+            "aired": "2024-07-03",
+            "watched": true,
+            "duration": 94
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "minions",
+    "title": "Minions",
+    "titleOriginal": "Minions",
+    "type": "filme",
+    "year": 2015,
+    "runtime": 91,
+    "studio": "Illumination Entertainment · Universal Pictures",
+    "creator": "Kyle Balda e Pierre Coffin",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Aventura"
+    ],
+    "synopsis": "Os Minions existem desde o início dos tempos e sempre servem ao vilão mais poderoso. Cansados de viver sem um líder, Kevin, Stuart e Bob partem para encontrar Scarlet Overkill, a maior vilã dos anos 60.",
+    "art": "city",
+    "accent": "#d4a017",
+    "cover": "assets/covers/minions.jpg",
+    "cast": [
+      {
+        "name": "Kevin",
+        "va": "Pierre Coffin"
+      },
+      {
+        "name": "Stuart",
+        "va": "Pierre Coffin"
+      },
+      {
+        "name": "Bob",
+        "va": "Pierre Coffin"
+      },
+      {
+        "name": "Scarlet Overkill",
+        "va": "Sandra Bullock"
+      },
+      {
+        "name": "Herb Overkill",
+        "va": "Jon Hamm"
+      },
+      {
+        "name": "Rainha Elizabeth II",
+        "va": "Jennifer Saunders"
+      },
+      {
+        "name": "Professor Flux",
+        "va": "Steve Coogan"
+      },
+      {
+        "name": "Jovem Gru",
+        "va": "Steve Carell"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Minions",
+            "titleOriginal": "Minions",
+            "aired": "2015-07-10",
+            "watched": true,
+            "duration": 91
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "minions-a-origem-de-gru",
+    "title": "Minions: A Origem de Gru",
+    "titleOriginal": "Minions: The Rise of Gru",
+    "type": "filme",
+    "year": 2022,
+    "runtime": 87,
+    "studio": "Illumination Entertainment · Universal Pictures",
+    "creator": "Kyle Balda",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Aventura"
+    ],
+    "synopsis": "Nos anos 70, o jovem Gru sonha em entrar para os Viciosos 6, o grupo de vilões mais temido do mundo. Para provar seu valor, ele rouba um artefato poderoso e conta com a ajuda dos Minions.",
+    "art": "city",
+    "accent": "#d4a017",
+    "cover": "assets/covers/minions-a-origem-de-gru.jpg",
+    "cast": [
+      {
+        "name": "Gru",
+        "va": "Steve Carell"
+      },
+      {
+        "name": "Wild Knuckles",
+        "va": "Alan Arkin"
+      },
+      {
+        "name": "Belle Bottom",
+        "va": "Taraji P. Henson"
+      },
+      {
+        "name": "Master Chow",
+        "va": "Michelle Yeoh"
+      },
+      {
+        "name": "Kevin",
+        "va": "Pierre Coffin"
+      },
+      {
+        "name": "Stuart",
+        "va": "Pierre Coffin"
+      },
+      {
+        "name": "Bob",
+        "va": "Pierre Coffin"
+      },
+      {
+        "name": "Dr. Nefario",
+        "va": "Russell Brand"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Minions: A Origem de Gru",
+            "titleOriginal": "Minions: The Rise of Gru",
+            "aired": "2022-07-01",
+            "watched": true,
+            "duration": 87
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

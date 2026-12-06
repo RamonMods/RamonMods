@@ -36,19 +36,19 @@ Números, estúdios, gêneros e anos do que já entrou no arquivo.
 
 | Item | Valor |
 | --- | --- |
-| Títulos | 145 (138 filmes, 6 séries, 1 anime) |
-| Episódios | 736 (734 + 2 especiais; 4 em breve) |
-| Temporadas | 173 |
-| Personagens | 1.383 |
-| Tempo de tela | 693 h 5 min |
-| Assistidos | 143 |
-| Estúdios | 38 |
-| Gêneros | 16 |
-| Anos | 1966–2026 |
+| Títulos | 194 (186 filmes, 7 séries, 1 anime) |
+| Episódios | 793 (791 + 2 especiais; 4 em breve) |
+| Temporadas | 222 |
+| Personagens | 1.772 |
+| Tempo de tela | 824 h 45 min |
+| Assistidos | 192 |
+| Estúdios | 57 |
+| Gêneros | 18 |
+| Anos | 1966–2027 |
 
 ## Sobre o arquivo
 
-O arquivo reúne 145 títulos (138 filmes, 6 séries e 1 anime), 736 episódios (734 + 2 especiais) e 173 temporadas, com progresso salvo no navegador.
+O arquivo reúne 194 títulos (186 filmes, 7 séries e 1 anime), 793 episódios (791 + 2 especiais) e 222 temporadas, com progresso salvo no navegador.
 
 Os dados ficam em `data/animes.json`. O progresso e os títulos adicionados ficam neste navegador. O código do site fica no [repositório RamonMods](https://github.com/RamonMods/RamonMods).
 

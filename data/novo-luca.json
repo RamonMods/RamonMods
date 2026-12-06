@@ -1,0 +1,75 @@
+[
+  {
+    "id": "luca",
+    "title": "Luca",
+    "titleOriginal": "Luca",
+    "type": "filme",
+    "year": 2021,
+    "runtime": 95,
+    "studio": "Pixar Animation Studios · Walt Disney Pictures",
+    "creator": "Enrico Casarosa",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Luca, um jovem monstro marinho, vive na costa da Itália e sonha em conhecer o mundo dos humanos. Ao lado de Alberto, ele descobre a amizade, a Vespa e o segredo de que os dois viram humanos fora da água.",
+    "art": "moon",
+    "accent": "#1e88a8",
+    "cover": "assets/covers/luca.jpg",
+    "cast": [
+      {
+        "name": "Luca Paguro",
+        "va": "Jacob Tremblay"
+      },
+      {
+        "name": "Alberto Scorfano",
+        "va": "Jack Dylan Grazer"
+      },
+      {
+        "name": "Giulia Marcovaldo",
+        "va": "Emma Berman"
+      },
+      {
+        "name": "Massimo Marcovaldo",
+        "va": "Marco Barricelli"
+      },
+      {
+        "name": "Ercole Visconti",
+        "va": "Saverio Raimondo"
+      },
+      {
+        "name": "Daniela Paguro",
+        "va": "Maya Rudolph"
+      },
+      {
+        "name": "Lorenzo Paguro",
+        "va": "Jim Gaffigan"
+      },
+      {
+        "name": "Signora Marsigliese",
+        "va": "Sandy Martin"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Luca",
+            "titleOriginal": "Luca",
+            "aired": "2021-06-18",
+            "watched": true,
+            "duration": 95
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

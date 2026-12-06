@@ -1,0 +1,221 @@
+[
+  {
+    "id": "sonic-o-filme",
+    "title": "Sonic: O Filme",
+    "titleOriginal": "Sonic the Hedgehog",
+    "type": "filme",
+    "year": 2020,
+    "runtime": 99,
+    "studio": "Paramount Pictures · Sega Sammy Group · Original Film",
+    "creator": "Jeff Fowler",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família",
+      "Ficção científica"
+    ],
+    "synopsis": "Sonic, um ouriço azul com supervelocidade, foge para a Terra e se esconde em Green Hills. Ele faz amizade com o xerife Tom Wachowski e precisa escapar do Dr. Robotnik.",
+    "art": "speed",
+    "accent": "#1d5fa8",
+    "cover": "assets/covers/sonic-o-filme.jpg",
+    "cast": [
+      {
+        "name": "Sonic",
+        "va": "Ben Schwartz"
+      },
+      {
+        "name": "Tom Wachowski",
+        "va": "James Marsden"
+      },
+      {
+        "name": "Dr. Robotnik",
+        "va": "Jim Carrey"
+      },
+      {
+        "name": "Maddie Wachowski",
+        "va": "Tika Sumpter"
+      },
+      {
+        "name": "Wade Whipple",
+        "va": "Adam Pally"
+      },
+      {
+        "name": "Rachel",
+        "va": "Natasha Rothwell"
+      },
+      {
+        "name": "Comandante Walters",
+        "va": "Tom Butler"
+      },
+      {
+        "name": "Ozzie",
+        "va": "Frank C. Turner"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Sonic: O Filme",
+            "titleOriginal": "Sonic the Hedgehog",
+            "aired": "2020-02-14",
+            "watched": true,
+            "duration": 99
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "sonic-2-o-filme",
+    "title": "Sonic 2: O Filme",
+    "titleOriginal": "Sonic the Hedgehog 2",
+    "type": "filme",
+    "year": 2022,
+    "runtime": 122,
+    "studio": "Paramount Pictures · Sega Sammy Group · Original Film",
+    "creator": "Jeff Fowler",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família",
+      "Ficção científica"
+    ],
+    "synopsis": "Sonic e Tails se unem para impedir Robotnik, que volta da zona do cogumelo com Knuckles em busca da Esmeralda Mestre e de uma fonte de poder capaz de destruir o mundo.",
+    "art": "speed",
+    "accent": "#1d5fa8",
+    "cover": "assets/covers/sonic-2-o-filme.jpg",
+    "cast": [
+      {
+        "name": "Sonic",
+        "va": "Ben Schwartz"
+      },
+      {
+        "name": "Tom Wachowski",
+        "va": "James Marsden"
+      },
+      {
+        "name": "Dr. Robotnik",
+        "va": "Jim Carrey"
+      },
+      {
+        "name": "Tails",
+        "va": "Colleen O'Shaughnessey"
+      },
+      {
+        "name": "Knuckles",
+        "va": "Idris Elba"
+      },
+      {
+        "name": "Maddie Wachowski",
+        "va": "Tika Sumpter"
+      },
+      {
+        "name": "Rachel",
+        "va": "Natasha Rothwell"
+      },
+      {
+        "name": "Agente Stone",
+        "va": "Lee Majdoub"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Sonic 2: O Filme",
+            "titleOriginal": "Sonic the Hedgehog 2",
+            "aired": "2022-04-08",
+            "watched": true,
+            "duration": 122
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "sonic-3-o-filme",
+    "title": "Sonic 3: O Filme",
+    "titleOriginal": "Sonic the Hedgehog 3",
+    "type": "filme",
+    "year": 2024,
+    "runtime": 110,
+    "studio": "Paramount Pictures · Sega Sammy Group · Original Film",
+    "creator": "Jeff Fowler",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família",
+      "Ficção científica"
+    ],
+    "synopsis": "Sonic, Tails e Knuckles enfrentam Shadow, um experimento secreto com poderes semelhantes aos de Sonic, enquanto Robotnik e o avô Gerald planejam uma vingança contra a humanidade.",
+    "art": "speed",
+    "accent": "#1d5fa8",
+    "cover": "assets/covers/sonic-3-o-filme.jpg",
+    "cast": [
+      {
+        "name": "Sonic",
+        "va": "Ben Schwartz"
+      },
+      {
+        "name": "Tom Wachowski",
+        "va": "James Marsden"
+      },
+      {
+        "name": "Dr. Robotnik",
+        "va": "Jim Carrey"
+      },
+      {
+        "name": "Tails",
+        "va": "Colleen O'Shaughnessey"
+      },
+      {
+        "name": "Knuckles",
+        "va": "Idris Elba"
+      },
+      {
+        "name": "Shadow",
+        "va": "Keanu Reeves"
+      },
+      {
+        "name": "Maddie Wachowski",
+        "va": "Tika Sumpter"
+      },
+      {
+        "name": "Gerald Robotnik",
+        "va": "Jim Carrey"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Sonic 3: O Filme",
+            "titleOriginal": "Sonic the Hedgehog 3",
+            "aired": "2024-12-20",
+            "watched": true,
+            "duration": 110
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

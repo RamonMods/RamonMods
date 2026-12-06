@@ -1,0 +1,274 @@
+[
+  {
+    "id": "olhos-famintos",
+    "title": "Olhos Famintos",
+    "titleOriginal": "Jeepers Creepers",
+    "type": "filme",
+    "year": 2001,
+    "runtime": 90,
+    "studio": "United Artists · American Zoetrope",
+    "creator": "Victor Salva",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Mistério"
+    ],
+    "synopsis": "Os irmãos Trish e Darry voltam da faculdade e flagraram um motorista misterioso despejando corpos. A partir daí, são caçados pelo Creeper, uma criatura que se alimenta de partes humanas.",
+    "art": "blood",
+    "accent": "#6b1f1f",
+    "cover": "assets/covers/olhos-famintos.jpg",
+    "cast": [
+      {
+        "name": "Trish Jenner",
+        "va": "Gina Philips"
+      },
+      {
+        "name": "Darry Jenner",
+        "va": "Justin Long"
+      },
+      {
+        "name": "Creeper",
+        "va": "Jonathan Breck"
+      },
+      {
+        "name": "Jezelle Gay Hartman",
+        "va": "Patricia Belcher"
+      },
+      {
+        "name": "Sargento Tubbs",
+        "va": "Eileen Brennan"
+      },
+      {
+        "name": "Danny",
+        "va": "Brandon Smith"
+      },
+      {
+        "name": "Davis Tubbs",
+        "va": "Jon Beshara"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Olhos Famintos",
+            "titleOriginal": "Jeepers Creepers",
+            "aired": "2001-08-31",
+            "watched": true,
+            "duration": 90
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "olhos-famintos-2",
+    "title": "Olhos Famintos 2",
+    "titleOriginal": "Jeepers Creepers 2",
+    "type": "filme",
+    "year": 2003,
+    "runtime": 104,
+    "studio": "United Artists · American Zoetrope",
+    "creator": "Victor Salva",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Mistério"
+    ],
+    "synopsis": "O Creeper retorna e ataca um ônibus de estudantes. Um grupo de sobreviventes tenta escapar da criatura enquanto ela caça durante seus 23 dias de alimentação.",
+    "art": "blood",
+    "accent": "#6b1f1f",
+    "cover": "assets/covers/olhos-famintos-2.jpg",
+    "cast": [
+      {
+        "name": "Jack Taggart Sr.",
+        "va": "Ray Wise"
+      },
+      {
+        "name": "Minxie Hayes",
+        "va": "Nicki Aycox"
+      },
+      {
+        "name": "Izzy Bohen",
+        "va": "Travis Schiffner"
+      },
+      {
+        "name": "Creeper",
+        "va": "Jonathan Breck"
+      },
+      {
+        "name": "Tubbs",
+        "va": "Thom Gossom Jr."
+      },
+      {
+        "name": "Dante Belasco",
+        "va": "Al Santos"
+      },
+      {
+        "name": "Rhonda Truitt",
+        "va": "Marieh Delfino"
+      },
+      {
+        "name": "Scotty Braddock",
+        "va": "Eric Nenninger"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Olhos Famintos 2",
+            "titleOriginal": "Jeepers Creepers 2",
+            "aired": "2003-08-29",
+            "watched": true,
+            "duration": 104
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "olhos-famintos-3",
+    "title": "Olhos Famintos 3",
+    "titleOriginal": "Jeepers Creepers 3",
+    "type": "filme",
+    "year": 2017,
+    "runtime": 100,
+    "studio": "Screen Media Films · American Zoetrope",
+    "creator": "Victor Salva",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Mistério"
+    ],
+    "synopsis": "Após 23 anos, o Creeper desperta e ataca um grupo de jovens em uma estrada. Uma família e um xerife tentam sobreviver à criatura e descobrir seu segredo.",
+    "art": "blood",
+    "accent": "#6b1f1f",
+    "cover": "assets/covers/olhos-famintos-3.jpg",
+    "cast": [
+      {
+        "name": "Gaylen Brandon",
+        "va": "Stan Shaw"
+      },
+      {
+        "name": "Addison Brandon",
+        "va": "Gabrielle Haugh"
+      },
+      {
+        "name": "Buddy Hooks",
+        "va": "Brandon Smith"
+      },
+      {
+        "name": "Creeper",
+        "va": "Jonathan Breck"
+      },
+      {
+        "name": "Xerife Tashtego",
+        "va": "Meg Foster"
+      },
+      {
+        "name": "Sargento Davis Tubbs",
+        "va": "Jon Beshara"
+      },
+      {
+        "name": "Kenny Brandon",
+        "va": "Jordan Salloum"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Olhos Famintos 3",
+            "titleOriginal": "Jeepers Creepers 3",
+            "aired": "2017-09-26",
+            "watched": true,
+            "duration": 100
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "olhos-famintos-renasce",
+    "title": "Olhos Famintos: Renasce",
+    "titleOriginal": "Jeepers Creepers: Reborn",
+    "type": "filme",
+    "year": 2022,
+    "runtime": 88,
+    "studio": "Screen Media Films · Orwo Studios",
+    "creator": "Timo Vuorensola",
+    "genres": [
+      "Terror",
+      "Suspense",
+      "Mistério"
+    ],
+    "synopsis": "Laine e Chase vão a um festival de terror e descobrem que o Creeper está prestes a despertar. O casal precisa sobreviver à criatura e ao culto que a serve.",
+    "art": "blood",
+    "accent": "#6b1f1f",
+    "cover": "assets/covers/olhos-famintos-renasce.jpg",
+    "cast": [
+      {
+        "name": "Laine",
+        "va": "Sydney Craven"
+      },
+      {
+        "name": "Chase",
+        "va": "Imran Adams"
+      },
+      {
+        "name": "Creeper",
+        "va": "Jarreau Benjamin"
+      },
+      {
+        "name": "Lady Manilla",
+        "va": "Dee Wallace"
+      },
+      {
+        "name": "Sam",
+        "va": "Gary Graham"
+      },
+      {
+        "name": "Michael",
+        "va": "Gabriel Freilich"
+      },
+      {
+        "name": "Stu",
+        "va": "Matt Barkley"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Olhos Famintos: Renasce",
+            "titleOriginal": "Jeepers Creepers: Reborn",
+            "aired": "2022-09-19",
+            "watched": true,
+            "duration": 88
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

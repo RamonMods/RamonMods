@@ -1,0 +1,507 @@
+[
+  {
+    "id": "as-tartarugas-ninja-1990",
+    "title": "As Tartarugas Ninja",
+    "titleOriginal": "Teenage Mutant Ninja Turtles",
+    "type": "filme",
+    "year": 1990,
+    "runtime": 93,
+    "studio": "New Line Cinema · Golden Harvest",
+    "creator": "Steve Barron",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Em Nova York, a repórter April O'Neil investiga uma onda de crimes do Clã do Pé. Ela conhece as Tartarugas Ninja, que vivem nos esgotos com o Mestre Splinter e enfrentam o vilão Destruidor.",
+    "art": "turtle",
+    "accent": "#2e7d32",
+    "cover": "assets/covers/as-tartarugas-ninja-1990.jpg",
+    "cast": [
+      {
+        "name": "Leonardo",
+        "va": "Brian Tochi"
+      },
+      {
+        "name": "Raphael",
+        "va": "Josh Pais"
+      },
+      {
+        "name": "Michelangelo",
+        "va": "Robbie Rist"
+      },
+      {
+        "name": "Donatello",
+        "va": "Corey Feldman"
+      },
+      {
+        "name": "April O'Neil",
+        "va": "Judith Hoag"
+      },
+      {
+        "name": "Casey Jones",
+        "va": "Elias Koteas"
+      },
+      {
+        "name": "Mestre Splinter",
+        "va": "Kevin Clash"
+      },
+      {
+        "name": "Destruidor",
+        "va": "David McCharen"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "As Tartarugas Ninja",
+            "titleOriginal": "Teenage Mutant Ninja Turtles",
+            "aired": "1990-03-30",
+            "watched": true,
+            "duration": 93
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "as-tartarugas-ninja-2-o-segredo-do-ooze",
+    "title": "As Tartarugas Ninja II: O Segredo do Ooze",
+    "titleOriginal": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+    "type": "filme",
+    "year": 1991,
+    "runtime": 88,
+    "studio": "New Line Cinema",
+    "creator": "Michael Pressman",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "As Tartarugas descobrem a origem do ooze que as transformou. Enquanto isso, o Destruidor retorna e cria novos mutantes para se vingar.",
+    "art": "turtle",
+    "accent": "#2e7d32",
+    "cover": "assets/covers/as-tartarugas-ninja-2-o-segredo-do-ooze.jpg",
+    "cast": [
+      {
+        "name": "Leonardo",
+        "va": "Mark Caso"
+      },
+      {
+        "name": "Raphael",
+        "va": "Kenn Scott"
+      },
+      {
+        "name": "Michelangelo",
+        "va": "Michelan Sisti"
+      },
+      {
+        "name": "Donatello",
+        "va": "Leif Tilden"
+      },
+      {
+        "name": "April O'Neil",
+        "va": "Paige Turco"
+      },
+      {
+        "name": "Keno",
+        "va": "Ernie Reyes Jr."
+      },
+      {
+        "name": "Destruidor",
+        "va": "François Chau"
+      },
+      {
+        "name": "Mestre Splinter",
+        "va": "Kevin Clash"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "As Tartarugas Ninja II: O Segredo do Ooze",
+            "titleOriginal": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+            "aired": "1991-03-22",
+            "watched": true,
+            "duration": 88
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "as-tartarugas-ninja-3",
+    "title": "As Tartarugas Ninja III",
+    "titleOriginal": "Teenage Mutant Ninja Turtles III",
+    "type": "filme",
+    "year": 1993,
+    "runtime": 96,
+    "studio": "New Line Cinema",
+    "creator": "Stuart Gillard",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Um cetro mágico transporta as Tartarugas para o Japão feudal, onde precisam resgatar April e enfrentar um senhor da guerra.",
+    "art": "turtle",
+    "accent": "#2e7d32",
+    "cover": "assets/covers/as-tartarugas-ninja-3.jpg",
+    "cast": [
+      {
+        "name": "Leonardo",
+        "va": "Mark Caso"
+      },
+      {
+        "name": "Raphael",
+        "va": "Kenn Scott"
+      },
+      {
+        "name": "Michelangelo",
+        "va": "Jim Raposa"
+      },
+      {
+        "name": "Donatello",
+        "va": "Corey Feldman"
+      },
+      {
+        "name": "April O'Neil",
+        "va": "Paige Turco"
+      },
+      {
+        "name": "Casey Jones",
+        "va": "Elias Koteas"
+      },
+      {
+        "name": "Kenshin",
+        "va": "Sab Shimono"
+      },
+      {
+        "name": "Walker",
+        "va": "Stuart Wilson"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "As Tartarugas Ninja III",
+            "titleOriginal": "Teenage Mutant Ninja Turtles III",
+            "aired": "1993-03-19",
+            "watched": true,
+            "duration": 96
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "tartarugas-ninja-2007",
+    "title": "Tartarugas Ninja",
+    "titleOriginal": "TMNT",
+    "type": "filme",
+    "year": 2007,
+    "runtime": 87,
+    "studio": "Imagi Animation Studios · Warner Bros.",
+    "creator": "Kevin Munroe",
+    "genres": [
+      "Animação",
+      "Ação",
+      "Aventura",
+      "Família"
+    ],
+    "synopsis": "Após a derrota do Destruidor, as Tartarugas se separaram. Leonardo retorna para reunir o grupo e enfrentar uma nova ameaça ligada a antigos guerreiros.",
+    "art": "turtle",
+    "accent": "#2e7d32",
+    "cover": "assets/covers/tartarugas-ninja-2007.jpg",
+    "cast": [
+      {
+        "name": "Leonardo",
+        "va": "James Arnold Taylor"
+      },
+      {
+        "name": "Raphael",
+        "va": "Nolan North"
+      },
+      {
+        "name": "Michelangelo",
+        "va": "Mikey Kelley"
+      },
+      {
+        "name": "Donatello",
+        "va": "Mitchell Whitfield"
+      },
+      {
+        "name": "April O'Neil",
+        "va": "Sarah Michelle Gellar"
+      },
+      {
+        "name": "Casey Jones",
+        "va": "Chris Evans"
+      },
+      {
+        "name": "Mestre Splinter",
+        "va": "Mako"
+      },
+      {
+        "name": "Karai",
+        "va": "Zhang Ziyi"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Tartarugas Ninja",
+            "titleOriginal": "TMNT",
+            "aired": "2007-03-23",
+            "watched": true,
+            "duration": 87
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "tartarugas-ninja-2014",
+    "title": "Tartarugas Ninja",
+    "titleOriginal": "Teenage Mutant Ninja Turtles",
+    "type": "filme",
+    "year": 2014,
+    "runtime": 101,
+    "studio": "Paramount Pictures · Nickelodeon Movies · Platinum Dunes",
+    "creator": "Jonathan Liebesman",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "A jornalista April O'Neil descobre a existência de quatro tartarugas mutantes que protegem Nova York. Elas precisam deter o Destruidor e o Clã do Pé.",
+    "art": "turtle",
+    "accent": "#2e7d32",
+    "cover": "assets/covers/tartarugas-ninja-2014.jpg",
+    "cast": [
+      {
+        "name": "Leonardo",
+        "va": "Pete Ploszek"
+      },
+      {
+        "name": "Raphael",
+        "va": "Alan Ritchson"
+      },
+      {
+        "name": "Michelangelo",
+        "va": "Noel Fisher"
+      },
+      {
+        "name": "Donatello",
+        "va": "Jeremy Howard"
+      },
+      {
+        "name": "April O'Neil",
+        "va": "Megan Fox"
+      },
+      {
+        "name": "Vernon Fenwick",
+        "va": "Will Arnett"
+      },
+      {
+        "name": "Destruidor",
+        "va": "Tohoru Masamune"
+      },
+      {
+        "name": "Mestre Splinter",
+        "va": "Danny Woodburn"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Tartarugas Ninja",
+            "titleOriginal": "Teenage Mutant Ninja Turtles",
+            "aired": "2014-08-08",
+            "watched": true,
+            "duration": 101
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "tartarugas-ninja-fora-das-sombras",
+    "title": "Tartarugas Ninja: Fora das Sombras",
+    "titleOriginal": "Teenage Mutant Ninja Turtles: Out of the Shadows",
+    "type": "filme",
+    "year": 2016,
+    "runtime": 112,
+    "studio": "Paramount Pictures · Nickelodeon Movies · Platinum Dunes",
+    "creator": "Dave Green",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "As Tartarugas enfrentam o Destruidor, que se une ao cientista Baxter Stockman para criar novos vilões: Bebop e Rocksteady.",
+    "art": "turtle",
+    "accent": "#2e7d32",
+    "cover": "assets/covers/tartarugas-ninja-fora-das-sombras.jpg",
+    "cast": [
+      {
+        "name": "Leonardo",
+        "va": "Pete Ploszek"
+      },
+      {
+        "name": "Raphael",
+        "va": "Alan Ritchson"
+      },
+      {
+        "name": "Michelangelo",
+        "va": "Noel Fisher"
+      },
+      {
+        "name": "Donatello",
+        "va": "Jeremy Howard"
+      },
+      {
+        "name": "April O'Neil",
+        "va": "Megan Fox"
+      },
+      {
+        "name": "Casey Jones",
+        "va": "Stephen Amell"
+      },
+      {
+        "name": "Destruidor",
+        "va": "Brian Tee"
+      },
+      {
+        "name": "Krang",
+        "va": "Brad Garrett"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Tartarugas Ninja: Fora das Sombras",
+            "titleOriginal": "Teenage Mutant Ninja Turtles: Out of the Shadows",
+            "aired": "2016-06-03",
+            "watched": true,
+            "duration": 112
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "tartarugas-ninja-caos-mutante",
+    "title": "Tartarugas Ninja: Caos Mutante",
+    "titleOriginal": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+    "type": "filme",
+    "year": 2023,
+    "runtime": 99,
+    "studio": "Nickelodeon Movies · Point Grey Pictures · Paramount Pictures",
+    "creator": "Jeff Rowe e Kyler Spears",
+    "genres": [
+      "Animação",
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "As Tartarugas saem dos esgotos para tentar viver como adolescentes normais em Nova York. Elas acabam enfrentando um exército de mutantes liderado por Super Mosca.",
+    "art": "turtle",
+    "accent": "#2e7d32",
+    "cover": "assets/covers/tartarugas-ninja-caos-mutante.jpg",
+    "cast": [
+      {
+        "name": "Leonardo",
+        "va": "Nicolas Cantu"
+      },
+      {
+        "name": "Raphael",
+        "va": "Brady Noon"
+      },
+      {
+        "name": "Michelangelo",
+        "va": "Shamon Brown Jr."
+      },
+      {
+        "name": "Donatello",
+        "va": "Micah Abbey"
+      },
+      {
+        "name": "April O'Neil",
+        "va": "Ayo Edebiri"
+      },
+      {
+        "name": "Mestre Splinter",
+        "va": "Jackie Chan"
+      },
+      {
+        "name": "Super Mosca",
+        "va": "Ice Cube"
+      },
+      {
+        "name": "Bebop",
+        "va": "Seth Rogen"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Tartarugas Ninja: Caos Mutante",
+            "titleOriginal": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+            "aired": "2023-08-02",
+            "watched": true,
+            "duration": 99
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

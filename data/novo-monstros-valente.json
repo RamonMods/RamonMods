@@ -1,0 +1,146 @@
+[
+  {
+    "id": "universidade-de-monstros",
+    "title": "Universidade de Monstros",
+    "titleOriginal": "Monsters University",
+    "type": "filme",
+    "year": 2013,
+    "runtime": 104,
+    "studio": "Pixar · Walt Disney Studios",
+    "creator": "Dan Scanlon",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Antes de trabalharem juntos, Mike Wazowski e James P. Sullivan se conhecem na Universidade de Monstros. A rivalidade entre os dois vira uma amizade improvável quando precisam unir forças para vencer a Copa dos Sustos.",
+    "art": "monster",
+    "accent": "#2b7a78",
+    "cover": "assets/covers/universidade-de-monstros.jpg",
+    "cast": [
+      {
+        "name": "Mike Wazowski",
+        "va": "Billy Crystal"
+      },
+      {
+        "name": "Sulley",
+        "va": "John Goodman"
+      },
+      {
+        "name": "Randall Boggs",
+        "va": "Steve Buscemi"
+      },
+      {
+        "name": "Dean Hardscrabble",
+        "va": "Helen Mirren"
+      },
+      {
+        "name": "Terri e Terry",
+        "va": "Sean Hayes"
+      },
+      {
+        "name": "Don Carlton",
+        "va": "Joel Murray"
+      },
+      {
+        "name": "Squishy",
+        "va": "Peter Sohn"
+      },
+      {
+        "name": "Art",
+        "va": "Charlie Day"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Universidade de Monstros",
+            "titleOriginal": "Monsters University",
+            "aired": "2013-06-28",
+            "watched": true,
+            "duration": 104
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "valente",
+    "title": "Valente",
+    "titleOriginal": "Brave",
+    "type": "filme",
+    "year": 2012,
+    "runtime": 93,
+    "studio": "Pixar · Walt Disney Studios",
+    "creator": "Mark Andrews e Brenda Chapman",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Merida é uma princesa escocesa que desafia as tradições do reino ao recusar um casamento arranjado. Um feitiço lançado por uma bruxa transforma sua mãe em urso e obriga as duas a encontrar uma forma de reverter o encanto.",
+    "art": "monster",
+    "accent": "#b3212b",
+    "cover": "assets/covers/valente.jpg",
+    "cast": [
+      {
+        "name": "Merida",
+        "va": "Kelly Macdonald"
+      },
+      {
+        "name": "Rainha Elinor",
+        "va": "Emma Thompson"
+      },
+      {
+        "name": "Rei Fergus",
+        "va": "Billy Connolly"
+      },
+      {
+        "name": "Bruxa",
+        "va": "Julie Walters"
+      },
+      {
+        "name": "Mor'du",
+        "va": "voz de efeitos"
+      },
+      {
+        "name": "Lorde MacGuffin",
+        "va": "Kevin McKidd"
+      },
+      {
+        "name": "Lorde Macintosh",
+        "va": "Craig Ferguson"
+      },
+      {
+        "name": "Lorde Dingwall",
+        "va": "Robbie Coltrane"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Valente",
+            "titleOriginal": "Brave",
+            "aired": "2012-06-22",
+            "watched": true,
+            "duration": 93
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

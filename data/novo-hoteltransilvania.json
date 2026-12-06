@@ -1,0 +1,290 @@
+[
+  {
+    "id": "hotel-transilvania",
+    "title": "Hotel Transilvânia",
+    "titleOriginal": "Hotel Transylvania",
+    "type": "filme",
+    "year": 2012,
+    "runtime": 91,
+    "studio": "Sony Pictures Animation · Columbia Pictures",
+    "creator": "Genndy Tartakovsky",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "O conde Drácula administra um hotel exclusivo para monstros, longe da ameaça dos humanos. Quando o jovem Jonathan aparece por acidente, a rotina do hotel e a proteção de sua filha Mavis mudam para sempre.",
+    "art": "monster",
+    "accent": "#6b4c9a",
+    "cover": "assets/covers/hotel-transilvania.jpg",
+    "cast": [
+      {
+        "name": "Drácula",
+        "va": "Adam Sandler"
+      },
+      {
+        "name": "Mavis",
+        "va": "Selena Gomez"
+      },
+      {
+        "name": "Jonathan",
+        "va": "Andy Samberg"
+      },
+      {
+        "name": "Frankenstein",
+        "va": "Kevin James"
+      },
+      {
+        "name": "Wayne",
+        "va": "Steve Buscemi"
+      },
+      {
+        "name": "Murray",
+        "va": "CeeLo Green"
+      },
+      {
+        "name": "Griffin",
+        "va": "David Spade"
+      },
+      {
+        "name": "Eunice",
+        "va": "Fran Drescher"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Hotel Transilvânia",
+            "titleOriginal": "Hotel Transylvania",
+            "aired": "2012-10-05",
+            "watched": true,
+            "duration": 91
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "hotel-transilvania-2",
+    "title": "Hotel Transilvânia 2",
+    "titleOriginal": "Hotel Transylvania 2",
+    "type": "filme",
+    "year": 2015,
+    "runtime": 89,
+    "studio": "Sony Pictures Animation · Columbia Pictures",
+    "creator": "Genndy Tartakovsky",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Drácula fica feliz com a chegada do neto Dennis, mas teme que o menino não desenvolva poderes de vampiro. Ele organiza uma viagem para despertar o lado monstruoso do garoto antes que seja tarde.",
+    "art": "monster",
+    "accent": "#6b4c9a",
+    "cover": "assets/covers/hotel-transilvania-2.jpg",
+    "cast": [
+      {
+        "name": "Drácula",
+        "va": "Adam Sandler"
+      },
+      {
+        "name": "Mavis",
+        "va": "Selena Gomez"
+      },
+      {
+        "name": "Jonathan",
+        "va": "Andy Samberg"
+      },
+      {
+        "name": "Dennis",
+        "va": "Asher Blinkoff"
+      },
+      {
+        "name": "Vlad",
+        "va": "Mel Brooks"
+      },
+      {
+        "name": "Frankenstein",
+        "va": "Kevin James"
+      },
+      {
+        "name": "Wayne",
+        "va": "Steve Buscemi"
+      },
+      {
+        "name": "Murray",
+        "va": "Keegan-Michael Key"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Hotel Transilvânia 2",
+            "titleOriginal": "Hotel Transylvania 2",
+            "aired": "2015-09-24",
+            "watched": true,
+            "duration": 89
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "hotel-transilvania-3-ferias-monstruosas",
+    "title": "Hotel Transilvânia 3: Férias Monstruosas",
+    "titleOriginal": "Hotel Transylvania 3: Summer Vacation",
+    "type": "filme",
+    "year": 2018,
+    "runtime": 97,
+    "studio": "Sony Pictures Animation · Columbia Pictures",
+    "creator": "Genndy Tartakovsky",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "A família de monstros embarca em um cruzeiro para descansar. Drácula se apaixona pela capitã Ericka, sem saber que ela é descendente de Van Helsing e planeja destruí-lo.",
+    "art": "monster",
+    "accent": "#6b4c9a",
+    "cover": "assets/covers/hotel-transilvania-3-ferias-monstruosas.jpg",
+    "cast": [
+      {
+        "name": "Drácula",
+        "va": "Adam Sandler"
+      },
+      {
+        "name": "Mavis",
+        "va": "Selena Gomez"
+      },
+      {
+        "name": "Jonathan",
+        "va": "Andy Samberg"
+      },
+      {
+        "name": "Ericka",
+        "va": "Kathryn Hahn"
+      },
+      {
+        "name": "Van Helsing",
+        "va": "Jim Gaffigan"
+      },
+      {
+        "name": "Frankenstein",
+        "va": "Kevin James"
+      },
+      {
+        "name": "Wayne",
+        "va": "Steve Buscemi"
+      },
+      {
+        "name": "Murray",
+        "va": "Keegan-Michael Key"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Hotel Transilvânia 3: Férias Monstruosas",
+            "titleOriginal": "Hotel Transylvania 3: Summer Vacation",
+            "aired": "2018-07-26",
+            "watched": true,
+            "duration": 97
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "hotel-transilvania-transformonstrao",
+    "title": "Hotel Transilvânia: Transformonstrão",
+    "titleOriginal": "Hotel Transylvania: Transformania",
+    "type": "filme",
+    "year": 2022,
+    "runtime": 87,
+    "studio": "Sony Pictures Animation · Amazon Studios",
+    "creator": "Derek Drymon e Jennifer Kluska",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Van Helsing cria um raio que transforma monstros em humanos e humanos em monstros. Drácula e Jonathan precisam correr contra o tempo para reverter o efeito e salvar a todos.",
+    "art": "monster",
+    "accent": "#6b4c9a",
+    "cover": "assets/covers/hotel-transilvania-transformonstrao.jpg",
+    "cast": [
+      {
+        "name": "Drácula",
+        "va": "Brian Hull"
+      },
+      {
+        "name": "Jonathan",
+        "va": "Andy Samberg"
+      },
+      {
+        "name": "Mavis",
+        "va": "Selena Gomez"
+      },
+      {
+        "name": "Ericka",
+        "va": "Kathryn Hahn"
+      },
+      {
+        "name": "Van Helsing",
+        "va": "Jim Gaffigan"
+      },
+      {
+        "name": "Frankenstein",
+        "va": "Brad Abrell"
+      },
+      {
+        "name": "Wayne",
+        "va": "Steve Buscemi"
+      },
+      {
+        "name": "Murray",
+        "va": "Keegan-Michael Key"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Hotel Transilvânia: Transformonstrão",
+            "titleOriginal": "Hotel Transylvania: Transformania",
+            "aired": "2022-01-14",
+            "watched": true,
+            "duration": 87
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

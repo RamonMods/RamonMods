@@ -1,0 +1,146 @@
+[
+  {
+    "id": "detona-ralph",
+    "title": "Detona Ralph",
+    "titleOriginal": "Wreck-It Ralph",
+    "type": "filme",
+    "year": 2012,
+    "runtime": 101,
+    "studio": "Walt Disney Animation Studios",
+    "creator": "Rich Moore",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Ralph, o vilão do jogo Conserta-Felix, está cansado de ser desprezado. Ele decide provar que pode ser herói e acaba em outros jogos, onde conhece Vanellope e enfrenta um plano que ameaça o fliperama.",
+    "art": "city",
+    "accent": "#d35400",
+    "cover": "assets/covers/detona-ralph.jpg",
+    "cast": [
+      {
+        "name": "Ralph",
+        "va": "John C. Reilly"
+      },
+      {
+        "name": "Vanellope von Schweetz",
+        "va": "Sarah Silverman"
+      },
+      {
+        "name": "Felix",
+        "va": "Jack McBrayer"
+      },
+      {
+        "name": "Sargento Calhoun",
+        "va": "Jane Lynch"
+      },
+      {
+        "name": "Rei Doce",
+        "va": "Alan Tudyk"
+      },
+      {
+        "name": "Sr. Litwak",
+        "va": "Ed O'Neill"
+      },
+      {
+        "name": "Taffyta",
+        "va": "Mindy Kaling"
+      },
+      {
+        "name": "Gene",
+        "va": "Raymond S. Persi"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Detona Ralph",
+            "titleOriginal": "Wreck-It Ralph",
+            "aired": "2012-11-02",
+            "watched": true,
+            "duration": 101
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "ralph-quebra-a-internet",
+    "title": "Ralph Quebra a Internet",
+    "titleOriginal": "Ralph Breaks the Internet",
+    "type": "filme",
+    "year": 2018,
+    "runtime": 112,
+    "studio": "Walt Disney Animation Studios",
+    "creator": "Rich Moore e Phil Johnston",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "O volante de Conserta-Felix quebra e Vanellope corre risco de ficar sem jogo. Ralph e ela entram na internet para comprar a peça e descobrem um mundo novo — e os perigos da fama online.",
+    "art": "city",
+    "accent": "#d35400",
+    "cover": "assets/covers/ralph-quebra-a-internet.jpg",
+    "cast": [
+      {
+        "name": "Ralph",
+        "va": "John C. Reilly"
+      },
+      {
+        "name": "Vanellope von Schweetz",
+        "va": "Sarah Silverman"
+      },
+      {
+        "name": "Yesss",
+        "va": "Taraji P. Henson"
+      },
+      {
+        "name": "Shank",
+        "va": "Gal Gadot"
+      },
+      {
+        "name": "Felix",
+        "va": "Jack McBrayer"
+      },
+      {
+        "name": "Sargento Calhoun",
+        "va": "Jane Lynch"
+      },
+      {
+        "name": "Sr. Litwak",
+        "va": "Ed O'Neill"
+      },
+      {
+        "name": "KnowsMore",
+        "va": "Alan Tudyk"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Ralph Quebra a Internet",
+            "titleOriginal": "Ralph Breaks the Internet",
+            "aired": "2018-11-21",
+            "watched": true,
+            "duration": 112
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

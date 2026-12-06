@@ -1,0 +1,298 @@
+[
+  {
+    "id": "alvin-e-os-esquilos",
+    "title": "Alvin e os Esquilos",
+    "titleOriginal": "Alvin and the Chipmunks",
+    "type": "filme",
+    "year": 2007,
+    "runtime": 92,
+    "studio": "20th Century Fox · Fox 2000 Pictures · Regency Enterprises",
+    "creator": "Tim Hill",
+    "genres": [
+      "Comédia",
+      "Família",
+      "Música",
+      "Aventura"
+    ],
+    "synopsis": "Dave Seville, um compositor frustrado, descobre três esquilos falantes — Alvin, Simon e Theodore — e transforma o trio em estrela da música. O sucesso atrai a ganância do produtor Ian Hawke.",
+    "art": "city",
+    "accent": "#c0392b",
+    "cover": "assets/covers/alvin-e-os-esquilos.jpg",
+    "cast": [
+      {
+        "name": "Dave Seville",
+        "va": "Jason Lee"
+      },
+      {
+        "name": "Alvin",
+        "va": "Justin Long"
+      },
+      {
+        "name": "Simon",
+        "va": "Matthew Gray Gubler"
+      },
+      {
+        "name": "Theodore",
+        "va": "Jesse McCartney"
+      },
+      {
+        "name": "Ian Hawke",
+        "va": "David Cross"
+      },
+      {
+        "name": "Claire Wilson",
+        "va": "Cameron Richardson"
+      },
+      {
+        "name": "Gail",
+        "va": "Jane Lynch"
+      },
+      {
+        "name": "Amy",
+        "va": "Veronica Alicino"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Alvin e os Esquilos",
+            "titleOriginal": "Alvin and the Chipmunks",
+            "aired": "2007-12-14",
+            "watched": true,
+            "duration": 92
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "alvin-e-os-esquilos-2",
+    "title": "Alvin e os Esquilos 2",
+    "titleOriginal": "Alvin and the Chipmunks: The Squeakquel",
+    "type": "filme",
+    "year": 2009,
+    "runtime": 88,
+    "studio": "20th Century Fox · Regency Enterprises · Bagdasarian Productions",
+    "creator": "Betty Thomas",
+    "genres": [
+      "Comédia",
+      "Família",
+      "Música",
+      "Aventura"
+    ],
+    "synopsis": "Os esquilos vão para a escola enquanto Dave se recupera de um acidente. Eles conhecem as Chipettes — Brittany, Jeanette e Eleanor — e disputam o concurso musical da escola.",
+    "art": "city",
+    "accent": "#c0392b",
+    "cover": "assets/covers/alvin-e-os-esquilos-2.jpg",
+    "cast": [
+      {
+        "name": "Dave Seville",
+        "va": "Jason Lee"
+      },
+      {
+        "name": "Alvin",
+        "va": "Justin Long"
+      },
+      {
+        "name": "Simon",
+        "va": "Matthew Gray Gubler"
+      },
+      {
+        "name": "Theodore",
+        "va": "Jesse McCartney"
+      },
+      {
+        "name": "Brittany",
+        "va": "Christina Applegate"
+      },
+      {
+        "name": "Jeanette",
+        "va": "Anna Faris"
+      },
+      {
+        "name": "Eleanor",
+        "va": "Amy Poehler"
+      },
+      {
+        "name": "Ian Hawke",
+        "va": "David Cross"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Alvin e os Esquilos 2",
+            "titleOriginal": "Alvin and the Chipmunks: The Squeakquel",
+            "aired": "2009-12-23",
+            "watched": true,
+            "duration": 88
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "alvin-e-os-esquilos-3",
+    "title": "Alvin e os Esquilos 3",
+    "titleOriginal": "Alvin and the Chipmunks: Chipwrecked",
+    "type": "filme",
+    "year": 2011,
+    "runtime": 87,
+    "studio": "20th Century Fox · Regency Enterprises · Bagdasarian Productions",
+    "creator": "Mike Mitchell",
+    "genres": [
+      "Comédia",
+      "Família",
+      "Música",
+      "Aventura"
+    ],
+    "synopsis": "Em um cruzeiro, Alvin provoca um acidente e os esquilos vão parar em uma ilha deserta. Dave e Ian partem para resgatá-los enquanto o grupo tenta sobreviver à aventura.",
+    "art": "city",
+    "accent": "#c0392b",
+    "cover": "assets/covers/alvin-e-os-esquilos-3.jpg",
+    "cast": [
+      {
+        "name": "Dave Seville",
+        "va": "Jason Lee"
+      },
+      {
+        "name": "Alvin",
+        "va": "Justin Long"
+      },
+      {
+        "name": "Simon",
+        "va": "Matthew Gray Gubler"
+      },
+      {
+        "name": "Theodore",
+        "va": "Jesse McCartney"
+      },
+      {
+        "name": "Brittany",
+        "va": "Christina Applegate"
+      },
+      {
+        "name": "Jeanette",
+        "va": "Anna Faris"
+      },
+      {
+        "name": "Eleanor",
+        "va": "Amy Poehler"
+      },
+      {
+        "name": "Ian Hawke",
+        "va": "David Cross"
+      },
+      {
+        "name": "Zoe",
+        "va": "Jenny Slate"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Alvin e os Esquilos 3",
+            "titleOriginal": "Alvin and the Chipmunks: Chipwrecked",
+            "aired": "2011-12-16",
+            "watched": true,
+            "duration": 87
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "alvin-e-os-esquilos-na-estrada",
+    "title": "Alvin e os Esquilos: Na Estrada",
+    "titleOriginal": "Alvin and the Chipmunks: The Road Chip",
+    "type": "filme",
+    "year": 2015,
+    "runtime": 92,
+    "studio": "20th Century Fox · Regency Enterprises · Bagdasarian Productions",
+    "creator": "Walt Becker",
+    "genres": [
+      "Comédia",
+      "Família",
+      "Música",
+      "Aventura"
+    ],
+    "synopsis": "Alvin, Simon e Theodore acham que Dave vai se casar e se mudar, então fazem uma viagem cross-country para impedir o casamento — e acabam se aproximando do futuro enteado.",
+    "art": "city",
+    "accent": "#c0392b",
+    "cover": "assets/covers/alvin-e-os-esquilos-na-estrada.jpg",
+    "cast": [
+      {
+        "name": "Dave Seville",
+        "va": "Jason Lee"
+      },
+      {
+        "name": "Alvin",
+        "va": "Justin Long"
+      },
+      {
+        "name": "Simon",
+        "va": "Matthew Gray Gubler"
+      },
+      {
+        "name": "Theodore",
+        "va": "Jesse McCartney"
+      },
+      {
+        "name": "Brittany",
+        "va": "Christina Applegate"
+      },
+      {
+        "name": "Jeanette",
+        "va": "Anna Faris"
+      },
+      {
+        "name": "Eleanor",
+        "va": "Kaley Cuoco"
+      },
+      {
+        "name": "Miles",
+        "va": "Josh Green"
+      },
+      {
+        "name": "Shira",
+        "va": "Kimberly Williams-Paisley"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Alvin e os Esquilos: Na Estrada",
+            "titleOriginal": "Alvin and the Chipmunks: The Road Chip",
+            "aired": "2015-12-18",
+            "watched": true,
+            "duration": 92
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "deadpool",
+    "title": "Deadpool",
+    "titleOriginal": "Deadpool",
+    "type": "filme",
+    "year": 2016,
+    "runtime": 108,
+    "studio": "20th Century Fox · Marvel Entertainment · Maximum Effort",
+    "creator": "Tim Miller",
+    "genres": [
+      "Ação",
+      "Comédia",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Wade Wilson, um mercenário tagarela, descobre que tem câncer terminal. Ele aceita um experimento que lhe dá cura e regeneração, mas deforma seu rosto. Agora, ele caça o responsável e tenta reconquistar Vanessa.",
+    "art": "blood",
+    "accent": "#b71c1c",
+    "cover": "assets/covers/deadpool.jpg",
+    "cast": [
+      {
+        "name": "Wade Wilson / Deadpool",
+        "va": "Ryan Reynolds"
+      },
+      {
+        "name": "Vanessa Carlysle",
+        "va": "Morena Baccarin"
+      },
+      {
+        "name": "Ajax",
+        "va": "Ed Skrein"
+      },
+      {
+        "name": "Weasel",
+        "va": "T.J. Miller"
+      },
+      {
+        "name": "Colossus",
+        "va": "Stefan Kapičić"
+      },
+      {
+        "name": "Negasonic Teenage Warhead",
+        "va": "Brianna Hildebrand"
+      },
+      {
+        "name": "Blind Al",
+        "va": "Leslie Uggams"
+      },
+      {
+        "name": "Dopinder",
+        "va": "Karan Soni"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Deadpool",
+            "titleOriginal": "Deadpool",
+            "aired": "2016-02-12",
+            "watched": true,
+            "duration": 108
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "deadpool-2",
+    "title": "Deadpool 2",
+    "titleOriginal": "Deadpool 2",
+    "type": "filme",
+    "year": 2018,
+    "runtime": 119,
+    "studio": "20th Century Fox · Marvel Entertainment · Maximum Effort",
+    "creator": "David Leitch",
+    "genres": [
+      "Ação",
+      "Comédia",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Deadpool forma a Força-X para proteger o jovem mutante Russell do viajante do tempo Cable. Com a ajuda de Domino e dos X-Men, ele aprende que família não é só sangue.",
+    "art": "blood",
+    "accent": "#b71c1c",
+    "cover": "assets/covers/deadpool-2.jpg",
+    "cast": [
+      {
+        "name": "Wade Wilson / Deadpool",
+        "va": "Ryan Reynolds"
+      },
+      {
+        "name": "Cable",
+        "va": "Josh Brolin"
+      },
+      {
+        "name": "Domino",
+        "va": "Zazie Beetz"
+      },
+      {
+        "name": "Russell Collins",
+        "va": "Julian Dennison"
+      },
+      {
+        "name": "Vanessa Carlysle",
+        "va": "Morena Baccarin"
+      },
+      {
+        "name": "Weasel",
+        "va": "T.J. Miller"
+      },
+      {
+        "name": "Colossus",
+        "va": "Stefan Kapičić"
+      },
+      {
+        "name": "Yukio",
+        "va": "Shioli Kutsuna"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Deadpool 2",
+            "titleOriginal": "Deadpool 2",
+            "aired": "2018-05-18",
+            "watched": true,
+            "duration": 119
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "deadpool-e-wolverine",
+    "title": "Deadpool & Wolverine",
+    "titleOriginal": "Deadpool & Wolverine",
+    "type": "filme",
+    "year": 2024,
+    "runtime": 128,
+    "studio": "Marvel Studios · Maximum Effort · 21 Laps Entertainment",
+    "creator": "Shawn Levy",
+    "genres": [
+      "Ação",
+      "Comédia",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Deadpool é recrutado pela Autoridade de Variância Temporal e precisa convencer Wolverine a ajudá-lo a salvar seu universo. A dupla improvável enfrenta Cassandra Nova e o fim do multiverso.",
+    "art": "blood",
+    "accent": "#b71c1c",
+    "cover": "assets/covers/deadpool-e-wolverine.jpg",
+    "cast": [
+      {
+        "name": "Wade Wilson / Deadpool",
+        "va": "Ryan Reynolds"
+      },
+      {
+        "name": "Logan / Wolverine",
+        "va": "Hugh Jackman"
+      },
+      {
+        "name": "Cassandra Nova",
+        "va": "Emma Corrin"
+      },
+      {
+        "name": "Paradox",
+        "va": "Matthew Macfadyen"
+      },
+      {
+        "name": "Vanessa Carlysle",
+        "va": "Morena Baccarin"
+      },
+      {
+        "name": "Blind Al",
+        "va": "Leslie Uggams"
+      },
+      {
+        "name": "Dopinder",
+        "va": "Karan Soni"
+      },
+      {
+        "name": "Colossus",
+        "va": "Stefan Kapičić"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Deadpool & Wolverine",
+            "titleOriginal": "Deadpool & Wolverine",
+            "aired": "2024-07-26",
+            "watched": true,
+            "duration": 128
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

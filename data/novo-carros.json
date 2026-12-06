@@ -1,0 +1,220 @@
+[
+  {
+    "id": "carros",
+    "title": "Carros",
+    "titleOriginal": "Cars",
+    "type": "filme",
+    "year": 2006,
+    "runtime": 117,
+    "studio": "Pixar Animation Studios · Walt Disney Pictures",
+    "creator": "John Lasseter",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Relâmpago McQueen, um carro de corrida novato e arrogante, se perde na Rota 66 e vai parar em Radiator Springs. Lá, ele conhece Mate, Sally e Doc Hudson, e descobre que vencer não é tudo.",
+    "art": "speed",
+    "accent": "#d32f2f",
+    "cover": "assets/covers/carros.jpg",
+    "cast": [
+      {
+        "name": "Relâmpago McQueen",
+        "va": "Owen Wilson"
+      },
+      {
+        "name": "Mate",
+        "va": "Larry the Cable Guy"
+      },
+      {
+        "name": "Sally Carrera",
+        "va": "Bonnie Hunt"
+      },
+      {
+        "name": "Doc Hudson",
+        "va": "Paul Newman"
+      },
+      {
+        "name": "Chick Hicks",
+        "va": "Michael Keaton"
+      },
+      {
+        "name": "The King",
+        "va": "Richard Petty"
+      },
+      {
+        "name": "Luigi",
+        "va": "Tony Shalhoub"
+      },
+      {
+        "name": "Guido",
+        "va": "Guido Quaroni"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Carros",
+            "titleOriginal": "Cars",
+            "aired": "2006-06-09",
+            "watched": true,
+            "duration": 117
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "carros-2",
+    "title": "Carros 2",
+    "titleOriginal": "Cars 2",
+    "type": "filme",
+    "year": 2011,
+    "runtime": 106,
+    "studio": "Pixar Animation Studios · Walt Disney Pictures",
+    "creator": "John Lasseter e Brad Lewis",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família",
+      "Espionagem"
+    ],
+    "synopsis": "McQueen disputa o Grand Prix Mundial e leva Mate como chefe de equipe. Na Europa e no Japão, Mate é confundido com um espião e se envolve em uma conspiração internacional com Finn McMissile e Holley Shiftwell.",
+    "art": "speed",
+    "accent": "#d32f2f",
+    "cover": "assets/covers/carros-2.jpg",
+    "cast": [
+      {
+        "name": "Relâmpago McQueen",
+        "va": "Owen Wilson"
+      },
+      {
+        "name": "Mate",
+        "va": "Larry the Cable Guy"
+      },
+      {
+        "name": "Finn McMissile",
+        "va": "Michael Caine"
+      },
+      {
+        "name": "Holley Shiftwell",
+        "va": "Emily Mortimer"
+      },
+      {
+        "name": "Francesco Bernoulli",
+        "va": "John Turturro"
+      },
+      {
+        "name": "Professor Z",
+        "va": "Thomas Kretschmann"
+      },
+      {
+        "name": "Miles Axlerod",
+        "va": "Eddie Izzard"
+      },
+      {
+        "name": "Sally Carrera",
+        "va": "Bonnie Hunt"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Carros 2",
+            "titleOriginal": "Cars 2",
+            "aired": "2011-06-24",
+            "watched": true,
+            "duration": 106
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "carros-3",
+    "title": "Carros 3",
+    "titleOriginal": "Cars 3",
+    "type": "filme",
+    "year": 2017,
+    "runtime": 102,
+    "studio": "Pixar Animation Studios · Walt Disney Pictures",
+    "creator": "Brian Fee",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família",
+      "Esporte"
+    ],
+    "synopsis": "McQueen é ultrapassado por uma nova geração de corredores e sofre um acidente. Para voltar às pistas, ele treina com a jovem Cruz Ramirez e busca inspiração no legado de Doc Hudson.",
+    "art": "speed",
+    "accent": "#d32f2f",
+    "cover": "assets/covers/carros-3.jpg",
+    "cast": [
+      {
+        "name": "Relâmpago McQueen",
+        "va": "Owen Wilson"
+      },
+      {
+        "name": "Cruz Ramirez",
+        "va": "Cristela Alonzo"
+      },
+      {
+        "name": "Jackson Storm",
+        "va": "Armie Hammer"
+      },
+      {
+        "name": "Smokey",
+        "va": "Chris Cooper"
+      },
+      {
+        "name": "Sterling",
+        "va": "Nathan Fillion"
+      },
+      {
+        "name": "Mate",
+        "va": "Larry the Cable Guy"
+      },
+      {
+        "name": "Sally Carrera",
+        "va": "Bonnie Hunt"
+      },
+      {
+        "name": "Luigi",
+        "va": "Tony Shalhoub"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Carros 3",
+            "titleOriginal": "Cars 3",
+            "aired": "2017-06-16",
+            "watched": true,
+            "duration": 102
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

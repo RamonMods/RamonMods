@@ -1,0 +1,129 @@
+[
+  {
+    "id": "carros-aventuras-na-estrada",
+    "title": "Carros: Aventuras na Estrada",
+    "titleOriginal": "Cars on the Road",
+    "type": "serie",
+    "year": 2022,
+    "studio": "Pixar Animation Studios · Walt Disney Television Animation",
+    "creator": "Steve Purcell",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família"
+    ],
+    "synopsis": "Mate e Relâmpago McQueen fazem uma viagem pela estrada para o casamento da irmã de Mate. No caminho, eles vivem aventuras estranhas em um parque de dinossauros, um hotel assombrado, um circo e uma parada de caminhões.",
+    "art": "speed",
+    "accent": "#d32f2f",
+    "cover": "assets/covers/carros-aventuras-na-estrada.jpg",
+    "cast": [
+      {
+        "name": "Mate",
+        "va": "Larry the Cable Guy"
+      },
+      {
+        "name": "Relâmpago McQueen",
+        "va": "Owen Wilson"
+      },
+      {
+        "name": "Ivy",
+        "va": "Quinta Brunson"
+      },
+      {
+        "name": "Randy",
+        "va": "Steve Purcell"
+      },
+      {
+        "name": "Sally Carrera",
+        "va": "Bonnie Hunt"
+      },
+      {
+        "name": "Guido",
+        "va": "Guido Quaroni"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "t1",
+        "title": "Temporada 1",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Dino Parque",
+            "titleOriginal": "Dino Park",
+            "aired": "2022-09-08",
+            "watched": true,
+            "duration": 12
+          },
+          {
+            "n": 2,
+            "title": "Luz Apagada",
+            "titleOriginal": "Lights Out",
+            "aired": "2022-09-08",
+            "watched": true,
+            "duration": 11
+          },
+          {
+            "n": 3,
+            "title": "Febre do Sal",
+            "titleOriginal": "Salt Fever",
+            "aired": "2022-09-08",
+            "watched": true,
+            "duration": 12
+          },
+          {
+            "n": 4,
+            "title": "A Lenda",
+            "titleOriginal": "The Legend",
+            "aired": "2022-09-08",
+            "watched": true,
+            "duration": 13
+          },
+          {
+            "n": 5,
+            "title": "Hora do Show",
+            "titleOriginal": "Show Time",
+            "aired": "2022-09-08",
+            "watched": true,
+            "duration": 12
+          },
+          {
+            "n": 6,
+            "title": "Trucks",
+            "titleOriginal": "Trucks",
+            "aired": "2022-09-08",
+            "watched": true,
+            "duration": 10
+          },
+          {
+            "n": 7,
+            "title": "Filminho B",
+            "titleOriginal": "B-Movie",
+            "aired": "2022-09-08",
+            "watched": true,
+            "duration": 13
+          },
+          {
+            "n": 8,
+            "title": "Ronco de Estrada",
+            "titleOriginal": "Road Rumblers",
+            "aired": "2022-09-08",
+            "watched": true,
+            "duration": 11
+          },
+          {
+            "n": 9,
+            "title": "Juntando os Trapos",
+            "titleOriginal": "Gettin' Hitched",
+            "aired": "2022-09-08",
+            "watched": true,
+            "duration": 14
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 9
+  }
+]

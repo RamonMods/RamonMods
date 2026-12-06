@@ -1,0 +1,76 @@
+[
+  {
+    "id": "enrolados",
+    "title": "Enrolados",
+    "titleOriginal": "Tangled",
+    "type": "filme",
+    "year": 2010,
+    "runtime": 100,
+    "studio": "Walt Disney Animation Studios",
+    "creator": "Nathan Greno e Byron Howard",
+    "genres": [
+      "Animação",
+      "Aventura",
+      "Comédia",
+      "Família",
+      "Fantasia",
+      "Musical"
+    ],
+    "synopsis": "Rapunzel passa a vida presa em uma torre, cuidada pela mãe Gothel, por causa de seus cabelos mágicos. Quando o ladrão Flynn Rider aparece, ela foge para ver as lanternas flutuantes e descobre o mundo — e a verdade sobre seu passado.",
+    "art": "moon",
+    "accent": "#7d3c98",
+    "cover": "assets/covers/enrolados.jpg",
+    "cast": [
+      {
+        "name": "Rapunzel",
+        "va": "Mandy Moore"
+      },
+      {
+        "name": "Flynn Rider",
+        "va": "Zachary Levi"
+      },
+      {
+        "name": "Mãe Gothel",
+        "va": "Donna Murphy"
+      },
+      {
+        "name": "Pascal",
+        "va": "Sem voz"
+      },
+      {
+        "name": "Maximus",
+        "va": "Sem voz"
+      },
+      {
+        "name": "Rei Frederic",
+        "va": "M.C. Gainey"
+      },
+      {
+        "name": "Rainha Arianna",
+        "va": "Susanne Blakeslee"
+      },
+      {
+        "name": "Irmãos Stabbington",
+        "va": "Ron Perlman"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Enrolados",
+            "titleOriginal": "Tangled",
+            "aired": "2010-11-24",
+            "watched": true,
+            "duration": 100
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

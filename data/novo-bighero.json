@@ -1,0 +1,75 @@
+[
+  {
+    "id": "operacao-big-hero",
+    "title": "Operação Big Hero",
+    "titleOriginal": "Big Hero 6",
+    "type": "filme",
+    "year": 2014,
+    "runtime": 102,
+    "studio": "Walt Disney Animation Studios",
+    "creator": "Don Hall e Chris Williams",
+    "genres": [
+      "Animação",
+      "Ação",
+      "Aventura",
+      "Família",
+      "Ficção científica"
+    ],
+    "synopsis": "Hiro, um gênio da robótica, perde o irmão Tadashi em um incêndio. Ele forma uma equipe de heróis com o robô Baymax e os amigos do irmão para enfrentar um vilão mascarado.",
+    "art": "city",
+    "accent": "#b03a48",
+    "cover": "assets/covers/operacao-big-hero.jpg",
+    "cast": [
+      {
+        "name": "Hiro Hamada",
+        "va": "Ryan Potter"
+      },
+      {
+        "name": "Baymax",
+        "va": "Scott Adsit"
+      },
+      {
+        "name": "Tadashi Hamada",
+        "va": "Daniel Henney"
+      },
+      {
+        "name": "GoGo Tomago",
+        "va": "Jamie Chung"
+      },
+      {
+        "name": "Wasabi",
+        "va": "Damon Wayans Jr."
+      },
+      {
+        "name": "Honey Lemon",
+        "va": "Genesis Rodriguez"
+      },
+      {
+        "name": "Fred",
+        "va": "T.J. Miller"
+      },
+      {
+        "name": "Robert Callaghan",
+        "va": "James Cromwell"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Operação Big Hero",
+            "titleOriginal": "Big Hero 6",
+            "aired": "2014-11-07",
+            "watched": true,
+            "duration": 102
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

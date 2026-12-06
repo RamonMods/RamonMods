@@ -1,0 +1,74 @@
+[
+  {
+    "id": "shang-chi-e-a-lenda-dos-dez-aneis",
+    "title": "Shang-Chi e a Lenda dos Dez Anéis",
+    "titleOriginal": "Shang-Chi and the Legend of the Ten Rings",
+    "type": "filme",
+    "year": 2021,
+    "runtime": 132,
+    "studio": "Marvel Studios",
+    "creator": "Destin Daniel Cretton",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Fantasia",
+      "Ficção científica"
+    ],
+    "synopsis": "Shang-Chi vive uma vida pacata em San Francisco até ser atacado pela organização dos Dez Anéis. Ele precisa enfrentar o pai, Xu Wenwu, e assumir o legado da mãe para proteger o reino de Ta Lo.",
+    "art": "city",
+    "accent": "#a67c00",
+    "cover": "assets/covers/shang-chi-e-a-lenda-dos-dez-aneis.jpg",
+    "cast": [
+      {
+        "name": "Shang-Chi",
+        "va": "Simu Liu"
+      },
+      {
+        "name": "Katy",
+        "va": "Awkwafina"
+      },
+      {
+        "name": "Xu Wenwu",
+        "va": "Tony Leung"
+      },
+      {
+        "name": "Xialing",
+        "va": "Meng'er Zhang"
+      },
+      {
+        "name": "Trevor Slattery",
+        "va": "Ben Kingsley"
+      },
+      {
+        "name": "Wong",
+        "va": "Benedict Wong"
+      },
+      {
+        "name": "Ying Li",
+        "va": "Fala Chen"
+      },
+      {
+        "name": "Abominação",
+        "va": "Tim Roth"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Shang-Chi e a Lenda dos Dez Anéis",
+            "titleOriginal": "Shang-Chi and the Legend of the Ten Rings",
+            "aired": "2021-09-03",
+            "watched": true,
+            "duration": 132
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

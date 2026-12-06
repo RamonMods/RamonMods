@@ -1,0 +1,148 @@
+[
+  {
+    "id": "ta-chovendo-hamburguer",
+    "title": "Tá Chovendo Hambúrguer",
+    "titleOriginal": "Cloudy with a Chance of Meatballs",
+    "type": "filme",
+    "year": 2009,
+    "runtime": 90,
+    "studio": "Sony Pictures Animation · Columbia Pictures",
+    "creator": "Phil Lord e Christopher Miller",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "Flint Lockwood, um inventor atrapalhado, cria uma máquina que transforma água em comida. Quando o aparelho sai de controle, a cidade de Boca Grande passa a ser atingida por tempestades de hambúrgueres e outros alimentos.",
+    "art": "city",
+    "accent": "#e67e22",
+    "cover": "assets/covers/ta-chovendo-hamburguer.jpg",
+    "cast": [
+      {
+        "name": "Flint Lockwood",
+        "va": "Bill Hader"
+      },
+      {
+        "name": "Sam Sparks",
+        "va": "Anna Faris"
+      },
+      {
+        "name": "Tim Lockwood",
+        "va": "James Caan"
+      },
+      {
+        "name": "Baby Brent",
+        "va": "Andy Samberg"
+      },
+      {
+        "name": "Prefeito Shelbourne",
+        "va": "Bruce Campbell"
+      },
+      {
+        "name": "Earl Devereaux",
+        "va": "Mr. T"
+      },
+      {
+        "name": "Cal Devereaux",
+        "va": "Bobb'e J. Thompson"
+      },
+      {
+        "name": "Manny",
+        "va": "Benjamin Bratt"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Tá Chovendo Hambúrguer",
+            "titleOriginal": "Cloudy with a Chance of Meatballs",
+            "aired": "2009-09-18",
+            "watched": true,
+            "duration": 90
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "ta-chovendo-hamburguer-2",
+    "title": "Tá Chovendo Hambúrguer 2",
+    "titleOriginal": "Cloudy with a Chance of Meatballs 2",
+    "type": "filme",
+    "year": 2013,
+    "runtime": 95,
+    "studio": "Sony Pictures Animation · Columbia Pictures",
+    "creator": "Cody Cameron e Kris Pearn",
+    "genres": [
+      "Animação",
+      "Comédia",
+      "Família",
+      "Aventura",
+      "Ficção científica"
+    ],
+    "synopsis": "A máquina de Flint continua funcionando e agora cria animais feitos de comida. Ele e seus amigos voltam a Boca Grande para desligá-la, mas descobrem que Chester V, o fundador da Live Corp, tem outros planos.",
+    "art": "city",
+    "accent": "#e67e22",
+    "cover": "assets/covers/ta-chovendo-hamburguer-2.jpg",
+    "cast": [
+      {
+        "name": "Flint Lockwood",
+        "va": "Bill Hader"
+      },
+      {
+        "name": "Sam Sparks",
+        "va": "Anna Faris"
+      },
+      {
+        "name": "Chester V",
+        "va": "Will Forte"
+      },
+      {
+        "name": "Barb",
+        "va": "Kristen Schaal"
+      },
+      {
+        "name": "Tim Lockwood",
+        "va": "James Caan"
+      },
+      {
+        "name": "Steve",
+        "va": "Neil Patrick Harris"
+      },
+      {
+        "name": "Manny",
+        "va": "Benjamin Bratt"
+      },
+      {
+        "name": "Earl Devereaux",
+        "va": "Terry Crews"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Tá Chovendo Hambúrguer 2",
+            "titleOriginal": "Cloudy with a Chance of Meatballs 2",
+            "aired": "2013-09-27",
+            "watched": true,
+            "duration": 95
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

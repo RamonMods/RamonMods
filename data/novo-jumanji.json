@@ -1,0 +1,220 @@
+[
+  {
+    "id": "jumanji",
+    "title": "Jumanji",
+    "titleOriginal": "Jumanji",
+    "type": "filme",
+    "year": 1995,
+    "runtime": 104,
+    "studio": "TriStar Pictures · Columbia Pictures",
+    "creator": "Joe Johnston",
+    "genres": [
+      "Aventura",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Alan Parrish encontra um jogo de tabuleiro mágico e é sugado para dentro dele. Décadas depois, duas crianças o libertam, mas precisam terminar a partida para desfazer o caos que o jogo traz à cidade.",
+    "art": "walls",
+    "accent": "#2e7d32",
+    "cover": "assets/covers/jumanji.jpg",
+    "cast": [
+      {
+        "name": "Alan Parrish",
+        "va": "Robin Williams"
+      },
+      {
+        "name": "Sarah Whittle",
+        "va": "Bonnie Hunt"
+      },
+      {
+        "name": "Judy Shepherd",
+        "va": "Kirsten Dunst"
+      },
+      {
+        "name": "Peter Shepherd",
+        "va": "Bradley Pierce"
+      },
+      {
+        "name": "Van Pelt",
+        "va": "Jonathan Hyde"
+      },
+      {
+        "name": "Sam Parrish",
+        "va": "Jonathan Hyde"
+      },
+      {
+        "name": "Nora Shepherd",
+        "va": "Bebe Neuwirth"
+      },
+      {
+        "name": "Carl Bentley",
+        "va": "David Alan Grier"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Jumanji",
+            "titleOriginal": "Jumanji",
+            "aired": "1995-12-15",
+            "watched": true,
+            "duration": 104
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "jumanji-bem-vindo-a-selva",
+    "title": "Jumanji: Bem-vindo à Selva",
+    "titleOriginal": "Jumanji: Welcome to the Jungle",
+    "type": "filme",
+    "year": 2017,
+    "runtime": 119,
+    "studio": "Columbia Pictures · Sony Pictures · Seven Bucks Productions",
+    "creator": "Jake Kasdan",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Quatro adolescentes encontram um videogame antigo e são sugados para a selva de Jumanji, presos nos corpos de seus avatares. Eles precisam completar a missão para voltar ao mundo real.",
+    "art": "walls",
+    "accent": "#2e7d32",
+    "cover": "assets/covers/jumanji-bem-vindo-a-selva.jpg",
+    "cast": [
+      {
+        "name": "Dr. Smolder Bravestone",
+        "va": "Dwayne Johnson"
+      },
+      {
+        "name": "Franklin Finbar",
+        "va": "Kevin Hart"
+      },
+      {
+        "name": "Professor Shelly Oberon",
+        "va": "Jack Black"
+      },
+      {
+        "name": "Ruby Roundhouse",
+        "va": "Karen Gillan"
+      },
+      {
+        "name": "Van Pelt",
+        "va": "Bobby Cannavale"
+      },
+      {
+        "name": "Nigel Billingsley",
+        "va": "Rhys Darby"
+      },
+      {
+        "name": "Alex Vreeke",
+        "va": "Nick Jonas"
+      },
+      {
+        "name": "Spencer",
+        "va": "Alex Wolff"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Jumanji: Bem-vindo à Selva",
+            "titleOriginal": "Jumanji: Welcome to the Jungle",
+            "aired": "2017-12-20",
+            "watched": true,
+            "duration": 119
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  },
+  {
+    "id": "jumanji-proxima-fase",
+    "title": "Jumanji: Próxima Fase",
+    "titleOriginal": "Jumanji: The Next Level",
+    "type": "filme",
+    "year": 2019,
+    "runtime": 123,
+    "studio": "Columbia Pictures · Sony Pictures · Seven Bucks Productions",
+    "creator": "Jake Kasdan",
+    "genres": [
+      "Ação",
+      "Aventura",
+      "Comédia",
+      "Família",
+      "Fantasia"
+    ],
+    "synopsis": "Os amigos voltam ao jogo para resgatar Spencer, mas o Jumanji mudou: novos cenários, novos avatares e os avós de Eddie e Milo entram na partida. Agora, todos precisam sobreviver e escapar outra vez.",
+    "art": "walls",
+    "accent": "#2e7d32",
+    "cover": "assets/covers/jumanji-proxima-fase.jpg",
+    "cast": [
+      {
+        "name": "Dr. Smolder Bravestone",
+        "va": "Dwayne Johnson"
+      },
+      {
+        "name": "Franklin Finbar",
+        "va": "Kevin Hart"
+      },
+      {
+        "name": "Professor Shelly Oberon",
+        "va": "Jack Black"
+      },
+      {
+        "name": "Ruby Roundhouse",
+        "va": "Karen Gillan"
+      },
+      {
+        "name": "Ming Fleetfoot",
+        "va": "Awkwafina"
+      },
+      {
+        "name": "Eddie Gilpin",
+        "va": "Danny DeVito"
+      },
+      {
+        "name": "Milo Walker",
+        "va": "Danny Glover"
+      },
+      {
+        "name": "Jurgen the Brutal",
+        "va": "Rory McCann"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "filme",
+        "title": "Filme",
+        "episodes": [
+          {
+            "n": 1,
+            "title": "Jumanji: Próxima Fase",
+            "titleOriginal": "Jumanji: The Next Level",
+            "aired": "2019-12-13",
+            "watched": true,
+            "duration": 123
+          }
+        ]
+      }
+    ],
+    "specials": [],
+    "totalEpisodes": 1
+  }
+]

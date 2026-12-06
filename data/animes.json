@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T22:19:04.127Z",
+  "updatedAt": "2026-12-06T22:47:32.245Z",
   "source": "https://en.wikipedia.org/wiki/List_of_Attack_on_Titan_episodes · https://www.tvmaze.com/shows/78665/dexter-resurrection",
   "animes": [
     {
@@ -16242,6 +16242,3595 @@
       "specials": [],
       "totalEpisodes": 6,
       "totalSpecials": 0
+    },
+    {
+      "id": "hotel-transilvania",
+      "title": "Hotel Transilvânia",
+      "titleOriginal": "Hotel Transylvania",
+      "type": "filme",
+      "year": 2012,
+      "runtime": 91,
+      "studio": "Sony Pictures Animation · Columbia Pictures",
+      "creator": "Genndy Tartakovsky",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Fantasia"
+      ],
+      "synopsis": "O conde Drácula administra um hotel exclusivo para monstros, longe da ameaça dos humanos. Quando o jovem Jonathan aparece por acidente, a rotina do hotel e a proteção de sua filha Mavis mudam para sempre.",
+      "art": "monster",
+      "accent": "#6b4c9a",
+      "cover": "assets/covers/hotel-transilvania.jpg",
+      "cast": [
+        {
+          "name": "Drácula",
+          "va": "Adam Sandler"
+        },
+        {
+          "name": "Mavis",
+          "va": "Selena Gomez"
+        },
+        {
+          "name": "Jonathan",
+          "va": "Andy Samberg"
+        },
+        {
+          "name": "Frankenstein",
+          "va": "Kevin James"
+        },
+        {
+          "name": "Wayne",
+          "va": "Steve Buscemi"
+        },
+        {
+          "name": "Murray",
+          "va": "CeeLo Green"
+        },
+        {
+          "name": "Griffin",
+          "va": "David Spade"
+        },
+        {
+          "name": "Eunice",
+          "va": "Fran Drescher"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Hotel Transilvânia",
+              "titleOriginal": "Hotel Transylvania",
+              "aired": "2012-10-05",
+              "watched": true,
+              "duration": 91
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "hotel-transilvania-2",
+      "title": "Hotel Transilvânia 2",
+      "titleOriginal": "Hotel Transylvania 2",
+      "type": "filme",
+      "year": 2015,
+      "runtime": 89,
+      "studio": "Sony Pictures Animation · Columbia Pictures",
+      "creator": "Genndy Tartakovsky",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Fantasia"
+      ],
+      "synopsis": "Drácula fica feliz com a chegada do neto Dennis, mas teme que o menino não desenvolva poderes de vampiro. Ele organiza uma viagem para despertar o lado monstruoso do garoto antes que seja tarde.",
+      "art": "monster",
+      "accent": "#6b4c9a",
+      "cover": "assets/covers/hotel-transilvania-2.jpg",
+      "cast": [
+        {
+          "name": "Drácula",
+          "va": "Adam Sandler"
+        },
+        {
+          "name": "Mavis",
+          "va": "Selena Gomez"
+        },
+        {
+          "name": "Jonathan",
+          "va": "Andy Samberg"
+        },
+        {
+          "name": "Dennis",
+          "va": "Asher Blinkoff"
+        },
+        {
+          "name": "Vlad",
+          "va": "Mel Brooks"
+        },
+        {
+          "name": "Frankenstein",
+          "va": "Kevin James"
+        },
+        {
+          "name": "Wayne",
+          "va": "Steve Buscemi"
+        },
+        {
+          "name": "Murray",
+          "va": "Keegan-Michael Key"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Hotel Transilvânia 2",
+              "titleOriginal": "Hotel Transylvania 2",
+              "aired": "2015-09-24",
+              "watched": true,
+              "duration": 89
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "hotel-transilvania-3-ferias-monstruosas",
+      "title": "Hotel Transilvânia 3: Férias Monstruosas",
+      "titleOriginal": "Hotel Transylvania 3: Summer Vacation",
+      "type": "filme",
+      "year": 2018,
+      "runtime": 97,
+      "studio": "Sony Pictures Animation · Columbia Pictures",
+      "creator": "Genndy Tartakovsky",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Fantasia"
+      ],
+      "synopsis": "A família de monstros embarca em um cruzeiro para descansar. Drácula se apaixona pela capitã Ericka, sem saber que ela é descendente de Van Helsing e planeja destruí-lo.",
+      "art": "monster",
+      "accent": "#6b4c9a",
+      "cover": "assets/covers/hotel-transilvania-3-ferias-monstruosas.jpg",
+      "cast": [
+        {
+          "name": "Drácula",
+          "va": "Adam Sandler"
+        },
+        {
+          "name": "Mavis",
+          "va": "Selena Gomez"
+        },
+        {
+          "name": "Jonathan",
+          "va": "Andy Samberg"
+        },
+        {
+          "name": "Ericka",
+          "va": "Kathryn Hahn"
+        },
+        {
+          "name": "Van Helsing",
+          "va": "Jim Gaffigan"
+        },
+        {
+          "name": "Frankenstein",
+          "va": "Kevin James"
+        },
+        {
+          "name": "Wayne",
+          "va": "Steve Buscemi"
+        },
+        {
+          "name": "Murray",
+          "va": "Keegan-Michael Key"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Hotel Transilvânia 3: Férias Monstruosas",
+              "titleOriginal": "Hotel Transylvania 3: Summer Vacation",
+              "aired": "2018-07-26",
+              "watched": true,
+              "duration": 97
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "hotel-transilvania-transformonstrao",
+      "title": "Hotel Transilvânia: Transformonstrão",
+      "titleOriginal": "Hotel Transylvania: Transformania",
+      "type": "filme",
+      "year": 2022,
+      "runtime": 87,
+      "studio": "Sony Pictures Animation · Amazon Studios",
+      "creator": "Derek Drymon e Jennifer Kluska",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Fantasia"
+      ],
+      "synopsis": "Van Helsing cria um raio que transforma monstros em humanos e humanos em monstros. Drácula e Jonathan precisam correr contra o tempo para reverter o efeito e salvar a todos.",
+      "art": "monster",
+      "accent": "#6b4c9a",
+      "cover": "assets/covers/hotel-transilvania-transformonstrao.jpg",
+      "cast": [
+        {
+          "name": "Drácula",
+          "va": "Brian Hull"
+        },
+        {
+          "name": "Jonathan",
+          "va": "Andy Samberg"
+        },
+        {
+          "name": "Mavis",
+          "va": "Selena Gomez"
+        },
+        {
+          "name": "Ericka",
+          "va": "Kathryn Hahn"
+        },
+        {
+          "name": "Van Helsing",
+          "va": "Jim Gaffigan"
+        },
+        {
+          "name": "Frankenstein",
+          "va": "Brad Abrell"
+        },
+        {
+          "name": "Wayne",
+          "va": "Steve Buscemi"
+        },
+        {
+          "name": "Murray",
+          "va": "Keegan-Michael Key"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Hotel Transilvânia: Transformonstrão",
+              "titleOriginal": "Hotel Transylvania: Transformania",
+              "aired": "2022-01-14",
+              "watched": true,
+              "duration": 87
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "universidade-de-monstros",
+      "title": "Universidade de Monstros",
+      "titleOriginal": "Monsters University",
+      "type": "filme",
+      "year": 2013,
+      "runtime": 104,
+      "studio": "Pixar · Walt Disney Studios",
+      "creator": "Dan Scanlon",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Fantasia"
+      ],
+      "synopsis": "Antes de trabalharem juntos, Mike Wazowski e James P. Sullivan se conhecem na Universidade de Monstros. A rivalidade entre os dois vira uma amizade improvável quando precisam unir forças para vencer a Copa dos Sustos.",
+      "art": "monster",
+      "accent": "#2b7a78",
+      "cover": "assets/covers/universidade-de-monstros.jpg",
+      "cast": [
+        {
+          "name": "Mike Wazowski",
+          "va": "Billy Crystal"
+        },
+        {
+          "name": "Sulley",
+          "va": "John Goodman"
+        },
+        {
+          "name": "Randall Boggs",
+          "va": "Steve Buscemi"
+        },
+        {
+          "name": "Dean Hardscrabble",
+          "va": "Helen Mirren"
+        },
+        {
+          "name": "Terri e Terry",
+          "va": "Sean Hayes"
+        },
+        {
+          "name": "Don Carlton",
+          "va": "Joel Murray"
+        },
+        {
+          "name": "Squishy",
+          "va": "Peter Sohn"
+        },
+        {
+          "name": "Art",
+          "va": "Charlie Day"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Universidade de Monstros",
+              "titleOriginal": "Monsters University",
+              "aired": "2013-06-28",
+              "watched": true,
+              "duration": 104
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "valente",
+      "title": "Valente",
+      "titleOriginal": "Brave",
+      "type": "filme",
+      "year": 2012,
+      "runtime": 93,
+      "studio": "Pixar · Walt Disney Studios",
+      "creator": "Mark Andrews e Brenda Chapman",
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Família",
+        "Fantasia"
+      ],
+      "synopsis": "Merida é uma princesa escocesa que desafia as tradições do reino ao recusar um casamento arranjado. Um feitiço lançado por uma bruxa transforma sua mãe em urso e obriga as duas a encontrar uma forma de reverter o encanto.",
+      "art": "monster",
+      "accent": "#b3212b",
+      "cover": "assets/covers/valente.jpg",
+      "cast": [
+        {
+          "name": "Merida",
+          "va": "Kelly Macdonald"
+        },
+        {
+          "name": "Rainha Elinor",
+          "va": "Emma Thompson"
+        },
+        {
+          "name": "Rei Fergus",
+          "va": "Billy Connolly"
+        },
+        {
+          "name": "Bruxa",
+          "va": "Julie Walters"
+        },
+        {
+          "name": "Mor'du",
+          "va": "voz de efeitos"
+        },
+        {
+          "name": "Lorde MacGuffin",
+          "va": "Kevin McKidd"
+        },
+        {
+          "name": "Lorde Macintosh",
+          "va": "Craig Ferguson"
+        },
+        {
+          "name": "Lorde Dingwall",
+          "va": "Robbie Coltrane"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Valente",
+              "titleOriginal": "Brave",
+              "aired": "2012-06-22",
+              "watched": true,
+              "duration": 93
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "as-tartarugas-ninja-1990",
+      "title": "As Tartarugas Ninja",
+      "titleOriginal": "Teenage Mutant Ninja Turtles",
+      "type": "filme",
+      "year": 1990,
+      "runtime": 93,
+      "studio": "New Line Cinema · Golden Harvest",
+      "creator": "Steve Barron",
+      "genres": [
+        "Ação",
+        "Aventura",
+        "Comédia",
+        "Família"
+      ],
+      "synopsis": "Em Nova York, a repórter April O'Neil investiga uma onda de crimes do Clã do Pé. Ela conhece as Tartarugas Ninja, que vivem nos esgotos com o Mestre Splinter e enfrentam o vilão Destruidor.",
+      "art": "turtle",
+      "accent": "#2e7d32",
+      "cover": "assets/covers/as-tartarugas-ninja-1990.jpg",
+      "cast": [
+        {
+          "name": "Leonardo",
+          "va": "Brian Tochi"
+        },
+        {
+          "name": "Raphael",
+          "va": "Josh Pais"
+        },
+        {
+          "name": "Michelangelo",
+          "va": "Robbie Rist"
+        },
+        {
+          "name": "Donatello",
+          "va": "Corey Feldman"
+        },
+        {
+          "name": "April O'Neil",
+          "va": "Judith Hoag"
+        },
+        {
+          "name": "Casey Jones",
+          "va": "Elias Koteas"
+        },
+        {
+          "name": "Mestre Splinter",
+          "va": "Kevin Clash"
+        },
+        {
+          "name": "Destruidor",
+          "va": "David McCharen"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "As Tartarugas Ninja",
+              "titleOriginal": "Teenage Mutant Ninja Turtles",
+              "aired": "1990-03-30",
+              "watched": true,
+              "duration": 93
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "as-tartarugas-ninja-2-o-segredo-do-ooze",
+      "title": "As Tartarugas Ninja II: O Segredo do Ooze",
+      "titleOriginal": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+      "type": "filme",
+      "year": 1991,
+      "runtime": 88,
+      "studio": "New Line Cinema",
+      "creator": "Michael Pressman",
+      "genres": [
+        "Ação",
+        "Aventura",
+        "Comédia",
+        "Família"
+      ],
+      "synopsis": "As Tartarugas descobrem a origem do ooze que as transformou. Enquanto isso, o Destruidor retorna e cria novos mutantes para se vingar.",
+      "art": "turtle",
+      "accent": "#2e7d32",
+      "cover": "assets/covers/as-tartarugas-ninja-2-o-segredo-do-ooze.jpg",
+      "cast": [
+        {
+          "name": "Leonardo",
+          "va": "Mark Caso"
+        },
+        {
+          "name": "Raphael",
+          "va": "Kenn Scott"
+        },
+        {
+          "name": "Michelangelo",
+          "va": "Michelan Sisti"
+        },
+        {
+          "name": "Donatello",
+          "va": "Leif Tilden"
+        },
+        {
+          "name": "April O'Neil",
+          "va": "Paige Turco"
+        },
+        {
+          "name": "Keno",
+          "va": "Ernie Reyes Jr."
+        },
+        {
+          "name": "Destruidor",
+          "va": "François Chau"
+        },
+        {
+          "name": "Mestre Splinter",
+          "va": "Kevin Clash"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "As Tartarugas Ninja II: O Segredo do Ooze",
+              "titleOriginal": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+              "aired": "1991-03-22",
+              "watched": true,
+              "duration": 88
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "as-tartarugas-ninja-3",
+      "title": "As Tartarugas Ninja III",
+      "titleOriginal": "Teenage Mutant Ninja Turtles III",
+      "type": "filme",
+      "year": 1993,
+      "runtime": 96,
+      "studio": "New Line Cinema",
+      "creator": "Stuart Gillard",
+      "genres": [
+        "Ação",
+        "Aventura",
+        "Comédia",
+        "Família"
+      ],
+      "synopsis": "Um cetro mágico transporta as Tartarugas para o Japão feudal, onde precisam resgatar April e enfrentar um senhor da guerra.",
+      "art": "turtle",
+      "accent": "#2e7d32",
+      "cover": "assets/covers/as-tartarugas-ninja-3.jpg",
+      "cast": [
+        {
+          "name": "Leonardo",
+          "va": "Mark Caso"
+        },
+        {
+          "name": "Raphael",
+          "va": "Kenn Scott"
+        },
+        {
+          "name": "Michelangelo",
+          "va": "Jim Raposa"
+        },
+        {
+          "name": "Donatello",
+          "va": "Corey Feldman"
+        },
+        {
+          "name": "April O'Neil",
+          "va": "Paige Turco"
+        },
+        {
+          "name": "Casey Jones",
+          "va": "Elias Koteas"
+        },
+        {
+          "name": "Kenshin",
+          "va": "Sab Shimono"
+        },
+        {
+          "name": "Walker",
+          "va": "Stuart Wilson"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "As Tartarugas Ninja III",
+              "titleOriginal": "Teenage Mutant Ninja Turtles III",
+              "aired": "1993-03-19",
+              "watched": true,
+              "duration": 96
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "tartarugas-ninja-2007",
+      "title": "Tartarugas Ninja",
+      "titleOriginal": "TMNT",
+      "type": "filme",
+      "year": 2007,
+      "runtime": 87,
+      "studio": "Imagi Animation Studios · Warner Bros.",
+      "creator": "Kevin Munroe",
+      "genres": [
+        "Animação",
+        "Ação",
+        "Aventura",
+        "Família"
+      ],
+      "synopsis": "Após a derrota do Destruidor, as Tartarugas se separaram. Leonardo retorna para reunir o grupo e enfrentar uma nova ameaça ligada a antigos guerreiros.",
+      "art": "turtle",
+      "accent": "#2e7d32",
+      "cover": "assets/covers/tartarugas-ninja-2007.jpg",
+      "cast": [
+        {
+          "name": "Leonardo",
+          "va": "James Arnold Taylor"
+        },
+        {
+          "name": "Raphael",
+          "va": "Nolan North"
+        },
+        {
+          "name": "Michelangelo",
+          "va": "Mikey Kelley"
+        },
+        {
+          "name": "Donatello",
+          "va": "Mitchell Whitfield"
+        },
+        {
+          "name": "April O'Neil",
+          "va": "Sarah Michelle Gellar"
+        },
+        {
+          "name": "Casey Jones",
+          "va": "Chris Evans"
+        },
+        {
+          "name": "Mestre Splinter",
+          "va": "Mako"
+        },
+        {
+          "name": "Karai",
+          "va": "Zhang Ziyi"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Tartarugas Ninja",
+              "titleOriginal": "TMNT",
+              "aired": "2007-03-23",
+              "watched": true,
+              "duration": 87
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "tartarugas-ninja-2014",
+      "title": "Tartarugas Ninja",
+      "titleOriginal": "Teenage Mutant Ninja Turtles",
+      "type": "filme",
+      "year": 2014,
+      "runtime": 101,
+      "studio": "Paramount Pictures · Nickelodeon Movies · Platinum Dunes",
+      "creator": "Jonathan Liebesman",
+      "genres": [
+        "Ação",
+        "Aventura",
+        "Comédia",
+        "Família"
+      ],
+      "synopsis": "A jornalista April O'Neil descobre a existência de quatro tartarugas mutantes que protegem Nova York. Elas precisam deter o Destruidor e o Clã do Pé.",
+      "art": "turtle",
+      "accent": "#2e7d32",
+      "cover": "assets/covers/tartarugas-ninja-2014.jpg",
+      "cast": [
+        {
+          "name": "Leonardo",
+          "va": "Pete Ploszek"
+        },
+        {
+          "name": "Raphael",
+          "va": "Alan Ritchson"
+        },
+        {
+          "name": "Michelangelo",
+          "va": "Noel Fisher"
+        },
+        {
+          "name": "Donatello",
+          "va": "Jeremy Howard"
+        },
+        {
+          "name": "April O'Neil",
+          "va": "Megan Fox"
+        },
+        {
+          "name": "Vernon Fenwick",
+          "va": "Will Arnett"
+        },
+        {
+          "name": "Destruidor",
+          "va": "Tohoru Masamune"
+        },
+        {
+          "name": "Mestre Splinter",
+          "va": "Danny Woodburn"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Tartarugas Ninja",
+              "titleOriginal": "Teenage Mutant Ninja Turtles",
+              "aired": "2014-08-08",
+              "watched": true,
+              "duration": 101
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "tartarugas-ninja-fora-das-sombras",
+      "title": "Tartarugas Ninja: Fora das Sombras",
+      "titleOriginal": "Teenage Mutant Ninja Turtles: Out of the Shadows",
+      "type": "filme",
+      "year": 2016,
+      "runtime": 112,
+      "studio": "Paramount Pictures · Nickelodeon Movies · Platinum Dunes",
+      "creator": "Dave Green",
+      "genres": [
+        "Ação",
+        "Aventura",
+        "Comédia",
+        "Família"
+      ],
+      "synopsis": "As Tartarugas enfrentam o Destruidor, que se une ao cientista Baxter Stockman para criar novos vilões: Bebop e Rocksteady.",
+      "art": "turtle",
+      "accent": "#2e7d32",
+      "cover": "assets/covers/tartarugas-ninja-fora-das-sombras.jpg",
+      "cast": [
+        {
+          "name": "Leonardo",
+          "va": "Pete Ploszek"
+        },
+        {
+          "name": "Raphael",
+          "va": "Alan Ritchson"
+        },
+        {
+          "name": "Michelangelo",
+          "va": "Noel Fisher"
+        },
+        {
+          "name": "Donatello",
+          "va": "Jeremy Howard"
+        },
+        {
+          "name": "April O'Neil",
+          "va": "Megan Fox"
+        },
+        {
+          "name": "Casey Jones",
+          "va": "Stephen Amell"
+        },
+        {
+          "name": "Destruidor",
+          "va": "Brian Tee"
+        },
+        {
+          "name": "Krang",
+          "va": "Brad Garrett"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Tartarugas Ninja: Fora das Sombras",
+              "titleOriginal": "Teenage Mutant Ninja Turtles: Out of the Shadows",
+              "aired": "2016-06-03",
+              "watched": true,
+              "duration": 112
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "tartarugas-ninja-caos-mutante",
+      "title": "Tartarugas Ninja: Caos Mutante",
+      "titleOriginal": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+      "type": "filme",
+      "year": 2023,
+      "runtime": 99,
+      "studio": "Nickelodeon Movies · Point Grey Pictures · Paramount Pictures",
+      "creator": "Jeff Rowe e Kyler Spears",
+      "genres": [
+        "Animação",
+        "Ação",
+        "Aventura",
+        "Comédia",
+        "Família"
+      ],
+      "synopsis": "As Tartarugas saem dos esgotos para tentar viver como adolescentes normais em Nova York. Elas acabam enfrentando um exército de mutantes liderado por Super Mosca.",
+      "art": "turtle",
+      "accent": "#2e7d32",
+      "cover": "assets/covers/tartarugas-ninja-caos-mutante.jpg",
+      "cast": [
+        {
+          "name": "Leonardo",
+          "va": "Nicolas Cantu"
+        },
+        {
+          "name": "Raphael",
+          "va": "Brady Noon"
+        },
+        {
+          "name": "Michelangelo",
+          "va": "Shamon Brown Jr."
+        },
+        {
+          "name": "Donatello",
+          "va": "Micah Abbey"
+        },
+        {
+          "name": "April O'Neil",
+          "va": "Ayo Edebiri"
+        },
+        {
+          "name": "Mestre Splinter",
+          "va": "Jackie Chan"
+        },
+        {
+          "name": "Super Mosca",
+          "va": "Ice Cube"
+        },
+        {
+          "name": "Bebop",
+          "va": "Seth Rogen"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Tartarugas Ninja: Caos Mutante",
+              "titleOriginal": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+              "aired": "2023-08-02",
+              "watched": true,
+              "duration": 99
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "alvin-e-os-esquilos",
+      "title": "Alvin e os Esquilos",
+      "titleOriginal": "Alvin and the Chipmunks",
+      "type": "filme",
+      "year": 2007,
+      "runtime": 92,
+      "studio": "20th Century Fox · Fox 2000 Pictures · Regency Enterprises",
+      "creator": "Tim Hill",
+      "genres": [
+        "Comédia",
+        "Família",
+        "Música",
+        "Aventura"
+      ],
+      "synopsis": "Dave Seville, um compositor frustrado, descobre três esquilos falantes — Alvin, Simon e Theodore — e transforma o trio em estrela da música. O sucesso atrai a ganância do produtor Ian Hawke.",
+      "art": "city",
+      "accent": "#c0392b",
+      "cover": "assets/covers/alvin-e-os-esquilos.jpg",
+      "cast": [
+        {
+          "name": "Dave Seville",
+          "va": "Jason Lee"
+        },
+        {
+          "name": "Alvin",
+          "va": "Justin Long"
+        },
+        {
+          "name": "Simon",
+          "va": "Matthew Gray Gubler"
+        },
+        {
+          "name": "Theodore",
+          "va": "Jesse McCartney"
+        },
+        {
+          "name": "Ian Hawke",
+          "va": "David Cross"
+        },
+        {
+          "name": "Claire Wilson",
+          "va": "Cameron Richardson"
+        },
+        {
+          "name": "Gail",
+          "va": "Jane Lynch"
+        },
+        {
+          "name": "Amy",
+          "va": "Veronica Alicino"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Alvin e os Esquilos",
+              "titleOriginal": "Alvin and the Chipmunks",
+              "aired": "2007-12-14",
+              "watched": true,
+              "duration": 92
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "alvin-e-os-esquilos-2",
+      "title": "Alvin e os Esquilos 2",
+      "titleOriginal": "Alvin and the Chipmunks: The Squeakquel",
+      "type": "filme",
+      "year": 2009,
+      "runtime": 88,
+      "studio": "20th Century Fox · Regency Enterprises · Bagdasarian Productions",
+      "creator": "Betty Thomas",
+      "genres": [
+        "Comédia",
+        "Família",
+        "Música",
+        "Aventura"
+      ],
+      "synopsis": "Os esquilos vão para a escola enquanto Dave se recupera de um acidente. Eles conhecem as Chipettes — Brittany, Jeanette e Eleanor — e disputam o concurso musical da escola.",
+      "art": "city",
+      "accent": "#c0392b",
+      "cover": "assets/covers/alvin-e-os-esquilos-2.jpg",
+      "cast": [
+        {
+          "name": "Dave Seville",
+          "va": "Jason Lee"
+        },
+        {
+          "name": "Alvin",
+          "va": "Justin Long"
+        },
+        {
+          "name": "Simon",
+          "va": "Matthew Gray Gubler"
+        },
+        {
+          "name": "Theodore",
+          "va": "Jesse McCartney"
+        },
+        {
+          "name": "Brittany",
+          "va": "Christina Applegate"
+        },
+        {
+          "name": "Jeanette",
+          "va": "Anna Faris"
+        },
+        {
+          "name": "Eleanor",
+          "va": "Amy Poehler"
+        },
+        {
+          "name": "Ian Hawke",
+          "va": "David Cross"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Alvin e os Esquilos 2",
+              "titleOriginal": "Alvin and the Chipmunks: The Squeakquel",
+              "aired": "2009-12-23",
+              "watched": true,
+              "duration": 88
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "alvin-e-os-esquilos-3",
+      "title": "Alvin e os Esquilos 3",
+      "titleOriginal": "Alvin and the Chipmunks: Chipwrecked",
+      "type": "filme",
+      "year": 2011,
+      "runtime": 87,
+      "studio": "20th Century Fox · Regency Enterprises · Bagdasarian Productions",
+      "creator": "Mike Mitchell",
+      "genres": [
+        "Comédia",
+        "Família",
+        "Música",
+        "Aventura"
+      ],
+      "synopsis": "Em um cruzeiro, Alvin provoca um acidente e os esquilos vão parar em uma ilha deserta. Dave e Ian partem para resgatá-los enquanto o grupo tenta sobreviver à aventura.",
+      "art": "city",
+      "accent": "#c0392b",
+      "cover": "assets/covers/alvin-e-os-esquilos-3.jpg",
+      "cast": [
+        {
+          "name": "Dave Seville",
+          "va": "Jason Lee"
+        },
+        {
+          "name": "Alvin",
+          "va": "Justin Long"
+        },
+        {
+          "name": "Simon",
+          "va": "Matthew Gray Gubler"
+        },
+        {
+          "name": "Theodore",
+          "va": "Jesse McCartney"
+        },
+        {
+          "name": "Brittany",
+          "va": "Christina Applegate"
+        },
+        {
+          "name": "Jeanette",
+          "va": "Anna Faris"
+        },
+        {
+          "name": "Eleanor",
+          "va": "Amy Poehler"
+        },
+        {
+          "name": "Ian Hawke",
+          "va": "David Cross"
+        },
+        {
+          "name": "Zoe",
+          "va": "Jenny Slate"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Alvin e os Esquilos 3",
+              "titleOriginal": "Alvin and the Chipmunks: Chipwrecked",
+              "aired": "2011-12-16",
+              "watched": true,
+              "duration": 87
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "alvin-e-os-esquilos-na-estrada",
+      "title": "Alvin e os Esquilos: Na Estrada",
+      "titleOriginal": "Alvin and the Chipmunks: The Road Chip",
+      "type": "filme",
+      "year": 2015,
+      "runtime": 92,
+      "studio": "20th Century Fox · Regency Enterprises · Bagdasarian Productions",
+      "creator": "Walt Becker",
+      "genres": [
+        "Comédia",
+        "Família",
+        "Música",
+        "Aventura"
+      ],
+      "synopsis": "Alvin, Simon e Theodore acham que Dave vai se casar e se mudar, então fazem uma viagem cross-country para impedir o casamento — e acabam se aproximando do futuro enteado.",
+      "art": "city",
+      "accent": "#c0392b",
+      "cover": "assets/covers/alvin-e-os-esquilos-na-estrada.jpg",
+      "cast": [
+        {
+          "name": "Dave Seville",
+          "va": "Jason Lee"
+        },
+        {
+          "name": "Alvin",
+          "va": "Justin Long"
+        },
+        {
+          "name": "Simon",
+          "va": "Matthew Gray Gubler"
+        },
+        {
+          "name": "Theodore",
+          "va": "Jesse McCartney"
+        },
+        {
+          "name": "Brittany",
+          "va": "Christina Applegate"
+        },
+        {
+          "name": "Jeanette",
+          "va": "Anna Faris"
+        },
+        {
+          "name": "Eleanor",
+          "va": "Kaley Cuoco"
+        },
+        {
+          "name": "Miles",
+          "va": "Josh Green"
+        },
+        {
+          "name": "Shira",
+          "va": "Kimberly Williams-Paisley"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Alvin e os Esquilos: Na Estrada",
+              "titleOriginal": "Alvin and the Chipmunks: The Road Chip",
+              "aired": "2015-12-18",
+              "watched": true,
+              "duration": 92
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "sonic-o-filme",
+      "title": "Sonic: O Filme",
+      "titleOriginal": "Sonic the Hedgehog",
+      "type": "filme",
+      "year": 2020,
+      "runtime": 99,
+      "studio": "Paramount Pictures · Sega Sammy Group · Original Film",
+      "creator": "Jeff Fowler",
+      "genres": [
+        "Ação",
+        "Aventura",
+        "Comédia",
+        "Família",
+        "Ficção científica"
+      ],
+      "synopsis": "Sonic, um ouriço azul com supervelocidade, foge para a Terra e se esconde em Green Hills. Ele faz amizade com o xerife Tom Wachowski e precisa escapar do Dr. Robotnik.",
+      "art": "speed",
+      "accent": "#1d5fa8",
+      "cover": "assets/covers/sonic-o-filme.jpg",
+      "cast": [
+        {
+          "name": "Sonic",
+          "va": "Ben Schwartz"
+        },
+        {
+          "name": "Tom Wachowski",
+          "va": "James Marsden"
+        },
+        {
+          "name": "Dr. Robotnik",
+          "va": "Jim Carrey"
+        },
+        {
+          "name": "Maddie Wachowski",
+          "va": "Tika Sumpter"
+        },
+        {
+          "name": "Wade Whipple",
+          "va": "Adam Pally"
+        },
+        {
+          "name": "Rachel",
+          "va": "Natasha Rothwell"
+        },
+        {
+          "name": "Comandante Walters",
+          "va": "Tom Butler"
+        },
+        {
+          "name": "Ozzie",
+          "va": "Frank C. Turner"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Sonic: O Filme",
+              "titleOriginal": "Sonic the Hedgehog",
+              "aired": "2020-02-14",
+              "watched": true,
+              "duration": 99
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "sonic-2-o-filme",
+      "title": "Sonic 2: O Filme",
+      "titleOriginal": "Sonic the Hedgehog 2",
+      "type": "filme",
+      "year": 2022,
+      "runtime": 122,
+      "studio": "Paramount Pictures · Sega Sammy Group · Original Film",
+      "creator": "Jeff Fowler",
+      "genres": [
+        "Ação",
+        "Aventura",
+        "Comédia",
+        "Família",
+        "Ficção científica"
+      ],
+      "synopsis": "Sonic e Tails se unem para impedir Robotnik, que volta da zona do cogumelo com Knuckles em busca da Esmeralda Mestre e de uma fonte de poder capaz de destruir o mundo.",
+      "art": "speed",
+      "accent": "#1d5fa8",
+      "cover": "assets/covers/sonic-2-o-filme.jpg",
+      "cast": [
+        {
+          "name": "Sonic",
+          "va": "Ben Schwartz"
+        },
+        {
+          "name": "Tom Wachowski",
+          "va": "James Marsden"
+        },
+        {
+          "name": "Dr. Robotnik",
+          "va": "Jim Carrey"
+        },
+        {
+          "name": "Tails",
+          "va": "Colleen O'Shaughnessey"
+        },
+        {
+          "name": "Knuckles",
+          "va": "Idris Elba"
+        },
+        {
+          "name": "Maddie Wachowski",
+          "va": "Tika Sumpter"
+        },
+        {
+          "name": "Rachel",
+          "va": "Natasha Rothwell"
+        },
+        {
+          "name": "Agente Stone",
+          "va": "Lee Majdoub"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Sonic 2: O Filme",
+              "titleOriginal": "Sonic the Hedgehog 2",
+              "aired": "2022-04-08",
+              "watched": true,
+              "duration": 122
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "sonic-3-o-filme",
+      "title": "Sonic 3: O Filme",
+      "titleOriginal": "Sonic the Hedgehog 3",
+      "type": "filme",
+      "year": 2024,
+      "runtime": 110,
+      "studio": "Paramount Pictures · Sega Sammy Group · Original Film",
+      "creator": "Jeff Fowler",
+      "genres": [
+        "Ação",
+        "Aventura",
+        "Comédia",
+        "Família",
+        "Ficção científica"
+      ],
+      "synopsis": "Sonic, Tails e Knuckles enfrentam Shadow, um experimento secreto com poderes semelhantes aos de Sonic, enquanto Robotnik e o avô Gerald planejam uma vingança contra a humanidade.",
+      "art": "speed",
+      "accent": "#1d5fa8",
+      "cover": "assets/covers/sonic-3-o-filme.jpg",
+      "cast": [
+        {
+          "name": "Sonic",
+          "va": "Ben Schwartz"
+        },
+        {
+          "name": "Tom Wachowski",
+          "va": "James Marsden"
+        },
+        {
+          "name": "Dr. Robotnik",
+          "va": "Jim Carrey"
+        },
+        {
+          "name": "Tails",
+          "va": "Colleen O'Shaughnessey"
+        },
+        {
+          "name": "Knuckles",
+          "va": "Idris Elba"
+        },
+        {
+          "name": "Shadow",
+          "va": "Keanu Reeves"
+        },
+        {
+          "name": "Maddie Wachowski",
+          "va": "Tika Sumpter"
+        },
+        {
+          "name": "Gerald Robotnik",
+          "va": "Jim Carrey"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Sonic 3: O Filme",
+              "titleOriginal": "Sonic the Hedgehog 3",
+              "aired": "2024-12-20",
+              "watched": true,
+              "duration": 110
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "a-origem-dos-guardioes",
+      "title": "A Origem dos Guardiões",
+      "titleOriginal": "Rise of the Guardians",
+      "type": "filme",
+      "year": 2012,
+      "runtime": 97,
+      "studio": "DreamWorks Animation",
+      "creator": "Peter Ramsey",
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Família",
+        "Fantasia"
+      ],
+      "synopsis": "Jack Frost, um espírito do inverno invisível aos olhos das crianças, é recrutado pelos Guardiões — Papai Noel, Coelhinho da Páscoa, Fada do Dente e Sandman — para deter o Pesadelo, que quer espalhar medo pelo mundo.",
+      "art": "moon",
+      "accent": "#3f6f8f",
+      "cover": "assets/covers/a-origem-dos-guardioes.jpg",
+      "cast": [
+        {
+          "name": "Jack Frost",
+          "va": "Chris Pine"
+        },
+        {
+          "name": "Pitch",
+          "va": "Jude Law"
+        },
+        {
+          "name": "North",
+          "va": "Alec Baldwin"
+        },
+        {
+          "name": "Bunny",
+          "va": "Hugh Jackman"
+        },
+        {
+          "name": "Tooth",
+          "va": "Isla Fisher"
+        },
+        {
+          "name": "Jamie",
+          "va": "Dakota Goyo"
+        },
+        {
+          "name": "Sandy",
+          "va": "Sem voz"
+        },
+        {
+          "name": "Sophie",
+          "va": "Georgie Grieve"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "A Origem dos Guardiões",
+              "titleOriginal": "Rise of the Guardians",
+              "aired": "2012-11-21",
+              "watched": true,
+              "duration": 97
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "olhos-famintos",
+      "title": "Olhos Famintos",
+      "titleOriginal": "Jeepers Creepers",
+      "type": "filme",
+      "year": 2001,
+      "runtime": 90,
+      "studio": "United Artists · American Zoetrope",
+      "creator": "Victor Salva",
+      "genres": [
+        "Terror",
+        "Suspense",
+        "Mistério"
+      ],
+      "synopsis": "Os irmãos Trish e Darry voltam da faculdade e flagraram um motorista misterioso despejando corpos. A partir daí, são caçados pelo Creeper, uma criatura que se alimenta de partes humanas.",
+      "art": "blood",
+      "accent": "#6b1f1f",
+      "cover": "assets/covers/olhos-famintos.jpg",
+      "cast": [
+        {
+          "name": "Trish Jenner",
+          "va": "Gina Philips"
+        },
+        {
+          "name": "Darry Jenner",
+          "va": "Justin Long"
+        },
+        {
+          "name": "Creeper",
+          "va": "Jonathan Breck"
+        },
+        {
+          "name": "Jezelle Gay Hartman",
+          "va": "Patricia Belcher"
+        },
+        {
+          "name": "Sargento Tubbs",
+          "va": "Eileen Brennan"
+        },
+        {
+          "name": "Danny",
+          "va": "Brandon Smith"
+        },
+        {
+          "name": "Davis Tubbs",
+          "va": "Jon Beshara"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Olhos Famintos",
+              "titleOriginal": "Jeepers Creepers",
+              "aired": "2001-08-31",
+              "watched": true,
+              "duration": 90
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "olhos-famintos-2",
+      "title": "Olhos Famintos 2",
+      "titleOriginal": "Jeepers Creepers 2",
+      "type": "filme",
+      "year": 2003,
+      "runtime": 104,
+      "studio": "United Artists · American Zoetrope",
+      "creator": "Victor Salva",
+      "genres": [
+        "Terror",
+        "Suspense",
+        "Mistério"
+      ],
+      "synopsis": "O Creeper retorna e ataca um ônibus de estudantes. Um grupo de sobreviventes tenta escapar da criatura enquanto ela caça durante seus 23 dias de alimentação.",
+      "art": "blood",
+      "accent": "#6b1f1f",
+      "cover": "assets/covers/olhos-famintos-2.jpg",
+      "cast": [
+        {
+          "name": "Jack Taggart Sr.",
+          "va": "Ray Wise"
+        },
+        {
+          "name": "Minxie Hayes",
+          "va": "Nicki Aycox"
+        },
+        {
+          "name": "Izzy Bohen",
+          "va": "Travis Schiffner"
+        },
+        {
+          "name": "Creeper",
+          "va": "Jonathan Breck"
+        },
+        {
+          "name": "Tubbs",
+          "va": "Thom Gossom Jr."
+        },
+        {
+          "name": "Dante Belasco",
+          "va": "Al Santos"
+        },
+        {
+          "name": "Rhonda Truitt",
+          "va": "Marieh Delfino"
+        },
+        {
+          "name": "Scotty Braddock",
+          "va": "Eric Nenninger"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Olhos Famintos 2",
+              "titleOriginal": "Jeepers Creepers 2",
+              "aired": "2003-08-29",
+              "watched": true,
+              "duration": 104
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "olhos-famintos-3",
+      "title": "Olhos Famintos 3",
+      "titleOriginal": "Jeepers Creepers 3",
+      "type": "filme",
+      "year": 2017,
+      "runtime": 100,
+      "studio": "Screen Media Films · American Zoetrope",
+      "creator": "Victor Salva",
+      "genres": [
+        "Terror",
+        "Suspense",
+        "Mistério"
+      ],
+      "synopsis": "Após 23 anos, o Creeper desperta e ataca um grupo de jovens em uma estrada. Uma família e um xerife tentam sobreviver à criatura e descobrir seu segredo.",
+      "art": "blood",
+      "accent": "#6b1f1f",
+      "cover": "assets/covers/olhos-famintos-3.jpg",
+      "cast": [
+        {
+          "name": "Gaylen Brandon",
+          "va": "Stan Shaw"
+        },
+        {
+          "name": "Addison Brandon",
+          "va": "Gabrielle Haugh"
+        },
+        {
+          "name": "Buddy Hooks",
+          "va": "Brandon Smith"
+        },
+        {
+          "name": "Creeper",
+          "va": "Jonathan Breck"
+        },
+        {
+          "name": "Xerife Tashtego",
+          "va": "Meg Foster"
+        },
+        {
+          "name": "Sargento Davis Tubbs",
+          "va": "Jon Beshara"
+        },
+        {
+          "name": "Kenny Brandon",
+          "va": "Jordan Salloum"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Olhos Famintos 3",
+              "titleOriginal": "Jeepers Creepers 3",
+              "aired": "2017-09-26",
+              "watched": true,
+              "duration": 100
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "olhos-famintos-renasce",
+      "title": "Olhos Famintos: Renasce",
+      "titleOriginal": "Jeepers Creepers: Reborn",
+      "type": "filme",
+      "year": 2022,
+      "runtime": 88,
+      "studio": "Screen Media Films · Orwo Studios",
+      "creator": "Timo Vuorensola",
+      "genres": [
+        "Terror",
+        "Suspense",
+        "Mistério"
+      ],
+      "synopsis": "Laine e Chase vão a um festival de terror e descobrem que o Creeper está prestes a despertar. O casal precisa sobreviver à criatura e ao culto que a serve.",
+      "art": "blood",
+      "accent": "#6b1f1f",
+      "cover": "assets/covers/olhos-famintos-renasce.jpg",
+      "cast": [
+        {
+          "name": "Laine",
+          "va": "Sydney Craven"
+        },
+        {
+          "name": "Chase",
+          "va": "Imran Adams"
+        },
+        {
+          "name": "Creeper",
+          "va": "Jarreau Benjamin"
+        },
+        {
+          "name": "Lady Manilla",
+          "va": "Dee Wallace"
+        },
+        {
+          "name": "Sam",
+          "va": "Gary Graham"
+        },
+        {
+          "name": "Michael",
+          "va": "Gabriel Freilich"
+        },
+        {
+          "name": "Stu",
+          "va": "Matt Barkley"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Olhos Famintos: Renasce",
+              "titleOriginal": "Jeepers Creepers: Reborn",
+              "aired": "2022-09-19",
+              "watched": true,
+              "duration": 88
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "detona-ralph",
+      "title": "Detona Ralph",
+      "titleOriginal": "Wreck-It Ralph",
+      "type": "filme",
+      "year": 2012,
+      "runtime": 101,
+      "studio": "Walt Disney Animation Studios",
+      "creator": "Rich Moore",
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Comédia",
+        "Família"
+      ],
+      "synopsis": "Ralph, o vilão do jogo Conserta-Felix, está cansado de ser desprezado. Ele decide provar que pode ser herói e acaba em outros jogos, onde conhece Vanellope e enfrenta um plano que ameaça o fliperama.",
+      "art": "city",
+      "accent": "#d35400",
+      "cover": "assets/covers/detona-ralph.jpg",
+      "cast": [
+        {
+          "name": "Ralph",
+          "va": "John C. Reilly"
+        },
+        {
+          "name": "Vanellope von Schweetz",
+          "va": "Sarah Silverman"
+        },
+        {
+          "name": "Felix",
+          "va": "Jack McBrayer"
+        },
+        {
+          "name": "Sargento Calhoun",
+          "va": "Jane Lynch"
+        },
+        {
+          "name": "Rei Doce",
+          "va": "Alan Tudyk"
+        },
+        {
+          "name": "Sr. Litwak",
+          "va": "Ed O'Neill"
+        },
+        {
+          "name": "Taffyta",
+          "va": "Mindy Kaling"
+        },
+        {
+          "name": "Gene",
+          "va": "Raymond S. Persi"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Detona Ralph",
+              "titleOriginal": "Wreck-It Ralph",
+              "aired": "2012-11-02",
+              "watched": true,
+              "duration": 101
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "ralph-quebra-a-internet",
+      "title": "Ralph Quebra a Internet",
+      "titleOriginal": "Ralph Breaks the Internet",
+      "type": "filme",
+      "year": 2018,
+      "runtime": 112,
+      "studio": "Walt Disney Animation Studios",
+      "creator": "Rich Moore e Phil Johnston",
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Comédia",
+        "Família"
+      ],
+      "synopsis": "O volante de Conserta-Felix quebra e Vanellope corre risco de ficar sem jogo. Ralph e ela entram na internet para comprar a peça e descobrem um mundo novo — e os perigos da fama online.",
+      "art": "city",
+      "accent": "#d35400",
+      "cover": "assets/covers/ralph-quebra-a-internet.jpg",
+      "cast": [
+        {
+          "name": "Ralph",
+          "va": "John C. Reilly"
+        },
+        {
+          "name": "Vanellope von Schweetz",
+          "va": "Sarah Silverman"
+        },
+        {
+          "name": "Yesss",
+          "va": "Taraji P. Henson"
+        },
+        {
+          "name": "Shank",
+          "va": "Gal Gadot"
+        },
+        {
+          "name": "Felix",
+          "va": "Jack McBrayer"
+        },
+        {
+          "name": "Sargento Calhoun",
+          "va": "Jane Lynch"
+        },
+        {
+          "name": "Sr. Litwak",
+          "va": "Ed O'Neill"
+        },
+        {
+          "name": "KnowsMore",
+          "va": "Alan Tudyk"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Ralph Quebra a Internet",
+              "titleOriginal": "Ralph Breaks the Internet",
+              "aired": "2018-11-21",
+              "watched": true,
+              "duration": 112
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "operacao-big-hero",
+      "title": "Operação Big Hero",
+      "titleOriginal": "Big Hero 6",
+      "type": "filme",
+      "year": 2014,
+      "runtime": 102,
+      "studio": "Walt Disney Animation Studios",
+      "creator": "Don Hall e Chris Williams",
+      "genres": [
+        "Animação",
+        "Ação",
+        "Aventura",
+        "Família",
+        "Ficção científica"
+      ],
+      "synopsis": "Hiro, um gênio da robótica, perde o irmão Tadashi em um incêndio. Ele forma uma equipe de heróis com o robô Baymax e os amigos do irmão para enfrentar um vilão mascarado.",
+      "art": "city",
+      "accent": "#b03a48",
+      "cover": "assets/covers/operacao-big-hero.jpg",
+      "cast": [
+        {
+          "name": "Hiro Hamada",
+          "va": "Ryan Potter"
+        },
+        {
+          "name": "Baymax",
+          "va": "Scott Adsit"
+        },
+        {
+          "name": "Tadashi Hamada",
+          "va": "Daniel Henney"
+        },
+        {
+          "name": "GoGo Tomago",
+          "va": "Jamie Chung"
+        },
+        {
+          "name": "Wasabi",
+          "va": "Damon Wayans Jr."
+        },
+        {
+          "name": "Honey Lemon",
+          "va": "Genesis Rodriguez"
+        },
+        {
+          "name": "Fred",
+          "va": "T.J. Miller"
+        },
+        {
+          "name": "Robert Callaghan",
+          "va": "James Cromwell"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Operação Big Hero",
+              "titleOriginal": "Big Hero 6",
+              "aired": "2014-11-07",
+              "watched": true,
+              "duration": 102
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "meu-malvado-favorito",
+      "title": "Meu Malvado Favorito",
+      "titleOriginal": "Despicable Me",
+      "type": "filme",
+      "year": 2010,
+      "runtime": 95,
+      "studio": "Illumination Entertainment · Universal Pictures",
+      "creator": "Pierre Coffin e Chris Renaud",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Aventura"
+      ],
+      "synopsis": "Gru, um supervilão orgulhoso, planeja roubar a Lua para provar seu valor. Para isso, adota três órfãs — Margo, Edith e Agnes — e descobre que elas podem mudar seus planos e seu coração.",
+      "art": "city",
+      "accent": "#d4a017",
+      "cover": "assets/covers/meu-malvado-favorito.jpg",
+      "cast": [
+        {
+          "name": "Gru",
+          "va": "Steve Carell"
+        },
+        {
+          "name": "Vector",
+          "va": "Jason Segel"
+        },
+        {
+          "name": "Dr. Nefario",
+          "va": "Russell Brand"
+        },
+        {
+          "name": "Margo",
+          "va": "Miranda Cosgrove"
+        },
+        {
+          "name": "Edith",
+          "va": "Dana Gaier"
+        },
+        {
+          "name": "Agnes",
+          "va": "Elsie Fisher"
+        },
+        {
+          "name": "Mãe do Gru",
+          "va": "Julie Andrews"
+        },
+        {
+          "name": "Sr. Perkins",
+          "va": "Will Arnett"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Meu Malvado Favorito",
+              "titleOriginal": "Despicable Me",
+              "aired": "2010-07-09",
+              "watched": true,
+              "duration": 95
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "meu-malvado-favorito-2",
+      "title": "Meu Malvado Favorito 2",
+      "titleOriginal": "Despicable Me 2",
+      "type": "filme",
+      "year": 2013,
+      "runtime": 98,
+      "studio": "Illumination Entertainment · Universal Pictures",
+      "creator": "Pierre Coffin e Chris Renaud",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Aventura"
+      ],
+      "synopsis": "Gru deixa a vida de vilão e é recrutado pela Liga Antivilões para investigar um cientista misterioso. Ao lado da agente Lucy Wilde, ele enfrenta o vilão El Macho e os Minions viram alvos.",
+      "art": "city",
+      "accent": "#d4a017",
+      "cover": "assets/covers/meu-malvado-favorito-2.jpg",
+      "cast": [
+        {
+          "name": "Gru",
+          "va": "Steve Carell"
+        },
+        {
+          "name": "Lucy Wilde",
+          "va": "Kristen Wiig"
+        },
+        {
+          "name": "El Macho",
+          "va": "Benjamin Bratt"
+        },
+        {
+          "name": "Dr. Nefario",
+          "va": "Russell Brand"
+        },
+        {
+          "name": "Margo",
+          "va": "Miranda Cosgrove"
+        },
+        {
+          "name": "Edith",
+          "va": "Dana Gaier"
+        },
+        {
+          "name": "Agnes",
+          "va": "Elsie Fisher"
+        },
+        {
+          "name": "Silas Ramsbottom",
+          "va": "Steve Coogan"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Meu Malvado Favorito 2",
+              "titleOriginal": "Despicable Me 2",
+              "aired": "2013-07-03",
+              "watched": true,
+              "duration": 98
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "meu-malvado-favorito-3",
+      "title": "Meu Malvado Favorito 3",
+      "titleOriginal": "Despicable Me 3",
+      "type": "filme",
+      "year": 2017,
+      "runtime": 90,
+      "studio": "Illumination Entertainment · Universal Pictures",
+      "creator": "Kyle Balda e Pierre Coffin",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Aventura"
+      ],
+      "synopsis": "Gru é demitido da Liga Antivilões e descobre que tem um irmão gêmeo, Dru, que quer seguir os passos do pai vilão. Juntos, eles enfrentam Balthazar Bratt, um ex-astro infantil dos anos 80.",
+      "art": "city",
+      "accent": "#d4a017",
+      "cover": "assets/covers/meu-malvado-favorito-3.jpg",
+      "cast": [
+        {
+          "name": "Gru",
+          "va": "Steve Carell"
+        },
+        {
+          "name": "Dru",
+          "va": "Steve Carell"
+        },
+        {
+          "name": "Lucy Wilde",
+          "va": "Kristen Wiig"
+        },
+        {
+          "name": "Balthazar Bratt",
+          "va": "Trey Parker"
+        },
+        {
+          "name": "Margo",
+          "va": "Miranda Cosgrove"
+        },
+        {
+          "name": "Edith",
+          "va": "Dana Gaier"
+        },
+        {
+          "name": "Agnes",
+          "va": "Elsie Fisher"
+        },
+        {
+          "name": "Valerie Da Vinci",
+          "va": "Jenny Slate"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Meu Malvado Favorito 3",
+              "titleOriginal": "Despicable Me 3",
+              "aired": "2017-06-30",
+              "watched": true,
+              "duration": 90
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "meu-malvado-favorito-4",
+      "title": "Meu Malvado Favorito 4",
+      "titleOriginal": "Despicable Me 4",
+      "type": "filme",
+      "year": 2024,
+      "runtime": 94,
+      "studio": "Illumination Entertainment · Universal Pictures",
+      "creator": "Chris Renaud",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Aventura"
+      ],
+      "synopsis": "Gru e Lucy têm um novo filho, Gru Jr., e precisam se esconder de Maxime Le Mal, um vilão obcecado por insetos que escapou da prisão. A família se muda para uma cidade pacata, mas o passado os encontra.",
+      "art": "city",
+      "accent": "#d4a017",
+      "cover": "assets/covers/meu-malvado-favorito-4.jpg",
+      "cast": [
+        {
+          "name": "Gru",
+          "va": "Steve Carell"
+        },
+        {
+          "name": "Lucy Wilde",
+          "va": "Kristen Wiig"
+        },
+        {
+          "name": "Maxime Le Mal",
+          "va": "Will Ferrell"
+        },
+        {
+          "name": "Poppy Prescott",
+          "va": "Joey King"
+        },
+        {
+          "name": "Valentina",
+          "va": "Sofía Vergara"
+        },
+        {
+          "name": "Margo",
+          "va": "Miranda Cosgrove"
+        },
+        {
+          "name": "Edith",
+          "va": "Dana Gaier"
+        },
+        {
+          "name": "Agnes",
+          "va": "Madison Polan"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Meu Malvado Favorito 4",
+              "titleOriginal": "Despicable Me 4",
+              "aired": "2024-07-03",
+              "watched": true,
+              "duration": 94
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "minions",
+      "title": "Minions",
+      "titleOriginal": "Minions",
+      "type": "filme",
+      "year": 2015,
+      "runtime": 91,
+      "studio": "Illumination Entertainment · Universal Pictures",
+      "creator": "Kyle Balda e Pierre Coffin",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Aventura"
+      ],
+      "synopsis": "Os Minions existem desde o início dos tempos e sempre servem ao vilão mais poderoso. Cansados de viver sem um líder, Kevin, Stuart e Bob partem para encontrar Scarlet Overkill, a maior vilã dos anos 60.",
+      "art": "city",
+      "accent": "#d4a017",
+      "cover": "assets/covers/minions.jpg",
+      "cast": [
+        {
+          "name": "Kevin",
+          "va": "Pierre Coffin"
+        },
+        {
+          "name": "Stuart",
+          "va": "Pierre Coffin"
+        },
+        {
+          "name": "Bob",
+          "va": "Pierre Coffin"
+        },
+        {
+          "name": "Scarlet Overkill",
+          "va": "Sandra Bullock"
+        },
+        {
+          "name": "Herb Overkill",
+          "va": "Jon Hamm"
+        },
+        {
+          "name": "Rainha Elizabeth II",
+          "va": "Jennifer Saunders"
+        },
+        {
+          "name": "Professor Flux",
+          "va": "Steve Coogan"
+        },
+        {
+          "name": "Jovem Gru",
+          "va": "Steve Carell"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Minions",
+              "titleOriginal": "Minions",
+              "aired": "2015-07-10",
+              "watched": true,
+              "duration": 91
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "minions-a-origem-de-gru",
+      "title": "Minions: A Origem de Gru",
+      "titleOriginal": "Minions: The Rise of Gru",
+      "type": "filme",
+      "year": 2022,
+      "runtime": 87,
+      "studio": "Illumination Entertainment · Universal Pictures",
+      "creator": "Kyle Balda",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Aventura"
+      ],
+      "synopsis": "Nos anos 70, o jovem Gru sonha em entrar para os Viciosos 6, o grupo de vilões mais temido do mundo. Para provar seu valor, ele rouba um artefato poderoso e conta com a ajuda dos Minions.",
+      "art": "city",
+      "accent": "#d4a017",
+      "cover": "assets/covers/minions-a-origem-de-gru.jpg",
+      "cast": [
+        {
+          "name": "Gru",
+          "va": "Steve Carell"
+        },
+        {
+          "name": "Wild Knuckles",
+          "va": "Alan Arkin"
+        },
+        {
+          "name": "Belle Bottom",
+          "va": "Taraji P. Henson"
+        },
+        {
+          "name": "Master Chow",
+          "va": "Michelle Yeoh"
+        },
+        {
+          "name": "Kevin",
+          "va": "Pierre Coffin"
+        },
+        {
+          "name": "Stuart",
+          "va": "Pierre Coffin"
+        },
+        {
+          "name": "Bob",
+          "va": "Pierre Coffin"
+        },
+        {
+          "name": "Dr. Nefario",
+          "va": "Russell Brand"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Minions: A Origem de Gru",
+              "titleOriginal": "Minions: The Rise of Gru",
+              "aired": "2022-07-01",
+              "watched": true,
+              "duration": 87
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "ta-chovendo-hamburguer",
+      "title": "Tá Chovendo Hambúrguer",
+      "titleOriginal": "Cloudy with a Chance of Meatballs",
+      "type": "filme",
+      "year": 2009,
+      "runtime": 90,
+      "studio": "Sony Pictures Animation · Columbia Pictures",
+      "creator": "Phil Lord e Christopher Miller",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Aventura",
+        "Ficção científica"
+      ],
+      "synopsis": "Flint Lockwood, um inventor atrapalhado, cria uma máquina que transforma água em comida. Quando o aparelho sai de controle, a cidade de Boca Grande passa a ser atingida por tempestades de hambúrgueres e outros alimentos.",
+      "art": "city",
+      "accent": "#e67e22",
+      "cover": "assets/covers/ta-chovendo-hamburguer.jpg",
+      "cast": [
+        {
+          "name": "Flint Lockwood",
+          "va": "Bill Hader"
+        },
+        {
+          "name": "Sam Sparks",
+          "va": "Anna Faris"
+        },
+        {
+          "name": "Tim Lockwood",
+          "va": "James Caan"
+        },
+        {
+          "name": "Baby Brent",
+          "va": "Andy Samberg"
+        },
+        {
+          "name": "Prefeito Shelbourne",
+          "va": "Bruce Campbell"
+        },
+        {
+          "name": "Earl Devereaux",
+          "va": "Mr. T"
+        },
+        {
+          "name": "Cal Devereaux",
+          "va": "Bobb'e J. Thompson"
+        },
+        {
+          "name": "Manny",
+          "va": "Benjamin Bratt"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Tá Chovendo Hambúrguer",
+              "titleOriginal": "Cloudy with a Chance of Meatballs",
+              "aired": "2009-09-18",
+              "watched": true,
+              "duration": 90
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "ta-chovendo-hamburguer-2",
+      "title": "Tá Chovendo Hambúrguer 2",
+      "titleOriginal": "Cloudy with a Chance of Meatballs 2",
+      "type": "filme",
+      "year": 2013,
+      "runtime": 95,
+      "studio": "Sony Pictures Animation · Columbia Pictures",
+      "creator": "Cody Cameron e Kris Pearn",
+      "genres": [
+        "Animação",
+        "Comédia",
+        "Família",
+        "Aventura",
+        "Ficção científica"
+      ],
+      "synopsis": "A máquina de Flint continua funcionando e agora cria animais feitos de comida. Ele e seus amigos voltam a Boca Grande para desligá-la, mas descobrem que Chester V, o fundador da Live Corp, tem outros planos.",
+      "art": "city",
+      "accent": "#e67e22",
+      "cover": "assets/covers/ta-chovendo-hamburguer-2.jpg",
+      "cast": [
+        {
+          "name": "Flint Lockwood",
+          "va": "Bill Hader"
+        },
+        {
+          "name": "Sam Sparks",
+          "va": "Anna Faris"
+        },
+        {
+          "name": "Chester V",
+          "va": "Will Forte"
+        },
+        {
+          "name": "Barb",
+          "va": "Kristen Schaal"
+        },
+        {
+          "name": "Tim Lockwood",
+          "va": "James Caan"
+        },
+        {
+          "name": "Steve",
+          "va": "Neil Patrick Harris"
+        },
+        {
+          "name": "Manny",
+          "va": "Benjamin Bratt"
+        },
+        {
+          "name": "Earl Devereaux",
+          "va": "Terry Crews"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Tá Chovendo Hambúrguer 2",
+              "titleOriginal": "Cloudy with a Chance of Meatballs 2",
+              "aired": "2013-09-27",
+              "watched": true,
+              "duration": 95
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "deadpool",
+      "title": "Deadpool",
+      "titleOriginal": "Deadpool",
+      "type": "filme",
+      "year": 2016,
+      "runtime": 108,
+      "studio": "20th Century Fox · Marvel Entertainment · Maximum Effort",
+      "creator": "Tim Miller",
+      "genres": [
+        "Ação",
+        "Comédia",
+        "Aventura",
+        "Ficção científica"
+      ],
+      "synopsis": "Wade Wilson, um mercenário tagarela, descobre que tem câncer terminal. Ele aceita um experimento que lhe dá cura e regeneração, mas deforma seu rosto. Agora, ele caça o responsável e tenta reconquistar Vanessa.",
+      "art": "blood",
+      "accent": "#b71c1c",
+      "cover": "assets/covers/deadpool.jpg",
+      "cast": [
+        {
+          "name": "Wade Wilson / Deadpool",
+          "va": "Ryan Reynolds"
+        },
+        {
+          "name": "Vanessa Carlysle",
+          "va": "Morena Baccarin"
+        },
+        {
+          "name": "Ajax",
+          "va": "Ed Skrein"
+        },
+        {
+          "name": "Weasel",
+          "va": "T.J. Miller"
+        },
+        {
+          "name": "Colossus",
+          "va": "Stefan Kapičić"
+        },
+        {
+          "name": "Negasonic Teenage Warhead",
+          "va": "Brianna Hildebrand"
+        },
+        {
+          "name": "Blind Al",
+          "va": "Leslie Uggams"
+        },
+        {
+          "name": "Dopinder",
+          "va": "Karan Soni"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Deadpool",
+              "titleOriginal": "Deadpool",
+              "aired": "2016-02-12",
+              "watched": true,
+              "duration": 108
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "deadpool-2",
+      "title": "Deadpool 2",
+      "titleOriginal": "Deadpool 2",
+      "type": "filme",
+      "year": 2018,
+      "runtime": 119,
+      "studio": "20th Century Fox · Marvel Entertainment · Maximum Effort",
+      "creator": "David Leitch",
+      "genres": [
+        "Ação",
+        "Comédia",
+        "Aventura",
+        "Ficção científica"
+      ],
+      "synopsis": "Deadpool forma a Força-X para proteger o jovem mutante Russell do viajante do tempo Cable. Com a ajuda de Domino e dos X-Men, ele aprende que família não é só sangue.",
+      "art": "blood",
+      "accent": "#b71c1c",
+      "cover": "assets/covers/deadpool-2.jpg",
+      "cast": [
+        {
+          "name": "Wade Wilson / Deadpool",
+          "va": "Ryan Reynolds"
+        },
+        {
+          "name": "Cable",
+          "va": "Josh Brolin"
+        },
+        {
+          "name": "Domino",
+          "va": "Zazie Beetz"
+        },
+        {
+          "name": "Russell Collins",
+          "va": "Julian Dennison"
+        },
+        {
+          "name": "Vanessa Carlysle",
+          "va": "Morena Baccarin"
+        },
+        {
+          "name": "Weasel",
+          "va": "T.J. Miller"
+        },
+        {
+          "name": "Colossus",
+          "va": "Stefan Kapičić"
+        },
+        {
+          "name": "Yukio",
+          "va": "Shioli Kutsuna"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Deadpool 2",
+              "titleOriginal": "Deadpool 2",
+              "aired": "2018-05-18",
+              "watched": true,
+              "duration": 119
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "deadpool-e-wolverine",
+      "title": "Deadpool & Wolverine",
+      "titleOriginal": "Deadpool & Wolverine",
+      "type": "filme",
+      "year": 2024,
+      "runtime": 128,
+      "studio": "Marvel Studios · Maximum Effort · 21 Laps Entertainment",
+      "creator": "Shawn Levy",
+      "genres": [
+        "Ação",
+        "Comédia",
+        "Aventura",
+        "Ficção científica"
+      ],
+      "synopsis": "Deadpool é recrutado pela Autoridade de Variância Temporal e precisa convencer Wolverine a ajudá-lo a salvar seu universo. A dupla improvável enfrenta Cassandra Nova e o fim do multiverso.",
+      "art": "blood",
+      "accent": "#b71c1c",
+      "cover": "assets/covers/deadpool-e-wolverine.jpg",
+      "cast": [
+        {
+          "name": "Wade Wilson / Deadpool",
+          "va": "Ryan Reynolds"
+        },
+        {
+          "name": "Logan / Wolverine",
+          "va": "Hugh Jackman"
+        },
+        {
+          "name": "Cassandra Nova",
+          "va": "Emma Corrin"
+        },
+        {
+          "name": "Paradox",
+          "va": "Matthew Macfadyen"
+        },
+        {
+          "name": "Vanessa Carlysle",
+          "va": "Morena Baccarin"
+        },
+        {
+          "name": "Blind Al",
+          "va": "Leslie Uggams"
+        },
+        {
+          "name": "Dopinder",
+          "va": "Karan Soni"
+        },
+        {
+          "name": "Colossus",
+          "va": "Stefan Kapičić"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Deadpool & Wolverine",
+              "titleOriginal": "Deadpool & Wolverine",
+              "aired": "2024-07-26",
+              "watched": true,
+              "duration": 128
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "shang-chi-e-a-lenda-dos-dez-aneis",
+      "title": "Shang-Chi e a Lenda dos Dez Anéis",
+      "titleOriginal": "Shang-Chi and the Legend of the Ten Rings",
+      "type": "filme",
+      "year": 2021,
+      "runtime": 132,
+      "studio": "Marvel Studios",
+      "creator": "Destin Daniel Cretton",
+      "genres": [
+        "Ação",
+        "Aventura",
+        "Fantasia",
+        "Ficção científica"
+      ],
+      "synopsis": "Shang-Chi vive uma vida pacata em San Francisco até ser atacado pela organização dos Dez Anéis. Ele precisa enfrentar o pai, Xu Wenwu, e assumir o legado da mãe para proteger o reino de Ta Lo.",
+      "art": "city",
+      "accent": "#a67c00",
+      "cover": "assets/covers/shang-chi-e-a-lenda-dos-dez-aneis.jpg",
+      "cast": [
+        {
+          "name": "Shang-Chi",
+          "va": "Simu Liu"
+        },
+        {
+          "name": "Katy",
+          "va": "Awkwafina"
+        },
+        {
+          "name": "Xu Wenwu",
+          "va": "Tony Leung"
+        },
+        {
+          "name": "Xialing",
+          "va": "Meng'er Zhang"
+        },
+        {
+          "name": "Trevor Slattery",
+          "va": "Ben Kingsley"
+        },
+        {
+          "name": "Wong",
+          "va": "Benedict Wong"
+        },
+        {
+          "name": "Ying Li",
+          "va": "Fala Chen"
+        },
+        {
+          "name": "Abominação",
+          "va": "Tim Roth"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Shang-Chi e a Lenda dos Dez Anéis",
+              "titleOriginal": "Shang-Chi and the Legend of the Ten Rings",
+              "aired": "2021-09-03",
+              "watched": true,
+              "duration": 132
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "enrolados",
+      "title": "Enrolados",
+      "titleOriginal": "Tangled",
+      "type": "filme",
+      "year": 2010,
+      "runtime": 100,
+      "studio": "Walt Disney Animation Studios",
+      "creator": "Nathan Greno e Byron Howard",
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Comédia",
+        "Família",
+        "Fantasia",
+        "Musical"
+      ],
+      "synopsis": "Rapunzel passa a vida presa em uma torre, cuidada pela mãe Gothel, por causa de seus cabelos mágicos. Quando o ladrão Flynn Rider aparece, ela foge para ver as lanternas flutuantes e descobre o mundo — e a verdade sobre seu passado.",
+      "art": "moon",
+      "accent": "#7d3c98",
+      "cover": "assets/covers/enrolados.jpg",
+      "cast": [
+        {
+          "name": "Rapunzel",
+          "va": "Mandy Moore"
+        },
+        {
+          "name": "Flynn Rider",
+          "va": "Zachary Levi"
+        },
+        {
+          "name": "Mãe Gothel",
+          "va": "Donna Murphy"
+        },
+        {
+          "name": "Pascal",
+          "va": "Sem voz"
+        },
+        {
+          "name": "Maximus",
+          "va": "Sem voz"
+        },
+        {
+          "name": "Rei Frederic",
+          "va": "M.C. Gainey"
+        },
+        {
+          "name": "Rainha Arianna",
+          "va": "Susanne Blakeslee"
+        },
+        {
+          "name": "Irmãos Stabbington",
+          "va": "Ron Perlman"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Enrolados",
+              "titleOriginal": "Tangled",
+              "aired": "2010-11-24",
+              "watched": true,
+              "duration": 100
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "carros",
+      "title": "Carros",
+      "titleOriginal": "Cars",
+      "type": "filme",
+      "year": 2006,
+      "runtime": 117,
+      "studio": "Pixar Animation Studios · Walt Disney Pictures",
+      "creator": "John Lasseter",
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Comédia",
+        "Família"
+      ],
+      "synopsis": "Relâmpago McQueen, um carro de corrida novato e arrogante, se perde na Rota 66 e vai parar em Radiator Springs. Lá, ele conhece Mate, Sally e Doc Hudson, e descobre que vencer não é tudo.",
+      "art": "speed",
+      "accent": "#d32f2f",
+      "cover": "assets/covers/carros.jpg",
+      "cast": [
+        {
+          "name": "Relâmpago McQueen",
+          "va": "Owen Wilson"
+        },
+        {
+          "name": "Mate",
+          "va": "Larry the Cable Guy"
+        },
+        {
+          "name": "Sally Carrera",
+          "va": "Bonnie Hunt"
+        },
+        {
+          "name": "Doc Hudson",
+          "va": "Paul Newman"
+        },
+        {
+          "name": "Chick Hicks",
+          "va": "Michael Keaton"
+        },
+        {
+          "name": "The King",
+          "va": "Richard Petty"
+        },
+        {
+          "name": "Luigi",
+          "va": "Tony Shalhoub"
+        },
+        {
+          "name": "Guido",
+          "va": "Guido Quaroni"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Carros",
+              "titleOriginal": "Cars",
+              "aired": "2006-06-09",
+              "watched": true,
+              "duration": 117
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "carros-2",
+      "title": "Carros 2",
+      "titleOriginal": "Cars 2",
+      "type": "filme",
+      "year": 2011,
+      "runtime": 106,
+      "studio": "Pixar Animation Studios · Walt Disney Pictures",
+      "creator": "John Lasseter e Brad Lewis",
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Comédia",
+        "Família",
+        "Espionagem"
+      ],
+      "synopsis": "McQueen disputa o Grand Prix Mundial e leva Mate como chefe de equipe. Na Europa e no Japão, Mate é confundido com um espião e se envolve em uma conspiração internacional com Finn McMissile e Holley Shiftwell.",
+      "art": "speed",
+      "accent": "#d32f2f",
+      "cover": "assets/covers/carros-2.jpg",
+      "cast": [
+        {
+          "name": "Relâmpago McQueen",
+          "va": "Owen Wilson"
+        },
+        {
+          "name": "Mate",
+          "va": "Larry the Cable Guy"
+        },
+        {
+          "name": "Finn McMissile",
+          "va": "Michael Caine"
+        },
+        {
+          "name": "Holley Shiftwell",
+          "va": "Emily Mortimer"
+        },
+        {
+          "name": "Francesco Bernoulli",
+          "va": "John Turturro"
+        },
+        {
+          "name": "Professor Z",
+          "va": "Thomas Kretschmann"
+        },
+        {
+          "name": "Miles Axlerod",
+          "va": "Eddie Izzard"
+        },
+        {
+          "name": "Sally Carrera",
+          "va": "Bonnie Hunt"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Carros 2",
+              "titleOriginal": "Cars 2",
+              "aired": "2011-06-24",
+              "watched": true,
+              "duration": 106
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "carros-3",
+      "title": "Carros 3",
+      "titleOriginal": "Cars 3",
+      "type": "filme",
+      "year": 2017,
+      "runtime": 102,
+      "studio": "Pixar Animation Studios · Walt Disney Pictures",
+      "creator": "Brian Fee",
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Comédia",
+        "Família",
+        "Esporte"
+      ],
+      "synopsis": "McQueen é ultrapassado por uma nova geração de corredores e sofre um acidente. Para voltar às pistas, ele treina com a jovem Cruz Ramirez e busca inspiração no legado de Doc Hudson.",
+      "art": "speed",
+      "accent": "#d32f2f",
+      "cover": "assets/covers/carros-3.jpg",
+      "cast": [
+        {
+          "name": "Relâmpago McQueen",
+          "va": "Owen Wilson"
+        },
+        {
+          "name": "Cruz Ramirez",
+          "va": "Cristela Alonzo"
+        },
+        {
+          "name": "Jackson Storm",
+          "va": "Armie Hammer"
+        },
+        {
+          "name": "Smokey",
+          "va": "Chris Cooper"
+        },
+        {
+          "name": "Sterling",
+          "va": "Nathan Fillion"
+        },
+        {
+          "name": "Mate",
+          "va": "Larry the Cable Guy"
+        },
+        {
+          "name": "Sally Carrera",
+          "va": "Bonnie Hunt"
+        },
+        {
+          "name": "Luigi",
+          "va": "Tony Shalhoub"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Carros 3",
+              "titleOriginal": "Cars 3",
+              "aired": "2017-06-16",
+              "watched": true,
+              "duration": 102
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "jumanji",
+      "title": "Jumanji",
+      "titleOriginal": "Jumanji",
+      "type": "filme",
+      "year": 1995,
+      "runtime": 104,
+      "studio": "TriStar Pictures · Columbia Pictures",
+      "creator": "Joe Johnston",
+      "genres": [
+        "Aventura",
+        "Comédia",
+        "Família",
+        "Fantasia"
+      ],
+      "synopsis": "Alan Parrish encontra um jogo de tabuleiro mágico e é sugado para dentro dele. Décadas depois, duas crianças o libertam, mas precisam terminar a partida para desfazer o caos que o jogo traz à cidade.",
+      "art": "walls",
+      "accent": "#2e7d32",
+      "cover": "assets/covers/jumanji.jpg",
+      "cast": [
+        {
+          "name": "Alan Parrish",
+          "va": "Robin Williams"
+        },
+        {
+          "name": "Sarah Whittle",
+          "va": "Bonnie Hunt"
+        },
+        {
+          "name": "Judy Shepherd",
+          "va": "Kirsten Dunst"
+        },
+        {
+          "name": "Peter Shepherd",
+          "va": "Bradley Pierce"
+        },
+        {
+          "name": "Van Pelt",
+          "va": "Jonathan Hyde"
+        },
+        {
+          "name": "Sam Parrish",
+          "va": "Jonathan Hyde"
+        },
+        {
+          "name": "Nora Shepherd",
+          "va": "Bebe Neuwirth"
+        },
+        {
+          "name": "Carl Bentley",
+          "va": "David Alan Grier"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Jumanji",
+              "titleOriginal": "Jumanji",
+              "aired": "1995-12-15",
+              "watched": true,
+              "duration": 104
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "jumanji-bem-vindo-a-selva",
+      "title": "Jumanji: Bem-vindo à Selva",
+      "titleOriginal": "Jumanji: Welcome to the Jungle",
+      "type": "filme",
+      "year": 2017,
+      "runtime": 119,
+      "studio": "Columbia Pictures · Sony Pictures · Seven Bucks Productions",
+      "creator": "Jake Kasdan",
+      "genres": [
+        "Ação",
+        "Aventura",
+        "Comédia",
+        "Família",
+        "Fantasia"
+      ],
+      "synopsis": "Quatro adolescentes encontram um videogame antigo e são sugados para a selva de Jumanji, presos nos corpos de seus avatares. Eles precisam completar a missão para voltar ao mundo real.",
+      "art": "walls",
+      "accent": "#2e7d32",
+      "cover": "assets/covers/jumanji-bem-vindo-a-selva.jpg",
+      "cast": [
+        {
+          "name": "Dr. Smolder Bravestone",
+          "va": "Dwayne Johnson"
+        },
+        {
+          "name": "Franklin Finbar",
+          "va": "Kevin Hart"
+        },
+        {
+          "name": "Professor Shelly Oberon",
+          "va": "Jack Black"
+        },
+        {
+          "name": "Ruby Roundhouse",
+          "va": "Karen Gillan"
+        },
+        {
+          "name": "Van Pelt",
+          "va": "Bobby Cannavale"
+        },
+        {
+          "name": "Nigel Billingsley",
+          "va": "Rhys Darby"
+        },
+        {
+          "name": "Alex Vreeke",
+          "va": "Nick Jonas"
+        },
+        {
+          "name": "Spencer",
+          "va": "Alex Wolff"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Jumanji: Bem-vindo à Selva",
+              "titleOriginal": "Jumanji: Welcome to the Jungle",
+              "aired": "2017-12-20",
+              "watched": true,
+              "duration": 119
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "jumanji-proxima-fase",
+      "title": "Jumanji: Próxima Fase",
+      "titleOriginal": "Jumanji: The Next Level",
+      "type": "filme",
+      "year": 2019,
+      "runtime": 123,
+      "studio": "Columbia Pictures · Sony Pictures · Seven Bucks Productions",
+      "creator": "Jake Kasdan",
+      "genres": [
+        "Ação",
+        "Aventura",
+        "Comédia",
+        "Família",
+        "Fantasia"
+      ],
+      "synopsis": "Os amigos voltam ao jogo para resgatar Spencer, mas o Jumanji mudou: novos cenários, novos avatares e os avós de Eddie e Milo entram na partida. Agora, todos precisam sobreviver e escapar outra vez.",
+      "art": "walls",
+      "accent": "#2e7d32",
+      "cover": "assets/covers/jumanji-proxima-fase.jpg",
+      "cast": [
+        {
+          "name": "Dr. Smolder Bravestone",
+          "va": "Dwayne Johnson"
+        },
+        {
+          "name": "Franklin Finbar",
+          "va": "Kevin Hart"
+        },
+        {
+          "name": "Professor Shelly Oberon",
+          "va": "Jack Black"
+        },
+        {
+          "name": "Ruby Roundhouse",
+          "va": "Karen Gillan"
+        },
+        {
+          "name": "Ming Fleetfoot",
+          "va": "Awkwafina"
+        },
+        {
+          "name": "Eddie Gilpin",
+          "va": "Danny DeVito"
+        },
+        {
+          "name": "Milo Walker",
+          "va": "Danny Glover"
+        },
+        {
+          "name": "Jurgen the Brutal",
+          "va": "Rory McCann"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Jumanji: Próxima Fase",
+              "titleOriginal": "Jumanji: The Next Level",
+              "aired": "2019-12-13",
+              "watched": true,
+              "duration": 123
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "luca",
+      "title": "Luca",
+      "titleOriginal": "Luca",
+      "type": "filme",
+      "year": 2021,
+      "runtime": 95,
+      "studio": "Pixar Animation Studios · Walt Disney Pictures",
+      "creator": "Enrico Casarosa",
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Comédia",
+        "Família",
+        "Fantasia"
+      ],
+      "synopsis": "Luca, um jovem monstro marinho, vive na costa da Itália e sonha em conhecer o mundo dos humanos. Ao lado de Alberto, ele descobre a amizade, a Vespa e o segredo de que os dois viram humanos fora da água.",
+      "art": "moon",
+      "accent": "#1e88a8",
+      "cover": "assets/covers/luca.jpg",
+      "cast": [
+        {
+          "name": "Luca Paguro",
+          "va": "Jacob Tremblay"
+        },
+        {
+          "name": "Alberto Scorfano",
+          "va": "Jack Dylan Grazer"
+        },
+        {
+          "name": "Giulia Marcovaldo",
+          "va": "Emma Berman"
+        },
+        {
+          "name": "Massimo Marcovaldo",
+          "va": "Marco Barricelli"
+        },
+        {
+          "name": "Ercole Visconti",
+          "va": "Saverio Raimondo"
+        },
+        {
+          "name": "Daniela Paguro",
+          "va": "Maya Rudolph"
+        },
+        {
+          "name": "Lorenzo Paguro",
+          "va": "Jim Gaffigan"
+        },
+        {
+          "name": "Signora Marsigliese",
+          "va": "Sandy Martin"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "filme",
+          "title": "Filme",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Luca",
+              "titleOriginal": "Luca",
+              "aired": "2021-06-18",
+              "watched": true,
+              "duration": 95
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 1
+    },
+    {
+      "id": "carros-aventuras-na-estrada",
+      "title": "Carros: Aventuras na Estrada",
+      "titleOriginal": "Cars on the Road",
+      "type": "serie",
+      "year": 2022,
+      "studio": "Pixar Animation Studios · Walt Disney Television Animation",
+      "creator": "Steve Purcell",
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Comédia",
+        "Família"
+      ],
+      "synopsis": "Mate e Relâmpago McQueen fazem uma viagem pela estrada para o casamento da irmã de Mate. No caminho, eles vivem aventuras estranhas em um parque de dinossauros, um hotel assombrado, um circo e uma parada de caminhões.",
+      "art": "speed",
+      "accent": "#d32f2f",
+      "cover": "assets/covers/carros-aventuras-na-estrada.jpg",
+      "cast": [
+        {
+          "name": "Mate",
+          "va": "Larry the Cable Guy"
+        },
+        {
+          "name": "Relâmpago McQueen",
+          "va": "Owen Wilson"
+        },
+        {
+          "name": "Ivy",
+          "va": "Quinta Brunson"
+        },
+        {
+          "name": "Randy",
+          "va": "Steve Purcell"
+        },
+        {
+          "name": "Sally Carrera",
+          "va": "Bonnie Hunt"
+        },
+        {
+          "name": "Guido",
+          "va": "Guido Quaroni"
+        }
+      ],
+      "seasons": [
+        {
+          "id": "t1",
+          "title": "Temporada 1",
+          "episodes": [
+            {
+              "n": 1,
+              "title": "Dino Parque",
+              "titleOriginal": "Dino Park",
+              "aired": "2022-09-08",
+              "watched": true,
+              "duration": 12
+            },
+            {
+              "n": 2,
+              "title": "Luz Apagada",
+              "titleOriginal": "Lights Out",
+              "aired": "2022-09-08",
+              "watched": true,
+              "duration": 11
+            },
+            {
+              "n": 3,
+              "title": "Febre do Sal",
+              "titleOriginal": "Salt Fever",
+              "aired": "2022-09-08",
+              "watched": true,
+              "duration": 12
+            },
+            {
+              "n": 4,
+              "title": "A Lenda",
+              "titleOriginal": "The Legend",
+              "aired": "2022-09-08",
+              "watched": true,
+              "duration": 13
+            },
+            {
+              "n": 5,
+              "title": "Hora do Show",
+              "titleOriginal": "Show Time",
+              "aired": "2022-09-08",
+              "watched": true,
+              "duration": 12
+            },
+            {
+              "n": 6,
+              "title": "Trucks",
+              "titleOriginal": "Trucks",
+              "aired": "2022-09-08",
+              "watched": true,
+              "duration": 10
+            },
+            {
+              "n": 7,
+              "title": "Filminho B",
+              "titleOriginal": "B-Movie",
+              "aired": "2022-09-08",
+              "watched": true,
+              "duration": 13
+            },
+            {
+              "n": 8,
+              "title": "Ronco de Estrada",
+              "titleOriginal": "Road Rumblers",
+              "aired": "2022-09-08",
+              "watched": true,
+              "duration": 11
+            },
+            {
+              "n": 9,
+              "title": "Juntando os Trapos",
+              "titleOriginal": "Gettin' Hitched",
+              "aired": "2022-09-08",
+              "watched": true,
+              "duration": 14
+            }
+          ]
+        }
+      ],
+      "specials": [],
+      "totalEpisodes": 9
     }
   ]
 }
