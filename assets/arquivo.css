@@ -1,4 +1,4 @@
-/* Arquivo de filmes, séries e animes — cards, capas, status e progresso. */
+﻿/* Arquivo de filmes, sÃ©ries e animes â€” cards, capas, status e progresso. */
 
 /* ---------- status ---------- */
 .status-dot {
@@ -206,50 +206,140 @@
     linear-gradient(160deg, #251010, #0c0c0c 70%);
 }
 
-/* ---------- foto real nos cards de status e gênero ---------- */
+/* ---------- Ã­cones animados dos cards de status e gÃªnero ---------- */
 .cat-media { overflow: hidden; }
-.cat-media-img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 22%;
-  filter: grayscale(1) contrast(1.2) brightness(.72);
-  opacity: .85;
-  transform: scale(1.01);
-  transition: transform .6s var(--ease-out, cubic-bezier(.2,.8,.2,1));
-}
 .cat-media-veil {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: linear-gradient(180deg, rgba(0,0,0,.04) 30%, rgba(0,0,0,.55) 66%, rgba(0,0,0,.88));
+  background: linear-gradient(180deg, rgba(0,0,0,0) 34%, rgba(0,0,0,.28) 72%, rgba(0,0,0,.46));
 }
-.cat-media-seen .cat-media-veil {
-  background: linear-gradient(170deg, rgba(20,110,60,.5), rgba(4,10,6,.9) 78%);
-  mix-blend-mode: multiply;
+.cat-art {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding-bottom: .375rem;
+  color: rgba(255,255,255,.92);
+  pointer-events: none;
 }
-.cat-media-watching .cat-media-veil {
-  background: linear-gradient(170deg, rgba(160,100,10,.5), rgba(10,8,4,.9) 78%);
-  mix-blend-mode: multiply;
+.cat-art svg {
+  width: 5.5rem;
+  height: 5.5rem;
+  overflow: visible;
+  filter: drop-shadow(0 6px 22px rgba(0,0,0,.4));
+  transition: transform .45s var(--ease-out, cubic-bezier(.2,.8,.2,1));
 }
-.cat-media-unseen .cat-media-veil {
-  background: linear-gradient(170deg, rgba(140,25,25,.5), rgba(10,4,4,.9) 78%);
-  mix-blend-mode: multiply;
-}
-.cat-media-genero .cat-media-veil {
-  background: linear-gradient(170deg, rgba(35,80,150,.45), rgba(4,6,10,.9) 78%);
-  mix-blend-mode: multiply;
-}
-.cat-media-num {
-  position: relative;
-  z-index: 1;
-  text-shadow: 0 2px 20px rgba(0,0,0,.35);
-}
-[data-site] [data-component="product-card"]:hover .cat-media-img {
+[data-site] [data-component="product-card"]:hover .cat-art svg {
   transform: scale(1.06);
 }
-@media (prefers-reduced-motion: reduce) {
-  .cat-media-img { transition: none !important; }
+.cat-art-seen .art-ring {
+  opacity: .32;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cat-ring 3.4s ease-in-out infinite;
 }
+.cat-art-seen .art-check { stroke-width: 2; }
+@keyframes cat-ring {
+  0%, 100% { transform: scale(1); opacity: .28; }
+  50% { transform: scale(1.06); opacity: .55; }
+}
+.cat-art-watching .art-slate-lid { fill: rgba(255,255,255,.1); }
+.cat-art-watching .art-play {
+  fill: currentColor;
+  stroke: none;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cat-pulse 2.6s ease-in-out infinite;
+}
+@keyframes cat-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.12); }
+}
+.cat-art-unseen .art-stack-back { opacity: .26; }
+.cat-art-unseen .art-stack-mid { opacity: .48; }
+.cat-art-unseen .art-stack-front { fill: rgba(255,255,255,.04); }
+.cat-art-unseen .art-bookmark {
+  fill: currentColor;
+  stroke: none;
+  transform-box: fill-box;
+  transform-origin: top;
+  animation: cat-bob 3.4s ease-in-out infinite;
+}
+@keyframes cat-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-1.5px); }
+}
+.cat-art-genero { color: rgba(255,255,255,.9); }
+[data-site] [data-component="product-card"]:hover .cat-art-genero svg {
+  transform: scale(1.08) rotate(-2deg);
+}
+@media (max-width: 39.9375rem) {
+  .cat-art {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 0 1.15rem 1.05rem 0;
+    color: rgba(255,255,255,.5);
+  }
+  .cat-art svg { width: 4.25rem; height: 4.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cat-art *,
+  .cat-art svg {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ---------- card do catalogo compacto ---------- */
+.anime-card-body { gap: .375rem; padding: .875rem; }
+.anime-card h3 { font-size: .9375rem; line-height: 1.3; }
+.anime-card p { font-size: .8125rem; line-height: 1.4; }
+.anime-card .catalog-card-head { font-size: .625rem; }
+.anime-card .catalog-card-tipo,
+.anime-card .catalog-card-origem { font-size: .625rem; }
+.anime-card .catalog-card-tags { gap: .1875rem; }
+.anime-card .catalog-card-tags span { font-size: .625rem; padding: .125rem .25rem; line-height: 1.2; }
+.anime-card .catalog-card-meta { font-size: .625rem; gap: .375rem; }
+.anime-card .catalog-card-cat { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.anime-card .catalog-card-arrow { flex: 0 0 auto; white-space: nowrap; }
+.anime-card-progress { font-size: .625rem; }
+
+/* ---------- ficha do repositorio ---------- */
+.repo-ficha {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 1px;
+  margin: 1.5rem 0 0;
+  background: var(--border);
+  border: 1px solid var(--border);
+}
+.repo-ficha div { background: var(--bg); padding: .875rem 1rem; min-width: 0; }
+.repo-ficha dt {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro, .6875rem);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--text-weak);
+}
+.repo-ficha dd {
+  margin: .25rem 0 0;
+  font-family: var(--font-mono);
+  font-size: .8125rem;
+  line-height: 1.4;
+  color: var(--text-strong);
+  overflow-wrap: anywhere;
+}
+.repo-ficha dd a {
+  color: var(--link);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--link) 45%, transparent);
+}
+.repo-ficha dd a:hover { color: var(--text-strong); }
+.repo-ficha code {
+  font-family: var(--font-mono);
+  font-size: .8125rem;
+  color: var(--text);
+}
+

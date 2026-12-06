@@ -559,19 +559,6 @@ fieldset.catalog-filters {
 }
 
 /* ---------- acessibilidade ---------- */
-[data-page="home"][data-site] [data-component="block"][data-console] > h2[data-slot="label"] {
-  display: block !important;
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
 /* ---------- sidebar, navegacao e alvos de toque ---------- */
 [data-site] [data-component="nav"] a:hover,
 [data-site] [data-component="site-menu-sheet"] a:hover {

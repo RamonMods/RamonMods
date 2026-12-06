@@ -31,6 +31,7 @@
 <link rel="stylesheet" href="assets/arquivo.css">
 <link rel="stylesheet" href="assets/dossie.css">
 <link rel="stylesheet" href="assets/ui.css">
+<link rel="stylesheet" href="assets/guia.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -247,32 +248,18 @@
   </div>
 </section>
 
-<section data-component="block" data-section="console" data-columns="2" data-console="panel" data-console-height="compact" data-console-label="left" data-console-layout="block" style="--clearing-strength:0.65">
+<section data-component="block" data-section="repositorio" data-columns="2" id="repositorio">
   <h2 data-slot="label">Repositório no GitHub</h2>
-  <div data-slot="console">
-    <div data-component="console-field" aria-hidden="true">
-      <div class="console-panel">
-        <div class="console-panel-foto"><img src="assets/covers/attack-on-titan.jpg" alt="" loading="lazy" decoding="async"></div>
-        <div class="console-panel-veu"></div>
-        <div class="console-screen">
-          <div class="console-screen-bar"><span></span><span></span><span></span><em>arquivo.log</em></div>
-          <div class="console-screen-body">
-            <p><span class="cs-prompt">$</span> arquivo status</p>
-            <p><span class="cs-ok">✓</span> attack-on-titan <span class="cs-dim">96/96 · 100%</span></p>
-            <p><span class="cs-ok">✓</span> temporadas <span class="cs-dim">7 + especiais</span></p>
-            <p><span class="cs-ok">✓</span> elenco <span class="cs-dim">12 personagens</span></p>
-            <p><span class="cs-ok">✓</span> progresso <span class="cs-dim">salvo no navegador</span></p>
-            <p class="cs-cursor"><span class="cs-prompt">$</span> <span class="cs-blink">▌</span></p>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div data-slot="copy">
-      <p data-slot="eyebrow">No GitHub</p>
-      <h3>Um arquivo. Três mídias. Nenhum episódio esquecido.</h3>
-      <p>O repositório reúne o catálogo em JSON, as capas e a página deste arquivo. O progresso continua salvo no seu navegador.</p>
-      <div data-slot="actions"><a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer" data-component="site-button">Ver o repositório no GitHub</a></div>
-    </div>
+  <div data-slot="body">
+    <p data-slot="lead"><span>O código deste arquivo é aberto.</span> <span>Sem build, sem banco de dados, sem conta para usar.</span></p>
+    <dl class="repo-ficha">
+      <div><dt>Repositório</dt><dd><a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer">RamonMods/RamonMods</a></dd></div>
+      <div><dt>Stack</dt><dd>HTML, CSS e JavaScript puro</dd></div>
+      <div><dt>Dados</dt><dd><code>data/animes.json</code></dd></div>
+      <div><dt>Progresso</dt><dd>Salvo neste navegador</dd></div>
+      <div><dt>Hospedagem</dt><dd>Cloudflare Pages</dd></div>
+      <div><dt>Licença</dt><dd>Uso pessoal</dd></div>
+    </dl>
   </div>
 </section>
 

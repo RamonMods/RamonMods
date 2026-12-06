@@ -5,6 +5,7 @@ Catálogo pessoal de filmes, séries e animes — capas, temporadas, episódios,
 - Site: https://ramonmods.pages.dev/
 - Visual: shell e home do opencode (MIT), com CSS próprio para o catálogo.
 - Dados: `data/animes.json`.
+- Guia completo: `data/guia-attack-on-titan.json`, aberto em `#/guia/attack-on-titan` (spoilers de todas as temporadas).
 - Progresso: salvo no `localStorage` do navegador; botão **Exportar progresso** gera um JSON.
 - Status: verde = assistido, laranja = em andamento, vermelho = não começou.
 
@@ -14,11 +15,13 @@ Catálogo pessoal de filmes, séries e animes — capas, temporadas, episódios,
 index.html             home e dossiê (SPA por hash)
 404.html               página de erro
 data/animes.json       títulos, temporadas, episódios, elenco
-assets/app.js          busca, filtros, dossiê, progresso e dialog
+data/guia-*.json       guia completo com spoilers
+assets/app.js          busca, filtros, dossiê, progresso, dialog e guia
 assets/opencode/       shell.css e home.css do opencode
 assets/catalog.css     base do catálogo
-assets/arquivo.css     cards, capas e status
+assets/arquivo.css     cards, capas, status e ficha do repositório
 assets/dossie.css      dossiê, elenco e episódios
+assets/guia.css        guia completo (muralhas, facções, titãs e busca)
 assets/ui.css          dialog, toast e responsividade
 assets/covers/         capas dos títulos
 assets/fonts/          Inter e OpenMono

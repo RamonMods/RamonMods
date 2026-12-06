@@ -21,6 +21,8 @@
     filme: "Filme"
   };
 
+  const GUIAS = new Set(["attack-on-titan"]);
+
   const PAGINA = 24;
   const STORAGE = {
     custom: "rm:custom-animes:v1",
@@ -742,36 +744,72 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
       .join("");
   }
 
+  const ARTES_STATUS = {
+    seen: `<circle class="art-ring" cx="24" cy="24" r="15.5"/><path class="art-check" d="M15.5 24.5l6 6L33 18.5"/>`,
+    watching: `<rect class="art-slate" x="5" y="22" width="38" height="21" rx="2"/><path class="art-slate-lid" d="M5 22l3-9h38l-3 9z"/><path class="art-slate-stripes" d="M12 13l-3 9M21 13l-3 9M30 13l-3 9M39 13l-3 9"/><path class="art-slate-lines" d="M11 30h11M11 36h7"/><circle class="art-play-ring" cx="37" cy="32" r="5.5"/><path class="art-play" d="M35 29v6l5-3z"/>`,
+    unseen: `<rect class="art-stack-back" x="9" y="12" width="24" height="31" rx="2" transform="rotate(-9 21 27)"/><rect class="art-stack-mid" x="12" y="9" width="24" height="31" rx="2" transform="rotate(-4 24 25)"/><rect class="art-stack-front" x="15" y="8" width="24" height="31" rx="2"/><path class="art-stack-line" d="M20 15h14M20 20h9"/><path class="art-bookmark" d="M34 8v11l-3.5-2.5L27 19V8z"/>`
+  };
+
+  const ARTES_GENERO = {
+    acao: `<path d="M13 11l17.5 17.5M35 11L17.5 28.5"/><path d="M13.5 28.5l5 5M34.5 28.5l-5 5"/><path d="M12 33l-2.5 2.5M36 33l2.5 2.5"/>`,
+    aventura: `<circle cx="24" cy="24" r="15"/><path d="M29.5 18.5l-3.4 8.1-8.1 3.4 3.4-8.1z"/>`,
+    drama: `<path d="M15 15.5c0-2.5 3-4.5 7-4.5s7 2 7 4.5v9c0 5-3.5 8.5-7 8.5s-7-3.5-7-8.5z"/><path d="M18.5 18.5h.01M25.5 18.5h.01M19 25c1.5 1.5 4.5 1.5 6 0"/>`,
+    fantasia: `<path d="M11 38V21h6v17M17 38V15h14v23M31 38V21h6v17M8 38h32"/><path d="M11 21v-4h6v4M17 15v-4h14v4M31 21v-4h6v4"/>`,
+    "fantasia-sombria": `<path d="M28 10a14.5 14.5 0 11-13.5 22A12 12 0 0028 10z"/><path d="M33.5 14.5l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/>`,
+    misterio: `<circle cx="21" cy="21" r="9.5"/><path d="M28 28l8 8"/><path d="M18.5 19.5c0-1.5 1.1-2.6 2.6-2.6s2.6 1.1 2.6 2.6c0 1.7-2.6 1.8-2.6 3.6"/><path d="M21.1 26.6h.01"/>`,
+    terror: `<path d="M14 38V23a10 10 0 0120 0v15l-3.3-2.5L27.3 38 24 35.5 20.7 38l-3.4-2.5z"/><path d="M20 23h.01M28 23h.01"/>`,
+    comedia: `<circle cx="24" cy="24" r="15"/><path d="M18.5 20h.01M29.5 20h.01M17 27c2 4 5.5 5.5 7 5.5s5-1.5 7-5.5"/>`,
+    romance: `<path d="M24 37s-12-7.2-12-15a6.5 6.5 0 0112-3.5A6.5 6.5 0 0136 22c0 7.8-12 15-12 15z"/>`,
+    "ficcao-cientifica": `<circle cx="24" cy="24" r="2.2"/><ellipse cx="24" cy="24" rx="15" ry="6"/><ellipse cx="24" cy="24" rx="15" ry="6" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="15" ry="6" transform="rotate(120 24 24)"/>`,
+    militar: `<path d="M24 9l13 5v10c0 8-5.5 13-13 15-7.5-2-13-7-13-15V14z"/><path d="M24 14v20"/>`,
+    sobrenatural: `<path d="M9 24s6-10 15-10 15 10 15 10-6 10-15 10S9 24 9 24z"/><circle cx="24" cy="24" r="4.5"/>`,
+    psicologico: `<path d="M24 10a14 14 0 100 28 10 10 0 000-20 6 6 0 000 12 2 2 0 000-4"/>`,
+    suspense: `<path d="M8 14l6 10-6 10M40 14l-6 10 6 10"/><path d="M15 24s4-6 9-6 9 6 9 6-4 6-9 6-9-6-9-6z"/><circle cx="24" cy="24" r="2.5"/>`,
+    _fallback: `<path d="M24 9l3.8 9.8L38 22l-8.4 5.6L31.8 38 24 32.3 16.2 38l2.2-10.4L10 22l10.2-3.2z"/>`
+  };
+
+  function arteSVG(conteudo, classe) {
+    return `<span class="cat-art ${classe}" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${conteudo}</svg></span>`;
+  }
+
+  function arteStatus(key) {
+    return arteSVG(ARTES_STATUS[key] || ARTES_GENERO._fallback, `cat-art-${key}`);
+  }
+
+  function arteGenero(chaveGenero) {
+    const exato = ARTES_GENERO[chaveGenero];
+    const prefixo = Object.keys(ARTES_GENERO)
+      .filter((k) => k !== "_fallback" && chaveGenero.startsWith(k + "-"))
+      .sort((a, b) => b.length - a.length)[0];
+    return arteSVG(exato || ARTES_GENERO[prefixo] || ARTES_GENERO._fallback, "cat-art-genero");
+  }
+
   function renderProdutos() {
     const track = $("#products-track");
     if (!track) return;
     const s = estatisticas();
     const cards = [];
-    const capaDe = (predicado) => {
-      const item = estado.animes.find((a) => predicado(a) && capaSegura(a.cover));
-      return item ? capaSegura(item.cover) : "";
-    };
-    const capaPadrao = capaDe(() => true);
-    const fotoHTML = (capa) =>
-      capa ? `<img class="cat-media-img" src="${escapar(capa)}" alt="" loading="lazy" decoding="async">` : "";
     const statusCards = [
       { key: "seen", label: "Assistidos", desc: "Terminados. Verde episódio por episódio.", count: s.vistos, verbo: "assistido" },
       { key: "watching", label: "Em andamento", desc: "Começados, mas ainda incompletos. O status fica laranja até o último episódio.", count: estado.animes.filter((a) => statusDe(a) === "watching").length, verbo: "em andamento" },
       { key: "unseen", label: "Não comecei", desc: "Na fila. Vermelho até você marcar o primeiro episódio.", count: estado.animes.filter((a) => statusDe(a) === "unseen").length, verbo: "na fila" }
     ];
     for (const c of statusCards) {
-      const capa = capaDe((a) => statusDe(a) === c.key) || capaPadrao;
+      const itensDoStatus = estado.animes.filter((a) => statusDe(a) === c.key);
+      const guiaUnico =
+        itensDoStatus.length === 1 && GUIAS.has(itensDoStatus[0].id) ? itensDoStatus[0].id : null;
+      const href = guiaUnico ? `#/guia/${encodeURIComponent(guiaUnico)}` : `#catalogo?status=${c.key}`;
+      const rotulo = guiaUnico ? "Abrir guia completo" : `Ver ${c.count} ${c.verbo}`;
       cards.push(`<article data-component="product-card">
-<a href="#catalogo?status=${c.key}" data-slot="media" data-product="${c.key}" aria-label="${c.label}"><span class="cat-media cat-media-${c.key}" aria-hidden="true">${fotoHTML(capa)}<span class="cat-media-veil"></span><span class="cat-media-num">${c.count}</span></span></a>
-<h3><a href="#catalogo?status=${c.key}">${c.label}</a></h3>
+<a href="${href}" data-slot="media" data-product="${c.key}" aria-label="${c.label}"><span class="cat-media cat-media-${c.key}" aria-hidden="true"><span class="cat-media-veil"></span>${arteStatus(c.key)}<span class="cat-media-num">${c.count}</span></span></a>
+<h3><a href="${href}">${c.label}</a></h3>
 <p>${c.desc}</p>
-<a href="#catalogo?status=${c.key}" data-component="site-button">Ver ${c.count} ${c.verbo}</a>
+<a href="${href}" data-component="site-button">${rotulo}</a>
 </article>`);
     }
     for (const g of topGeneros(6)) {
-      const capa = capaDe((a) => generoSlugs(a).includes(g.slug)) || capaPadrao;
       cards.push(`<article data-component="product-card">
-<a href="#catalogo?genero=${encodeURIComponent(g.slug)}" data-slot="media" data-product="${escapar(g.slug)}" aria-label="${escapar(g.label)}"><span class="cat-media cat-media-genero" aria-hidden="true">${fotoHTML(capa)}<span class="cat-media-veil"></span><span class="cat-media-num">${g.count}</span></span></a>
+<a href="#catalogo?genero=${encodeURIComponent(g.slug)}" data-slot="media" data-product="${escapar(g.slug)}" aria-label="${escapar(g.label)}"><span class="cat-media cat-media-genero" aria-hidden="true"><span class="cat-media-veil"></span>${arteGenero(g.slug)}<span class="cat-media-num">${g.count}</span></span></a>
 <h3><a href="#catalogo?genero=${encodeURIComponent(g.slug)}">${escapar(g.label)}</a></h3>
 <p>Títulos marcados como ${escapar(g.label.toLowerCase())}.</p>
 <a href="#catalogo?genero=${encodeURIComponent(g.slug)}" data-component="site-button">Ver ${g.count} ${g.count === 1 ? "título" : "títulos"}</a>
@@ -920,8 +958,11 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
       ? `<div><dt>Tipo</dt><dd>${TIPOS[tipo]}</dd></div>${anime.year ? `<div><dt>Ano</dt><dd>${escapar(anoLabel(anime))}</dd></div>` : ""}${anime.studio ? `<div><dt>Estúdio</dt><dd>${escapar(anime.studio)}</dd></div>` : ""}${Number(anime.runtime) ? `<div><dt>Duração</dt><dd>${anime.runtime} min</dd></div>` : ""}<div><dt>Progresso</dt><dd id="detail-progress-text">${p.vistos} de ${p.total} · ${p.pct}%</dd></div>`
       : `<div><dt>Tipo</dt><dd>${TIPOS[tipo]}</dd></div>${anime.creator ? `<div><dt>Criador</dt><dd>${escapar(anime.creator)}</dd></div>` : ""}<div><dt>Episódios</dt><dd>${totalLabel}</dd></div><div><dt>Temporadas</dt><dd>${anime.seasons?.length || 1}</dd></div><div><dt>Duração</dt><dd>${formatarMinutos(duracaoTotal(anime))}</dd></div><div><dt>Progresso</dt><dd id="detail-progress-text">${p.vistos} de ${p.total} · ${p.pct}%</dd></div>`;
 
+    const guiaLink = GUIAS.has(anime.id)
+      ? `<a class="detail-guide-link" href="#/guia/${encodeURIComponent(anime.id)}">Guia completo · spoilers →</a>`
+      : "";
     return `<div class="anime-detail" data-item-id="${escapar(anime.id)}">
-<a class="detail-back" href="#catalogo">← Voltar ao catálogo</a>
+<div class="detail-topbar"><a class="detail-back" href="#catalogo">← Voltar ao catálogo</a>${guiaLink}</div>
 
 <header class="detail-hero">
   <div class="detail-poster">${poster}</div>
@@ -955,6 +996,190 @@ ${elenco ? `<section class="detail-cast"><h2>Elenco principal</h2><ul class="det
   ${listaTemporadas}
 </section>
 </div>`;
+  }
+
+  /* ---------------- guia completo ---------------- */
+  let guiaCache = new Map();
+
+  function guiaBusca(...partes) {
+    return escapar(normalizarTexto(partes.filter(Boolean).join(" ")));
+  }
+
+  function guiaHTML(g) {
+    const secao = (num, titulo, conteudo, sub = "") => `<section class="guia-sec" data-guia-sec>
+<div class="guia-sec-head"><span class="guia-sec-num">${num}</span><h2>${titulo}</h2>${sub ? `<p>${sub}</p>` : ""}</div>
+${conteudo}
+</section>`;
+
+    const muralhas = g.muralhas
+      .map(
+        (m) => `<article class="guia-card" data-guia-busca="${guiaBusca(m.nome, m.posicao, m.distrito, m.status, m.texto)}">
+<div class="guia-card-top"><h3>${escapar(m.nome)}</h3><span class="guia-tag">${escapar(m.posicao)}</span></div>
+<p class="guia-card-meta">${escapar(m.distrito)} · ${escapar(m.status)}</p>
+<p>${escapar(m.texto)}</p>
+</article>`
+      )
+      .join("");
+
+    const faccoes = g.faccoes
+      .map(
+        (f) => `<article class="guia-card" data-guia-busca="${guiaBusca(f.nome, f.tipo, f.texto)}">
+<div class="guia-card-top"><h3>${escapar(f.nome)}</h3><span class="guia-tag">${escapar(f.tipo)}</span></div>
+<p>${escapar(f.texto)}</p>
+</article>`
+      )
+      .join("");
+
+    const lugares = g.lugares
+      .map(
+        (l) => `<article class="guia-card" data-guia-busca="${guiaBusca(l.nome, l.regiao, l.texto)}">
+<div class="guia-card-top"><h3>${escapar(l.nome)}</h3><span class="guia-tag">${escapar(l.regiao)}</span></div>
+<p>${escapar(l.texto)}</p>
+</article>`
+      )
+      .join("");
+
+    const titas = g.titas
+      .map(
+        (t) => `<article class="guia-card" data-guia-busca="${guiaBusca(t.nome, t.portador, t.status, t.texto)}">
+<div class="guia-card-top"><h3>${escapar(t.nome)}</h3><span class="guia-tag">${escapar(t.portador)}</span></div>
+<p class="guia-card-meta">${escapar(t.status)}</p>
+<p>${escapar(t.texto)}</p>
+</article>`
+      )
+      .join("");
+
+    const personagens = g.personagens
+      .map((p) => {
+        const vivo = p.status === "vivo";
+        return `<article class="guia-card guia-personagem" data-guia-busca="${guiaBusca(p.nome, p.origem, p.faccao, p.papel, p.destino, p.texto)}">
+<div class="guia-card-top"><h3>${escapar(p.nome)}</h3><span class="guia-status ${vivo ? "is-vivo" : "is-morto"}">${vivo ? "Sobrevive" : "Morre"}</span></div>
+<p class="guia-card-meta">${escapar(p.origem)} · ${escapar(p.faccao)}</p>
+<p class="guia-papel">${escapar(p.papel)}</p>
+<p>${escapar(p.texto)}</p>
+<p class="guia-destino"><span>Destino</span> ${escapar(p.destino)}</p>
+</article>`;
+      })
+      .join("");
+
+    const temporadas = g.temporadas
+      .map(
+        (t) => `<article class="guia-season" data-guia-busca="${guiaBusca(t.n, t.titulo, t.periodo, t.resumo, (t.mortes || []).join(" "))}">
+<header class="guia-season-head"><span class="guia-season-n">${escapar(t.n)}</span><div><h3>${escapar(t.titulo)}</h3><p class="guia-card-meta">${escapar(t.episodios)} · ${escapar(t.periodo)}</p></div></header>
+<p>${escapar(t.resumo)}</p>
+<p class="guia-mortes"><span>Mortes</span> ${(t.mortes || []).map((n) => escapar(n)).join(", ")}</p>
+</article>`
+      )
+      .join("");
+
+    const mortos = g.mortos
+      .map((n) => `<li data-guia-busca="${escapar(normalizarTexto(n))}">${escapar(n)}</li>`)
+      .join("");
+    const sobreviventes = g.sobreviventes
+      .map((n) => `<li data-guia-busca="${escapar(normalizarTexto(n))}">${escapar(n)}</li>`)
+      .join("");
+
+    return `<div class="anime-detail guia">
+<div class="detail-topbar"><a class="detail-back" href="#/item/${encodeURIComponent(g.id)}">← Voltar ao dossiê</a><a class="detail-guide-link" href="#catalogo">Catálogo</a></div>
+
+<header class="guia-hero">
+<p class="guia-kicker">${escapar(g.kicker)}</p>
+<h1 class="detail-title">${escapar(g.title)}</h1>
+<p class="guia-jp">${escapar(g.titleJp)}</p>
+<p class="guia-aviso">${escapar(g.aviso)}</p>
+<p class="guia-resumo">${escapar(g.resumo)}</p>
+</header>
+
+<div class="guia-busca">
+<label for="guia-search">Buscar no guia</label>
+<input id="guia-search" type="search" placeholder="Personagem, muralha, titã, temporada, lugar…" autocomplete="off" spellcheck="false">
+<p id="guia-busca-status" role="status" aria-live="polite"></p>
+</div>
+
+${secao(
+      "01",
+      "Quem é o vilão",
+      `<article class="guia-destaque" data-guia-busca="${guiaBusca(g.vilao.nome, g.vilao.texto)}"><h3>${escapar(g.vilao.nome)}</h3><p>${escapar(g.vilao.texto)}</p></article>`
+    )}
+
+${secao("02", "As muralhas", `<div class="guia-grid">${muralhas}</div><p class="guia-nota">${escapar(g.muralhaOrigem)}</p>`)}
+
+${secao("03", "Facções", `<div class="guia-grid">${faccoes}</div>`)}
+
+${secao("04", "Lugares", `<div class="guia-grid">${lugares}</div>`)}
+
+${secao("05", "Os nove titãs", `<div class="guia-grid">${titas}</div>`)}
+
+${secao("06", "Personagens: quem morre e quem sobrevive", `<div class="guia-grid">${personagens}</div>`)}
+
+${secao("07", "Temporada por temporada", `<div class="guia-seasons">${temporadas}</div>`)}
+
+${secao(
+      "08",
+      "Lista rápida",
+      `<div class="guia-listas"><div class="guia-lista guia-lista-mortos"><h3>Mortos</h3><ul>${mortos}</ul></div><div class="guia-lista guia-lista-vivos"><h3>Sobreviventes</h3><ul>${sobreviventes}</ul></div></div>`
+    )}
+
+${secao("09", "O final explicado", `<p class="guia-final" data-guia-busca="${guiaBusca(g.final)}">${escapar(g.final)}</p>`)}
+</div>`;
+  }
+
+  async function renderGuia(id) {
+    const home = $("#home-sections");
+    const detalhe = $("#anime-detail");
+    if (home) home.hidden = true;
+    if (detalhe) {
+      detalhe.hidden = false;
+      detalhe.innerHTML = `<div class="anime-detail"><div class="detail-topbar"><a class="detail-back" href="#catalogo">← Voltar ao catálogo</a></div><p class="catalog-status">Carregando guia…</p></div>`;
+    }
+    document.title = "Guia completo — Arquivo";
+
+    try {
+      let guia = guiaCache.get(id);
+      if (!guia) {
+        const resp = await fetch(`data/guia-${id}.json`, { cache: "no-cache" });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        guia = await resp.json();
+        guiaCache.set(id, guia);
+      }
+      if (detalhe) detalhe.innerHTML = guiaHTML(guia);
+      document.title = `${guia.title} — Guia completo — Arquivo`;
+      window.scrollTo(0, 0);
+      definirAtivo("catalogo");
+      ligarBuscaGuia();
+    } catch {
+      if (detalhe) {
+        detalhe.innerHTML = `<div class="anime-detail"><div class="detail-topbar"><a class="detail-back" href="#catalogo">← Voltar ao catálogo</a></div><div class="catalog-empty">Guia ainda não disponível para este título.</div></div>`;
+      }
+      document.title = "Guia não encontrado — Arquivo";
+    }
+  }
+
+  function ligarBuscaGuia() {
+    const input = $("#guia-search");
+    if (!input) return;
+    const status = $("#guia-busca-status");
+    const itens = $$("[data-guia-busca]");
+    const secoes = $$("[data-guia-sec]");
+
+    input.addEventListener("input", () => {
+      const termos = normalizarTexto(input.value).split(/\s+/).filter(Boolean);
+      let total = 0;
+      for (const item of itens) {
+        const alvo = item.dataset.guiaBusca || "";
+        const bate = !termos.length || termos.every((t) => alvo.includes(t));
+        item.hidden = !bate;
+        if (bate) total += 1;
+      }
+      for (const secao of secoes) {
+        secao.hidden = !secao.querySelector("[data-guia-busca]:not([hidden])");
+      }
+      if (status) {
+        status.textContent = termos.length
+          ? `${total} resultado${total === 1 ? "" : "s"} para “${input.value}”`
+          : "";
+      }
+    });
   }
 
   function renderDetalhe(id) {
@@ -1349,6 +1574,13 @@ ${elenco ? `<section class="detail-cast"><h2>Elenco principal</h2><ul class="det
   /* ---------------- rotas ---------------- */
   function route() {
     const hash = location.hash || "";
+    const matchGuia = hash.match(/^#\/guia\/(.+)$/);
+
+    if (matchGuia) {
+      renderGuia(decodeURIComponent(matchGuia[1]));
+      return;
+    }
+
     const match = hash.match(/^#\/(?:item|anime)\/(.+)$/);
 
     if (match) {

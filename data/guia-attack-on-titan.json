@@ -1,0 +1,215 @@
+{
+  "id": "attack-on-titan",
+  "title": "Attack on Titan",
+  "titleJp": "進撃の巨人",
+  "kicker": "Guia completo · spoilers de todas as temporadas",
+  "aviso": "Daqui para baixo tem spoiler de tudo: mortes, reviravoltas, origem dos titãs e o final. Leia por sua conta.",
+  "resumo": "Attack on Titan começa em 845, quando o Titã Colossal e o Titã Blindado derrubam a Muralha Maria. Eren Yeager vê a mãe ser devorada, jura exterminar todos os titãs e entra para a Tropa de Reconhecimento. O que ele descobre depois é que os titãs são eldianos transformados, que o mundo além das muralhas é maior e mais cruel do que imaginava, e que a humanidade de dentro das muralhas foi criada por um rei que apagou a memória do seu próprio povo. A série termina com o Rumbling: Eren usa os titãs das muralhas para esmagar o mundo.",
+  "vilao": {
+    "nome": "Eren Yeager — e o ciclo de ódio",
+    "texto": "O vilão muda conforme a temporada. No começo são os titãs e Marley, representada por Reiner, Bertholdt, Annie e Zeke. Na temporada 3, a monarquia corrupta de Paradis e a família Reiss viram o inimigo interno. Na temporada 4, Eren vira o antagonista final: ele decide esmagar o mundo com o Rumbling para salvar Paradis e mata 80% da humanidade. A raiz do mal, porém, é o ciclo de ódio entre eldianos e marleyanos, criado pela forma como Ymir Fritz foi usada, morta e esquecida. O próprio Eren diz que nasceu assim, e que não consegue parar."
+  },
+  "muralhas": [
+    {
+      "nome": "Wall Maria",
+      "posicao": "Muralha externa",
+      "distrito": "Shiganshina",
+      "status": "Caiu em 845, retomada em 850",
+      "texto": "A muralha mais externa e a primeira a cair. O Titã Colossal derrubou o portão de Shiganshina e o Titã Blindado abriu a brecha. Eren perdeu a mãe, Carla, no mesmo dia. A humanidade recuou para dentro da Muralha Rose e só retomou Shiganshina na batalha da temporada 3, quando Eren selou o buraco."
+    },
+    {
+      "nome": "Wall Rose",
+      "posicao": "Muralha do meio",
+      "distrito": "Trost",
+      "status": "Ataque em 850, não caiu",
+      "texto": "A muralha do meio. O distrito de Trost fica nela e foi atacado pelo Titã Colossal no início da temporada 1. Eren descobriu o poder de titã e selou o portão com uma pedra gigante. Perto dela ficam o castelo de Utgard e a aldeia de Ragako, de Connie."
+    },
+    {
+      "nome": "Wall Sina",
+      "posicao": "Muralha interna",
+      "distrito": "Mitras (capital)",
+      "status": "Nunca caiu",
+      "texto": "A muralha mais interna, que protege a capital Mitras, o rei e a família Reiss. É onde ficam o trono e os arquivos secretos da verdadeira história. Nunca foi rompida por titãs; o perigo ali sempre foi político."
+    }
+  ],
+  "muralhaOrigem": "As três muralhas se chamam Maria, Rose e Sina por causa das três filhas de Ymir Fritz. Elas não são pedra comum: são titãs colossais endurecidos, criados por Karl Fritz com o poder do Titã Fundador. O mesmo rei apagou as memórias da humanidade de dentro das muralhas e inventou a história de que a humanidade estava quase extinta.",
+  "faccoes": [
+    {
+      "nome": "Eldia / Paradis",
+      "tipo": "Nação",
+      "texto": "A nação dos eldianos, presa na ilha de Paradis dentro das muralhas. A capital é Mitras. Os distritos principais são Shiganshina (Muralha Maria), Trost (Muralha Rose) e Mitras (Muralha Sina), além de Stohess, Karanes, Orvud, Ragako, Dauper e o castelo de Utgard. O governo verdadeiro é da família Reiss; depois da queda de Rod Reiss, Historia Reiss vira rainha."
+    },
+    {
+      "nome": "Marley",
+      "tipo": "Nação inimiga",
+      "texto": "A nação do continente que usa eldianos como armas. Treina crianças eldianas para herdarem os nove titãs e chama essas crianças de Guerreiros. Reiner, Bertholdt, Annie, Zeke, Pieck, Porco, Marcel, Colt, Falco e Gabi vêm de lá. Marley é a responsável pelo ataque que derrubou a Muralha Maria em 845."
+    },
+    {
+      "nome": "Liberio",
+      "tipo": "Zona de internamento",
+      "texto": "O bairro murado onde os eldianos vivem segregados em Marley. É a terra natal de Grisha, Zeke, Reiner, Annie, Bertholdt, Pieck, Porco, Colt, Falco e Gabi. Na temporada 4, Eren ataca Liberio e mata Willy Tybur, declarando guerra ao mundo."
+    },
+    {
+      "nome": "Hizuru",
+      "tipo": "Nação aliada",
+      "texto": "Nação oriental que se aproxima de Paradis por causa de Mikasa. Kiyomi Azumabito é a representante e revela que Mikasa descende do clã Azumabito, ligado à realeza de Hizuru. Hizuru ajuda Paradis com navios, recursos e a tecnologia do avião do final."
+    },
+    {
+      "nome": "Ymir Fritz e a origem dos titãs",
+      "tipo": "Origem",
+      "texto": "Ymir Fritz foi a primeira eldiana a obter o poder dos titãs, ao fazer contato com a 'fonte de toda vida' (o verme). Ela foi usada como arma por Eldia, morreu e suas três filhas comeram o corpo dela. Isso dividiu o poder nos nove titãs. No final, Eren liberta Ymir da obediência eterna e o poder dos titãs acaba."
+    },
+    {
+      "nome": "Tropas de Paradis",
+      "tipo": "Forças armadas",
+      "texto": "A Tropa de Reconhecimento (Survey Corps) é a que sai das muralhas e descobre a verdade. A Guarnição protege as muralhas e os distritos. A Polícia Militar cuida da capital e da família real. A 104ª Tropa de Treinamento formou Eren, Mikasa, Armin, Jean, Sasha, Connie, Reiner, Bertholdt, Annie, Marco, Historia e Ymir."
+    },
+    {
+      "nome": "Jaegeristas",
+      "tipo": "Facção radical",
+      "texto": "Facção liderada por Floch Forster que toma Paradis depois que Eren se torna o líder de fato. Eles acreditam que só o Rumbling salva Eldia e prendem ou matam quem discorda. Eren anda com eles, mas não os controla de verdade."
+    },
+    {
+      "nome": "Voluntários Anti-Marley",
+      "tipo": "Aliados",
+      "texto": "Soldados de Marley que se voltam contra o país, liderados por Yelena e Onyankopon. Ajudam Paradis com tecnologia e logística, mas escondem planos próprios envolvendo Zeke e o fluido espinhal."
+    }
+  ],
+  "lugares": [
+    { "nome": "Shiganshina", "regiao": "Paradis · Wall Maria", "texto": "Cidade natal de Eren, Mikasa e Armin. Fica no distrito externo da Muralha Maria e é destruída em 845. É lá que acontece a batalha final da temporada 3." },
+    { "nome": "Trost", "regiao": "Paradis · Wall Rose", "texto": "Cidade natal de Jean. Palco do primeiro ataque de titãs da temporada 1 e da primeira vitória de Eren como titã." },
+    { "nome": "Mitras", "regiao": "Paradis · Wall Sina", "texto": "Capital e centro do governo. Abriga o palácio real, a Polícia Militar e os túneis dos Ackerman." },
+    { "nome": "Stohess", "regiao": "Paradis · Wall Sina", "texto": "Distrito onde Annie é capturada e onde a verdade sobre os titãs começa a aparecer." },
+    { "nome": "Utgard", "regiao": "Paradis · perto de Wall Rose", "texto": "Castelo em ruínas onde a Tropa de Reconhecimento enfrenta o Titã Besta e descobre que titãs aparecem dentro das muralhas." },
+    { "nome": "Ragako", "regiao": "Paradis", "texto": "Aldeia de Connie. Todos os moradores viram titãs por causa do fluido espinhal de Zeke." },
+    { "nome": "Dauper", "regiao": "Paradis", "texto": "Aldeia de Sasha, no interior. Terra de caçadores e da família Blouse." },
+    { "nome": "Liberio", "regiao": "Marley", "texto": "Zona de internamento eldiana e palco do ataque de Eren contra Willy Tybur na temporada 4." },
+    { "nome": "Fort Salta", "regiao": "Marley", "texto": "Forte onde acontece a batalha final contra o Rumbling e onde Eren é detido pela aliança." },
+    { "nome": "Odiha", "regiao": "Marley", "texto": "Porto onde a aliança prepara o avião para chegar ao Fort Salta. Hange se sacrifica para o avião decolar." }
+  ],
+  "titas": [
+    { "nome": "Titã Fundador", "portador": "Eren Yeager", "status": "Poder encerrado no final", "texto": "O titã mais forte: controla os outros titãs e as memórias dos eldianos. Passou de Ymir para as filhas, depois para a família Reiss (Uri e Frieda) e foi tomado por Grisha, que passou para Eren. Eren só consegue usar o poder pleno depois de tocar Zeke, que tem sangue real." },
+    { "nome": "Titã de Ataque", "portador": "Eren Yeager", "status": "Poder encerrado no final", "texto": "O titã que sempre avançou pela liberdade. Vê memórias de portadores passados e futuros. Antes de Eren, pertenceu a Grisha e a Eren Krüger, o Coruja." },
+    { "nome": "Titã Colossal", "portador": "Armin Arlert", "status": "Ativo até o fim", "texto": "Tem cerca de 60 metros, emite vapor escaldante e causa explosões ao se transformar. Era de Bertholdt, que derrubou a Muralha Maria. Armin o herda ao devorar Bertholdt em Shiganshina." },
+    { "nome": "Titã Blindado", "portador": "Reiner Braun", "status": "Vivo no final", "texto": "Coberto por uma armadura de placas ósseas. Reiner invadiu Paradis com Bertholdt e Annie e passou a série inteira dividido entre Marley e os amigos que traiu." },
+    { "nome": "Titã Fêmea", "portador": "Annie Leonhart", "status": "Viva no final", "texto": "Rápida, habilidosa e capaz de endurecer o corpo. Annie se infiltrou na Tropa de Reconhecimento, foi descoberta e se cristalizou por anos. É libertada na temporada 4." },
+    { "nome": "Titã Besta", "portador": "Zeke Yeager", "status": "Morto no final", "texto": "Parece um macaco gigante. Zeke arremessa pedras como projéteis e controla titãs feitos com seu fluido espinhal. Herdou o titã de Tom Ksaver, o homem que o criou." },
+    { "nome": "Titã Mandíbula", "portador": "Falco Grice", "status": "Ativo até o fim", "texto": "Pequeno, veloz e com garras e mandíbula capazes de cortar cristal. Passou por Marcel, Ymir, Porco Galliard e Falco. Ymir o herdou devorando Marcel; Porco o herdou devorando Ymir; Falco herdou de Porco." },
+    { "nome": "Titã Carroça", "portador": "Pieck Finger", "status": "Viva no final", "texto": "Tem quatro patas e aguenta ficar transformado por longos períodos. Pieck é a batedora e estrategista de Marley, sempre com armas montadas nas costas." },
+    { "nome": "Titã Martelo de Guerra", "portador": "Eren Yeager", "status": "Poder absorvido por Eren", "texto": "Cria armas e estruturas de cristal endurecido. Era de Lara Tybur, a chefe da família Tybur de Marley. Eren a devora em Liberio e passa a usar o poder." }
+  ],
+  "personagens": [
+    { "nome": "Eren Yeager", "origem": "Shiganshina, Paradis", "faccao": "Tropa de Reconhecimento → Jaegeristas", "papel": "Protagonista e vilão final", "status": "morto", "destino": "Decapitado por Mikasa dentro da boca do Titã Fundador", "texto": "Começa como o garoto que quer liberdade e termina como o homem que mata 80% do mundo para proteger Paradis. Tem o Titã de Ataque e o Fundador." },
+    { "nome": "Mikasa Ackerman", "origem": "Shiganshina, Paradis", "faccao": "Tropa de Reconhecimento", "papel": "Protagonista", "status": "vivo", "destino": "Sobrevive e enterra Eren sob a árvore", "texto": "A melhor lutadora da 104ª. Descendente de Ackerman e do clã Azumabito. É ela quem mata Eren no final e quem carrega o lenço até o epílogo." },
+    { "nome": "Armin Arlert", "origem": "Shiganshina, Paradis", "faccao": "Tropa de Reconhecimento", "papel": "Estrategista e narrador", "status": "vivo", "destino": "Sobrevive e herda o Titã Colossal", "texto": "O cérebro do grupo. Planeja a retomada de Shiganshina, vira Titã Colossal e é um dos que tentam deter Eren no final." },
+    { "nome": "Levi Ackerman", "origem": "Subterrâneo de Mitras, Paradis", "faccao": "Tropa de Reconhecimento", "papel": "Soldado mais forte da humanidade", "status": "vivo", "destino": "Sobrevive, perde dedos e a visão de um olho", "texto": "Capitão da Tropa de Reconhecimento. Matou Kenny, Zeke e dezenas de titãs. Termina o final em uma cadeira de rodas, cuidando de crianças com Gabi e Falco." },
+    { "nome": "Erwin Smith", "origem": "Paradis", "faccao": "Tropa de Reconhecimento", "papel": "Comandante", "status": "morto", "destino": "Morre em Shiganshina ao liderar a carga contra Bertholdt", "texto": "O comandante que apostou tudo na verdade. Sacrifica o próprio braço e a vida para que Armin possa vencer o Titã Colossal." },
+    { "nome": "Hange Zoë", "origem": "Paradis", "faccao": "Tropa de Reconhecimento", "papel": "Cientista e comandante", "status": "morto", "destino": "Sacrifica-se para segurar o Rumbling e o avião decolar", "texto": "Obcecada por titãs, vira comandante depois de Erwin. Morre queimada pelos titãs colossais para dar tempo à aliança." },
+    { "nome": "Sasha Blouse", "origem": "Dauper, Paradis", "faccao": "Tropa de Reconhecimento", "papel": "Atiradora e caçadora", "status": "morto", "destino": "Baleada por Gabi no navio, na temporada 4", "texto": "A garota da floresta que virou soldado. Morre depois do ataque a Liberio, e a morte dela é o estopim para a ruptura entre Eren e os amigos." },
+    { "nome": "Jean Kirstein", "origem": "Trost, Paradis", "faccao": "Tropa de Reconhecimento", "papel": "Líder de esquadrão", "status": "vivo", "destino": "Sobrevive e ajuda a aliança final", "texto": "Começa querendo entrar na Polícia Militar e termina como um dos soldados mais confiáveis. É dele a ideia de usar o porto e o avião contra Eren." },
+    { "nome": "Connie Springer", "origem": "Ragako, Paradis", "faccao": "Tropa de Reconhecimento", "papel": "Soldado", "status": "vivo", "destino": "Sobrevive", "texto": "Perde a família e a aldeia inteira para o fluido espinhal de Zeke. É um dos que tentam impedir o Rumbling." },
+    { "nome": "Historia Reiss", "origem": "Paradis", "faccao": "Família real / Tropa de Reconhecimento", "papel": "Rainha de Paradis", "status": "vivo", "destino": "Sobrevive e governa Paradis", "texto": "Filha ilegítima de Rod Reiss. Herda o título, assume o trono e é a única pessoa que Eren não consegue manipular completamente." },
+    { "nome": "Floch Forster", "origem": "Paradis", "faccao": "Jaegeristas", "papel": "Líder radical", "status": "morto", "destino": "Morto por Mikasa na batalha final", "texto": "Sobreviveu a Shiganshina e virou o rosto dos jaegeristas. Radicaliza até o fim, tentando impedir a aliança de parar Eren." },
+    { "nome": "Keith Shadis", "origem": "Paradis", "faccao": "Tropa de Treinamento", "papel": "Instrutor da 104ª", "status": "morto", "destino": "Sacrifica-se com Magath para explodir o porto", "texto": "O instrutor durão que formou a geração principal. Morre com Theo Magath para atrasar os jaegeristas e salvar a aliança." },
+    { "nome": "Kenny Ackerman", "origem": "Paradis", "faccao": "Polícia Militar / Reiss", "papel": "Assassino e tio de Levi", "status": "morto", "destino": "Morre dos ferimentos após a luta com Levi", "texto": "Ackerman que criou Levi e serviu Rod Reiss. Queria o poder dos titãs para si e morre sem conseguir." },
+    { "nome": "Uri Reiss", "origem": "Paradis", "faccao": "Família Reiss", "papel": "Titã Fundador anterior", "status": "morto", "destino": "Devorado por Grisha antes da série", "texto": "Irmão de Rod e portador do Fundador. Passou o poder para Frieda e foi morto por Grisha quando este invadiu a capela Reiss." },
+    { "nome": "Frieda Reiss", "origem": "Paradis", "faccao": "Família Reiss", "papel": "Portadora do Fundador", "status": "morto", "destino": "Devorada por Grisha em 845", "texto": "A herdeira do Fundador. Tentou deter Grisha, perdeu e teve o poder tomado. Eren a vê nas memórias do pai." },
+    { "nome": "Rod Reiss", "origem": "Paradis", "faccao": "Família Reiss", "papel": "Chefe da família real", "status": "morto", "destino": "Vira titã e é derrotado pela Tropa de Reconhecimento", "texto": "O pai de Historia. Tenta forçar a filha a comer Eren para recuperar o Fundador, vira um titã gigantesco e morre no distrito de Orvud." },
+    { "nome": "Marco Bott", "origem": "Trost, Paradis", "faccao": "Tropa de Treinamento", "papel": "Colega da 104ª", "status": "morto", "destino": "Devorado por titãs depois de ser deixado por Reiner, Annie e Bertholdt", "texto": "Descobre por acidente a verdade sobre os titãs e é silenciado. A morte dele é uma das primeiras fissuras na amizade do grupo." },
+    { "nome": "Hannes", "origem": "Shiganshina, Paradis", "faccao": "Guarnição", "papel": "Soldado", "status": "morto", "destino": "Devorado pelo titã de Dina em 850", "texto": "O guarda que jurou proteger a família Yeager. Morre tentando vingar Carla e proteger Eren e Mikasa." },
+    { "nome": "Carla Yeager", "origem": "Shiganshina, Paradis", "faccao": "Civil", "papel": "Mãe de Eren", "status": "morto", "destino": "Devorada pelo titã de Dina em 845", "texto": "Fica presa sob a casa quando a Muralha Maria cai e é devorada na frente do filho. A cena define o ódio de Eren." },
+    { "nome": "Grisha Yeager", "origem": "Liberio, Marley → Shiganshina", "faccao": "Eldiano / Tropa de Reconhecimento", "papel": "Pai de Eren e Zeke", "status": "morto", "destino": "Devorado por Eren em 845", "texto": "Eldiano de Liberio que entrou em Paradis, tomou o Fundador de Frieda e passou o Titã de Ataque para Eren. Eren o devora para herdar os poderes." },
+    { "nome": "Dina Fritz", "origem": "Liberio, Marley", "faccao": "Eldia", "papel": "Primeira esposa de Grisha e mãe de Zeke", "status": "morto", "destino": "Transformada em titã, devorada por titãs após a Coordenada de Eren", "texto": "Tem sangue real. Vira o titã sorridente que devora Carla e Hannes. É o contato que permite a Eren usar o Fundador pela primeira vez." },
+    { "nome": "Ymir (a sardenta)", "origem": "Paradis (sem memória)", "faccao": "Tropa de Reconhecimento", "papel": "Portadora do Mandíbula", "status": "morto", "destino": "Devorada por Porco Galliard em Marley", "texto": "Viveu como titã por décadas, devorou Marcel e recuperou a forma humana. Entrega-se a Marley para salvar Reiner e Bertholdt e morre devorada por Porco." },
+    { "nome": "Petra Ral, Oluo Bozado, Eld Gin e Gunther Schultz", "origem": "Paradis", "faccao": "Esquadrão de Levi", "papel": "Soldados veteranos", "status": "morto", "destino": "Mortos pela Titã Fêmea na temporada 1", "texto": "O esquadrão de elite de Levi. São dizimados por Annie na primeira expedição de Eren fora das muralhas." },
+    { "nome": "Mike Zacharias", "origem": "Paradis", "faccao": "Tropa de Reconhecimento", "papel": "Segundo comandante", "status": "morto", "destino": "Morto pelo Titã Besta na temporada 2", "texto": "Um dos soldados mais fortes de Paradis. É morto por Zeke depois de descobrir que o Besta fala." },
+    { "nome": "Nanaba e Gelgar", "origem": "Paradis", "faccao": "Tropa de Reconhecimento", "papel": "Soldados", "status": "morto", "destino": "Mortos no castelo de Utgard", "texto": "Defendem Utgard com o grupo de Ymir e Historia até serem devorados pelos titãs da noite." },
+    { "nome": "Marlowe Freudenberg", "origem": "Paradis", "faccao": "Polícia Militar → Tropa de Reconhecimento", "papel": "Soldado idealista", "status": "morto", "destino": "Morto na batalha de Shiganshina", "texto": "Sai da Polícia Militar para lutar de verdade. Morre na carga de Erwin contra o Titã Colossal." },
+    { "nome": "Reiner Braun", "origem": "Liberio, Marley", "faccao": "Guerreiros de Marley", "papel": "Titã Blindado", "status": "vivo", "destino": "Sobrevive e luta ao lado da aliança", "texto": "Invadiu Paradis ainda criança e viveu anos fingindo ser soldado. Culpa-se pela morte de Marco e tenta se matar várias vezes. Termina vivo, com a mãe e Gabi." },
+    { "nome": "Bertholdt Hoover", "origem": "Liberio, Marley", "faccao": "Guerreiros de Marley", "papel": "Titã Colossal", "status": "morto", "destino": "Devorado por Armin em Shiganshina", "texto": "Derrubou a Muralha Maria em 845. É o mais quieto dos guerreiros e morre pedindo ajuda, sem ser salvo por Reiner." },
+    { "nome": "Annie Leonhart", "origem": "Liberio, Marley", "faccao": "Guerreiros de Marley", "papel": "Titã Fêmea", "status": "vivo", "destino": "Sobrevive e se junta à aliança final", "texto": "Infiltrada na 104ª, matou o esquadrão de Levi e foi cristalizada por anos. Acorda na temporada 4 e escolhe lutar contra Eren." },
+    { "nome": "Zeke Yeager", "origem": "Liberio, Marley", "faccao": "Guerreiros de Marley", "papel": "Titã Besta e filho de Grisha", "status": "morto", "destino": "Morto por Levi na batalha final", "texto": "Meio-irmão de Eren. Traumatizado pelo pai, cria o plano de esterilizar todos os eldianos. Ajuda Eren no Rumbling e é decapitado por Levi." },
+    { "nome": "Pieck Finger", "origem": "Liberio, Marley", "faccao": "Guerreiros de Marley", "papel": "Titã Carroça", "status": "vivo", "destino": "Sobrevive", "texto": "A estrategista de Marley. É a primeira a desconfiar de Eren e uma das peças centrais da aliança contra o Rumbling." },
+    { "nome": "Porco Galliard", "origem": "Liberio, Marley", "faccao": "Guerreiros de Marley", "papel": "Titã Mandíbula", "status": "morto", "destino": "Sacrifica-se para salvar Reiner e passa o Mandíbula para Falco", "texto": "Irmão de Marcel. Odeia Reiner por ter sobrevivido no lugar do irmão, mas morre protegendo ele e Falco." },
+    { "nome": "Marcel Galliard", "origem": "Liberio, Marley", "faccao": "Guerreiros de Marley", "papel": "Titã Mandíbula anterior", "status": "morto", "destino": "Devorado por Ymir antes da série", "texto": "Irmão de Porco e amigo de Reiner. Foi devorado por Ymir quando os guerreiros chegaram a Paradis, o que mudou a missão deles." },
+    { "nome": "Falco Grice", "origem": "Liberio, Marley", "faccao": "Guerreiros de Marley", "papel": "Titã Mandíbula", "status": "vivo", "destino": "Sobrevive e herda o Mandíbula", "texto": "Irmão de Colt e amigo de Gabi. Recebe o fluido de Zeke, vira titã e depois herda o Mandíbula de Porco. Termina vivo ao lado de Gabi." },
+    { "nome": "Gabi Braun", "origem": "Liberio, Marley", "faccao": "Guerreiros de Marley", "papel": "Atiradora", "status": "vivo", "destino": "Sobrevive", "texto": "Prima de Reiner e a melhor da nova geração. Mata Sasha e Lobov no navio, e depois percebe que o mundo não é o que Marley contou." },
+    { "nome": "Colt Grice", "origem": "Liberio, Marley", "faccao": "Guerreiros de Marley", "papel": "Irmão de Falco", "status": "morto", "destino": "Morto quando Falco vira titã com o grito de Zeke", "texto": "Tenta proteger Falco do plano de Zeke e morre abraçado ao irmão quando a transformação acontece." },
+    { "nome": "Theo Magath", "origem": "Marley", "faccao": "Exército de Marley", "papel": "General", "status": "morto", "destino": "Sacrifica-se com Keith Shadis para explodir o porto", "texto": "Comandante dos guerreiros. Vira aliado da aliança contra Eren e morre com Shadis para atrasar os jaegeristas." },
+    { "nome": "Willy Tybur", "origem": "Marley", "faccao": "Família Tybur", "papel": "Chefe da família Tybur", "status": "morto", "destino": "Morto por Eren em Liberio", "texto": "O homem que declara guerra a Paradis no discurso de Liberio. Eren o mata e começa a batalha da temporada 4." },
+    { "nome": "Lara Tybur", "origem": "Marley", "faccao": "Família Tybur", "papel": "Titã Martelo de Guerra", "status": "morto", "destino": "Devorada por Eren em Liberio", "texto": "Irmã de Willy e portadora do Martelo de Guerra. Luta contra Eren, perde e tem o poder absorvido." },
+    { "nome": "Tom Ksaver", "origem": "Marley", "faccao": "Guerreiros de Marley", "papel": "Titã Besta anterior", "status": "morto", "destino": "Devorado por Zeke", "texto": "Cientista eldiano e figura paterna de Zeke. Foi o Besta antes dele e morreu para que Zeke herdasse o titã." },
+    { "nome": "Faye Yeager", "origem": "Liberio, Marley", "faccao": "Civil", "papel": "Irmã de Grisha", "status": "morto", "destino": "Morta por cães de Marley na infância de Grisha", "texto": "A morte dela é o trauma que empurra Grisha para a restauração de Eldia." },
+    { "nome": "Udo", "origem": "Liberio, Marley", "faccao": "Candidato a guerreiro", "papel": "Amigo de Gabi e Falco", "status": "morto", "destino": "Morto no ataque de Eren a Liberio", "texto": "Morre esmagado na confusão do ataque, junto com Zofia." },
+    { "nome": "Zofia", "origem": "Liberio, Marley", "faccao": "Candidata a guerreira", "papel": "Amiga de Gabi e Falco", "status": "morto", "destino": "Morta no ataque de Eren a Liberio", "texto": "Morre quando os destroços do ataque de Eren caem sobre ela." },
+    { "nome": "Kiyomi Azumabito", "origem": "Hizuru", "faccao": "Hizuru", "papel": "Embaixadora", "status": "vivo", "destino": "Sobrevive", "texto": "Representante de Hizuru e aliada de Paradis. Ajuda a financiar e construir o avião usado na batalha final." },
+    { "nome": "Yelena", "origem": "Marley", "faccao": "Voluntários Anti-Marley", "papel": "Estrategista", "status": "vivo", "destino": "Sobrevive, presa", "texto": "Fanática por Zeke. Ajuda Paradis com tecnologia, mas seu plano de esterilização a coloca contra os protagonistas." },
+    { "nome": "Onyankopon", "origem": "Marley", "faccao": "Voluntários Anti-Marley", "papel": "Piloto e engenheiro", "status": "vivo", "destino": "Sobrevive", "texto": "Pilota o avião da aliança no final. É um dos poucos voluntários que escolhe ajudar sem segundas intenções." },
+    { "nome": "Hitch Dreyse", "origem": "Paradis", "faccao": "Polícia Militar", "papel": "Soldado", "status": "vivo", "destino": "Sobrevive", "texto": "Colega de Annie na Polícia Militar. Cuida de Annie cristalizada e sobrevive ao caos de Paradis." }
+  ],
+  "temporadas": [
+    {
+      "n": "T1",
+      "titulo": "A queda da Muralha Maria",
+      "episodios": "25 episódios",
+      "periodo": "845–850",
+      "resumo": "O Titã Colossal e o Titã Blindado destroem a Muralha Maria. Eren perde a mãe, entra na 104ª Tropa de Treinamento e descobre que pode se transformar em titã. A Tropa de Reconhecimento o acolhe, a Titã Fêmea aparece e Annie é desmascarada.",
+      "mortes": ["Carla Yeager", "Marco Bott", "Petra Ral", "Oluo Bozado", "Eld Gin", "Gunther Schultz", "Thomas Wagner"]
+    },
+    {
+      "n": "T2",
+      "titulo": "A verdade dentro das muralhas",
+      "episodios": "12 episódios",
+      "periodo": "850",
+      "resumo": "Titãs aparecem dentro da Muralha Rose. O castelo de Utgard é cercado, Reiner e Bertholdt se revelam e Eren descobre o poder da Coordenada ao tocar o titã de Dina. Hannes morre e Eren finalmente consegue controlar titãs.",
+      "mortes": ["Hannes", "Mike Zacharias", "Nanaba", "Gelgar", "Dina Fritz"]
+    },
+    {
+      "n": "T3 · Parte 1",
+      "titulo": "A realeza",
+      "episodios": "12 episódios",
+      "periodo": "850",
+      "resumo": "A Tropa de Reconhecimento é perseguida pelo governo. Levi enfrenta Kenny Ackerman, Historia descobre ser filha de Rod Reiss e assume o lugar da família real. Rod vira um titã gigantesco e é derrotado; Historia é coroada rainha.",
+      "mortes": ["Kenny Ackerman", "Rod Reiss", "Uri Reiss (flashback)", "Frieda Reiss (flashback)"]
+    },
+    {
+      "n": "T3 · Parte 2",
+      "titulo": "O retorno a Shiganshina",
+      "episodios": "10 episódios",
+      "periodo": "850",
+      "resumo": "A Tropa de Reconhecimento volta a Shiganshina para selar a Muralha Maria. Erwin se sacrifica, Armin devora Bertholdt e vira o Titã Colossal, e o grupo finalmente chega ao mar. A verdade sobre o mundo além das muralhas é revelada.",
+      "mortes": ["Erwin Smith", "Bertholdt Hoover", "Marlowe Freudenberg"]
+    },
+    {
+      "n": "T4 · Parte 1",
+      "titulo": "O outro lado do mar",
+      "episodios": "16 episódios",
+      "periodo": "854",
+      "resumo": "A história muda de lado e mostra Marley e os guerreiros. Eren ataca Liberio, mata Willy Tybur e devora Lara Tybur. Sasha morre no navio, Gabi e Falco são capturados e Eren se afasta dos amigos.",
+      "mortes": ["Willy Tybur", "Lara Tybur", "Sasha Blouse", "Udo", "Zofia"]
+    },
+    {
+      "n": "T4 · Parte 2",
+      "titulo": "O Rumbling",
+      "episodios": "12 episódios",
+      "periodo": "854–855",
+      "resumo": "Eren libera os titãs das muralhas e começa o Rumbling. A aliança entre Paradis e Marley tenta detê-lo. Hange morre para o avião decolar, Magath e Shadis explodem o porto, e a batalha final começa no Fort Salta.",
+      "mortes": ["Hange Zoë", "Theo Magath", "Keith Shadis", "Floch Forster", "Colt Grice", "Porco Galliard", "Ymir (a sardenta)"]
+    },
+    {
+      "n": "T4 · Final Chapters",
+      "titulo": "O fim",
+      "episodios": "2 especiais",
+      "periodo": "855",
+      "resumo": "A aliança enfrenta Eren e o Titã Fundador. Mikasa mata Eren, Ymir Fritz é libertada e o poder dos titãs desaparece. 80% da humanidade morre no Rumbling. No epílogo, Mikasa enterra Eren sob a árvore e Paradis é destruída séculos depois.",
+      "mortes": ["Eren Yeager", "Zeke Yeager"]
+    }
+  ],
+  "mortos": [
+    "Carla Yeager", "Grisha Yeager", "Dina Fritz", "Faye Yeager", "Eren Yeager", "Sasha Blouse", "Erwin Smith", "Hange Zoë", "Bertholdt Hoover", "Zeke Yeager", "Porco Galliard", "Marcel Galliard", "Ymir (a sardenta)", "Colt Grice", "Theo Magath", "Keith Shadis", "Floch Forster", "Kenny Ackerman", "Rod Reiss", "Uri Reiss", "Frieda Reiss", "Willy Tybur", "Lara Tybur", "Tom Ksaver", "Udo", "Zofia", "Marco Bott", "Hannes", "Mike Zacharias", "Nanaba", "Gelgar", "Petra Ral", "Oluo Bozado", "Eld Gin", "Gunther Schultz", "Marlowe Freudenberg"
+  ],
+  "sobreviventes": [
+    "Mikasa Ackerman", "Armin Arlert", "Levi Ackerman", "Jean Kirstein", "Connie Springer", "Historia Reiss", "Reiner Braun", "Annie Leonhart", "Pieck Finger", "Gabi Braun", "Falco Grice", "Kiyomi Azumabito", "Yelena", "Onyankopon", "Hitch Dreyse"
+  ],
+  "final": "Eren é decapitado por Mikasa dentro da boca do Titã Fundador. O verme que deu origem ao poder dos titãs é destruído, Ymir Fritz finalmente descansa e todos os titãs viram fumaça. O Rumbling para, mas 80% da humanidade já morreu. Paradis fica livre por um tempo, mas o ciclo de guerra não acaba: no epílogo, a ilha é destruída séculos depois e um garoto encontra a árvore onde Eren foi enterrado. Mikasa vive o resto da vida visitando o túmulo e é enterrada ao lado dele."
+}
