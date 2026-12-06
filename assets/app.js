@@ -676,6 +676,11 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
 
     atualizarContadores();
 
+    const limpar = $("#limpar-filtros");
+    if (limpar) {
+      limpar.hidden = !(estado.status !== "all" || estado.tipo !== "all" || estado.genero !== "all" || estado.q);
+    }
+
     if (more) {
       more.hidden = resultado.length <= estado.visiveis;
       more.textContent = `Mostrar mais (${Math.max(0, resultado.length - estado.visiveis)})`;
@@ -742,22 +747,31 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
     if (!track) return;
     const s = estatisticas();
     const cards = [];
+    const capaDe = (predicado) => {
+      const item = estado.animes.find((a) => predicado(a) && capaSegura(a.cover));
+      return item ? capaSegura(item.cover) : "";
+    };
+    const capaPadrao = capaDe(() => true);
+    const fotoHTML = (capa) =>
+      capa ? `<img class="cat-media-img" src="${escapar(capa)}" alt="" loading="lazy" decoding="async">` : "";
     const statusCards = [
       { key: "seen", label: "Assistidos", desc: "Terminados. Verde episódio por episódio.", count: s.vistos, verbo: "assistido" },
       { key: "watching", label: "Em andamento", desc: "Começados, mas ainda incompletos. O status fica laranja até o último episódio.", count: estado.animes.filter((a) => statusDe(a) === "watching").length, verbo: "em andamento" },
       { key: "unseen", label: "Não comecei", desc: "Na fila. Vermelho até você marcar o primeiro episódio.", count: estado.animes.filter((a) => statusDe(a) === "unseen").length, verbo: "na fila" }
     ];
     for (const c of statusCards) {
+      const capa = capaDe((a) => statusDe(a) === c.key) || capaPadrao;
       cards.push(`<article data-component="product-card">
-<a href="#catalogo?status=${c.key}" data-slot="media" data-product="${c.key}" aria-label="${c.label}"><span class="cat-media cat-media-${c.key}" aria-hidden="true"><span class="cat-media-num">${c.count}</span></span></a>
+<a href="#catalogo?status=${c.key}" data-slot="media" data-product="${c.key}" aria-label="${c.label}"><span class="cat-media cat-media-${c.key}" aria-hidden="true">${fotoHTML(capa)}<span class="cat-media-veil"></span><span class="cat-media-num">${c.count}</span></span></a>
 <h3><a href="#catalogo?status=${c.key}">${c.label}</a></h3>
 <p>${c.desc}</p>
 <a href="#catalogo?status=${c.key}" data-component="site-button">Ver ${c.count} ${c.verbo}</a>
 </article>`);
     }
     for (const g of topGeneros(6)) {
+      const capa = capaDe((a) => generoSlugs(a).includes(g.slug)) || capaPadrao;
       cards.push(`<article data-component="product-card">
-<a href="#catalogo?genero=${encodeURIComponent(g.slug)}" data-slot="media" data-product="${escapar(g.slug)}" aria-label="${escapar(g.label)}"><span class="cat-media" aria-hidden="true"><span class="cat-media-num">${g.count}</span></span></a>
+<a href="#catalogo?genero=${encodeURIComponent(g.slug)}" data-slot="media" data-product="${escapar(g.slug)}" aria-label="${escapar(g.label)}"><span class="cat-media cat-media-genero" aria-hidden="true">${fotoHTML(capa)}<span class="cat-media-veil"></span><span class="cat-media-num">${g.count}</span></span></a>
 <h3><a href="#catalogo?genero=${encodeURIComponent(g.slug)}">${escapar(g.label)}</a></h3>
 <p>Títulos marcados como ${escapar(g.label.toLowerCase())}.</p>
 <a href="#catalogo?genero=${encodeURIComponent(g.slug)}" data-component="site-button">Ver ${g.count} ${g.count === 1 ? "título" : "títulos"}</a>
@@ -849,7 +863,7 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
 
   /* ---------------- dossiê ---------------- */
   function episodioHTML(seasonId, ep, opts = {}) {
-    const numero = opts.filme ? "FILME" : opts.especial ? `SP${ep.n - 94}` : String(ep.n).padStart(2, "0");
+    const numero = opts.filme ? "FILME" : opts.especial ? `SP${opts.numeroEspecial ?? ep.n}` : String(ep.n).padStart(2, "0");
     return `<div class="ep-row ${ep.watched ? "is-watched" : ""}" data-ep-row="${escapar(seasonId)}:${ep.n}">
 <label class="ep-check-wrap"><input class="ep-check" type="checkbox" ${ep.watched ? "checked" : ""} data-season="${escapar(seasonId)}" data-ep="${ep.n}" aria-label="Marcar ${escapar(ep.title)} como assistido"></label>
 <span class="ep-num ${opts.especial ? "ep-special" : ""}">${numero}</span>
@@ -868,7 +882,7 @@ ${tags ? `<div class="catalog-card-tags">${tags}</div>` : ""}
 <span class="season-count">${eps.length} eps</span>
 <span class="season-progress js-season-progress">${vistos}/${eps.length}</span>
 </summary>
-<div class="season-body">${eps.map((ep) => episodioHTML(season.id, ep, { especial: especiais })).join("")}</div>
+<div class="season-body">${eps.map((ep, i) => episodioHTML(season.id, ep, { especial: especiais, numeroEspecial: i + 1 })).join("")}</div>
 </details>`;
   }
 
@@ -1065,9 +1079,9 @@ ${elenco ? `<section class="detail-cast"><h2>Elenco principal</h2><ul class="det
 
     const atualizarCampos = () => {
       const tipo = tipoSelect?.value || "anime";
-      const eps = $("#add-episodes-field");
+      const seasonsRow = $("#add-seasons-row");
       const runtime = $("#add-runtime-field");
-      if (eps) eps.hidden = tipo === "filme";
+      if (seasonsRow) seasonsRow.hidden = tipo === "filme";
       if (runtime) runtime.hidden = tipo !== "filme";
     };
 
@@ -1136,19 +1150,26 @@ ${elenco ? `<section class="detail-cast"><h2>Elenco principal</h2><ul class="det
         item.runtime = Math.max(1, Math.min(600, Number(data.get("runtime")) || 120));
         item.watched = viuTudo;
       } else {
-        const eps = Math.max(1, Math.min(2000, Number(data.get("episodes")) || 12));
-        item.totalEpisodes = eps;
-        item.seasons = [{
-          id: "t1",
-          title: item.type === "serie" ? "Temporada 1" : "Temporada única",
-          episodes: Array.from({ length: eps }, (_, i) => ({
-            n: i + 1,
+        const temporadas = Math.max(1, Math.min(50, Number(data.get("seasons")) || 1));
+        const epsPorTemporada = Math.max(1, Math.min(500, Number(data.get("episodes")) || 12));
+        const lista = [];
+        let numero = 1;
+        for (let t = 1; t <= temporadas; t++) {
+          const episodios = Array.from({ length: epsPorTemporada }, (_, i) => ({
+            n: numero++,
             title: `Episódio ${i + 1}`,
             aired: null,
             watched: viuTudo,
             duration: 24
-          }))
-        }];
+          }));
+          lista.push({
+            id: `t${t}`,
+            title: temporadas === 1 ? (item.type === "serie" ? "Temporada 1" : "Temporada única") : `Temporada ${t}`,
+            episodes: episodios
+          });
+        }
+        item.totalEpisodes = temporadas * epsPorTemporada;
+        item.seasons = lista;
       }
 
       normalizarItem(item, true);
@@ -1227,6 +1248,22 @@ ${elenco ? `<section class="detail-cast"><h2>Elenco principal</h2><ul class="det
         renderCartoes();
         atualizarLimpar();
         input.focus();
+      });
+    }
+
+    const limparFiltros = $("#limpar-filtros");
+    if (limparFiltros) {
+      limparFiltros.addEventListener("click", () => {
+        clearTimeout(timerBusca);
+        estado.q = "";
+        estado.status = "all";
+        estado.tipo = "all";
+        estado.genero = "all";
+        estado.visiveis = PAGINA;
+        if (input) input.value = "";
+        renderCartoes();
+        atualizarLimpar();
+        if (input) input.focus();
       });
     }
 

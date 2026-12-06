@@ -148,21 +148,29 @@
         <button type="button" class="catalog-clear" aria-label="Limpar busca" hidden><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 3L9 9M9 3L3 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/></svg></button>
       </div>
       <fieldset class="catalog-filters" id="filtro-tipo">
-        <legend class="catalog-legend">Filtrar por tipo</legend>
+        <legend class="catalog-legend">Tipo</legend>
+        <span class="catalog-filter-title" aria-hidden="true">Tipo</span>
         <button type="button" data-tipo="all" aria-pressed="true">Tudo <span class="catalog-count" data-count="tipo-all">1</span></button>
         <button type="button" data-tipo="anime" aria-pressed="false">Animes <span class="catalog-count" data-count="tipo-anime">1</span></button>
         <button type="button" data-tipo="serie" aria-pressed="false">Séries <span class="catalog-count" data-count="tipo-serie">0</span></button>
         <button type="button" data-tipo="filme" aria-pressed="false">Filmes <span class="catalog-count" data-count="tipo-filme">0</span></button>
       </fieldset>
       <fieldset class="catalog-filters" id="filtro-status">
-        <legend class="catalog-legend">Filtrar por status</legend>
+        <legend class="catalog-legend">Status</legend>
+        <span class="catalog-filter-title" aria-hidden="true">Status</span>
         <button type="button" data-status="all" aria-pressed="true">Tudo <span class="catalog-count" data-count="all">1</span></button>
         <button type="button" data-status="seen" aria-pressed="false">Assistidos <span class="catalog-count" data-count="seen">1</span></button>
         <button type="button" data-status="watching" aria-pressed="false">Em andamento <span class="catalog-count" data-count="watching">0</span></button>
         <button type="button" data-status="unseen" aria-pressed="false">Não comecei <span class="catalog-count" data-count="unseen">0</span></button>
       </fieldset>
-      <div class="catalog-filters" id="filtro-genero" role="group" aria-label="Filtrar por gênero"></div>
-      <p class="catalog-status" id="catalog-status" role="status" aria-live="polite">Carregando…</p>
+      <div class="catalog-genero-wrap">
+        <span class="catalog-filter-title" id="genero-label">Gênero</span>
+        <div class="catalog-filters" id="filtro-genero" role="group" aria-labelledby="genero-label"></div>
+      </div>
+      <div class="catalog-status-row">
+        <p class="catalog-status" id="catalog-status" role="status" aria-live="polite">Carregando…</p>
+        <button type="button" class="catalog-clear-filters" id="limpar-filtros" hidden>Limpar filtros</button>
+      </div>
     </div>
     <div class="catalog-tools">
       <button type="button" class="catalog-more" id="add-btn">+ Adicionar título</button>
@@ -242,11 +250,27 @@
 <section data-component="block" data-section="console" data-columns="2" data-console="panel" data-console-height="compact" data-console-label="left" data-console-layout="block" style="--clearing-strength:0.65">
   <h2 data-slot="label">Repositório no GitHub</h2>
   <div data-slot="console">
-    <div data-component="console-field" aria-hidden="true"></div>
+    <div data-component="console-field" aria-hidden="true">
+      <div class="console-panel">
+        <div class="console-panel-foto"><img src="assets/covers/attack-on-titan.jpg" alt="" loading="lazy" decoding="async"></div>
+        <div class="console-panel-veu"></div>
+        <div class="console-screen">
+          <div class="console-screen-bar"><span></span><span></span><span></span><em>arquivo.log</em></div>
+          <div class="console-screen-body">
+            <p><span class="cs-prompt">$</span> arquivo status</p>
+            <p><span class="cs-ok">✓</span> attack-on-titan <span class="cs-dim">96/96 · 100%</span></p>
+            <p><span class="cs-ok">✓</span> temporadas <span class="cs-dim">7 + especiais</span></p>
+            <p><span class="cs-ok">✓</span> elenco <span class="cs-dim">12 personagens</span></p>
+            <p><span class="cs-ok">✓</span> progresso <span class="cs-dim">salvo no navegador</span></p>
+            <p class="cs-cursor"><span class="cs-prompt">$</span> <span class="cs-blink">▌</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
     <div data-slot="copy">
       <p data-slot="eyebrow">No GitHub</p>
-      <h3>Um arquivo. Filmes, séries e animes. Nenhum episódio esquecido.</h3>
-      <p>O repositório reúne o catálogo em JSON, os dados e a página deste arquivo. O progresso continua salvo no seu navegador.</p>
+      <h3>Um arquivo. Três mídias. Nenhum episódio esquecido.</h3>
+      <p>O repositório reúne o catálogo em JSON, as capas e a página deste arquivo. O progresso continua salvo no seu navegador.</p>
       <div data-slot="actions"><a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer" data-component="site-button">Ver o repositório no GitHub</a></div>
     </div>
   </div>
@@ -294,11 +318,15 @@
       <label class="add-field"><span>Tipo</span><select name="type" id="add-type"><option value="anime">Anime</option><option value="serie">Série</option><option value="filme">Filme</option></select></label>
       <label class="add-field"><span>Ano</span><input name="year" type="number" min="1900" max="2100" placeholder="2024"></label>
     </div>
-    <label class="add-field" id="add-episodes-field"><span>Episódios</span><input name="episodes" type="number" min="1" max="2000" value="12"></label>
+    <div class="add-row" id="add-seasons-row">
+      <label class="add-field"><span>Temporadas</span><input name="seasons" id="add-seasons" type="number" min="1" max="50" value="1"></label>
+      <label class="add-field" id="add-episodes-field"><span>Episódios por temporada</span><input name="episodes" type="number" min="1" max="500" value="12"></label>
+    </div>
     <label class="add-field" id="add-runtime-field" hidden><span>Duração (min)</span><input name="runtime" type="number" min="1" max="600" value="120"></label>
     <label class="add-field"><span>Estúdio / produtora</span><input name="studio" maxlength="120" autocomplete="off"></label>
     <label class="add-field"><span>Capa (URL ou caminho da imagem)</span><input name="cover" type="text" maxlength="500" placeholder="https://… ou assets/covers/…" autocomplete="off" spellcheck="false"></label>
     <label class="add-check"><input type="checkbox" name="watchedAll"> Já assisti tudo</label>
+    <p class="add-note">Salva neste navegador na hora. Para publicar para todo mundo, o título precisa entrar em <code>data/animes.json</code>.</p>
     <div class="add-actions">
       <button type="button" class="catalog-more" data-close>Cancelar</button>
       <button type="submit" class="catalog-more add-submit">Adicionar</button>
