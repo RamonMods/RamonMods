@@ -25,13 +25,13 @@
 <link rel="preload" href="assets/fonts/openmono-regular-latin-Dt1DA-0c.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/openmono-bold-latin-BHV4giTj.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="data/animes.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="assets/opencode/shell.css">
-<link rel="stylesheet" href="assets/opencode/home.css">
-<link rel="stylesheet" href="assets/catalog.css">
-<link rel="stylesheet" href="assets/arquivo.css">
-<link rel="stylesheet" href="assets/dossie.css">
-<link rel="stylesheet" href="assets/ui.css">
-<link rel="stylesheet" href="assets/guia.css">
+<link rel="stylesheet" href="assets/opencode/shell.css?v=20261206c">
+<link rel="stylesheet" href="assets/opencode/home.css?v=20261206c">
+<link rel="stylesheet" href="assets/catalog.css?v=20261206c">
+<link rel="stylesheet" href="assets/arquivo.css?v=20261206c">
+<link rel="stylesheet" href="assets/dossie.css?v=20261206c">
+<link rel="stylesheet" href="assets/ui.css?v=20261206c">
+<link rel="stylesheet" href="assets/guia.css?v=20261206c">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -80,9 +80,6 @@
       <li data-nav-id="filmes"><a href="#catalogo?tipo=filme"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="2"></span>]</span><span data-slot="label">Filmes</span><span data-slot="count" data-count="tipo-filme">0</span></a></li>
       <li data-nav-id="series"><a href="#catalogo?tipo=serie"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="3"></span>]</span><span data-slot="label">Séries</span><span data-slot="count" data-count="tipo-serie">0</span></a></li>
       <li data-nav-id="animes"><a href="#catalogo?tipo=anime"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="4"></span>]</span><span data-slot="label">Animes</span><span data-slot="count" data-count="tipo-anime">1</span></a></li>
-      <li data-nav-id="assistidos"><a href="#catalogo?status=seen"><span data-slot="label">Assistidos</span><span data-slot="count" data-count="seen">1</span></a></li>
-      <li data-nav-id="andamento"><a href="#catalogo?status=watching"><span data-slot="label">Em andamento</span><span data-slot="count" data-count="watching">0</span></a></li>
-      <li data-nav-id="nao-comecei"><a href="#catalogo?status=unseen"><span data-slot="label">Não comecei</span><span data-slot="count" data-count="unseen">0</span></a></li>
       <li data-nav-id="como-funciona"><a href="#como-funciona"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="5"></span>]</span><span data-slot="label">Como funciona</span></a></li>
       <li data-nav-id="ficha"><a href="#ficha"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="6"></span>]</span><span data-slot="label">Ficha técnica</span></a></li>
       <li data-nav-id="github"><a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer"><span data-slot="index" aria-hidden="true">[<span data-slot="number" data-n="-"></span>]</span><span data-slot="label">GitHub</span><span data-slot="sr-only"> (abre em nova aba)</span></a></li>
@@ -100,9 +97,6 @@
       <li data-nav-id="filmes"><a href="#catalogo?tipo=filme"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="2"></span>]</span><span data-slot="label">Filmes</span><span data-slot="count" data-count="tipo-filme">0</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
       <li data-nav-id="series"><a href="#catalogo?tipo=serie"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="3"></span>]</span><span data-slot="label">Séries</span><span data-slot="count" data-count="tipo-serie">0</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
       <li data-nav-id="animes"><a href="#catalogo?tipo=anime"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="4"></span>]</span><span data-slot="label">Animes</span><span data-slot="count" data-count="tipo-anime">1</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
-      <li data-nav-id="assistidos"><a href="#catalogo?status=seen"><span data-slot="label">Assistidos</span><span data-slot="count" data-count="seen">1</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
-      <li data-nav-id="andamento"><a href="#catalogo?status=watching"><span data-slot="label">Em andamento</span><span data-slot="count" data-count="watching">0</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
-      <li data-nav-id="nao-comecei"><a href="#catalogo?status=unseen"><span data-slot="label">Não comecei</span><span data-slot="count" data-count="unseen">0</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
       <li data-nav-id="como-funciona"><a href="#como-funciona"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="5"></span>]</span><span data-slot="label">Como funciona</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
       <li data-nav-id="ficha"><a href="#ficha"><span data-slot="index" aria-hidden="true">[<span data-slot="pad">0</span><span data-slot="number" data-n="6"></span>]</span><span data-slot="label">Ficha técnica</span><span data-slot="label-preload" aria-hidden="true"></span></a></li>
       <li data-nav-id="github"><a href="https://github.com/RamonMods/RamonMods" target="_blank" rel="noopener noreferrer"><span data-slot="index" aria-hidden="true">[<span data-slot="number" data-n="-"></span>]</span><span data-slot="label">GitHub</span><span data-slot="label-preload" aria-hidden="true"></span><span data-slot="sr-only"> (abre em nova aba)</span></a></li>
@@ -320,6 +314,6 @@
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
 </div>
-<script src="assets/app.js" defer></script>
+<script src="assets/app.js?v=20261206c" defer></script>
 </body>
 </html>
